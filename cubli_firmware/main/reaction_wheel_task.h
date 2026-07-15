@@ -1,0 +1,16 @@
+#pragma once
+
+#include "esp_err.h"
+
+// ------- Reaction wheel control task -------
+// Owns the three reaction wheel motors, one per body axis (X, Y, Z).
+// Each wheel spins toward correcting its assigned axis's current
+// tilt: a simple bang-bang response driven directly by the sign of
+// that axis's Euler angle from orientation_task_get_latest() - not a
+// tuned PID/LQR controller yet (that's what the app's LQR tab is
+// reserved for).
+//
+// Caller (main.c) must call orientation_task_start() first - this
+// task reads orientation_task_get_latest() every cycle and that
+// requires orientation_task's mutex to already exist.
+esp_err_t reaction_wheel_task_start(void);

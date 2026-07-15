@@ -1,0 +1,1156 @@
+Command: C:\Users\ivann\esp\tools\.espressif\python_env\idf5.5_py3.11_env\Scripts\python.exe C:\Users\ivann\esp\esp-idf\tools/idf_monitor.py -p COM4 -b 115200 --toolchain-prefix xtensa-esp32s3-elf- --target esp32s3 --revision 0 C:\Users\ivann\Personal_Projects\cubli\cubli_firmware\build\cubli_firmware.elf C:\Users\ivann\Personal_Projects\cubli\cubli_firmware\build\bootloader\bootloader.elf --force-color -m 'C:\Users\ivann\esp\tools\.espressif\python_env\idf5.5_py3.11_env\Scripts\python.exe' 'C:\Users\ivann\esp\esp-idf\tools\idf.py' '-p' 'COM4'
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x1 (POWERON),boot:0x8 (SPI_FAST_FLASH_BOOT)
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x158c
+load:0x403c8700,len:0xd24
+load:0x403cb700,len:0x2f34
+entry 0x403c8924
+[0;32mI (24) boot: ESP-IDF v5.5.1-dirty 2nd stage bootloader[0m
+[0;32mI (25) boot: compile time Jun 16 2026 18:52:12[0m
+[0;32mI (25) boot: Multicore bootloader[0m
+[0;32mI (25) boot: chip revision: v0.2[0m
+[0;32mI (28) boot: efuse block revision: v1.3[0m
+[0;32mI (32) boot.esp32s3: Boot SPI Speed : 80MHz[0m
+[0;32mI (36) boot.esp32s3: SPI Mode       : DIO[0m
+[0;32mI (39) boot.esp32s3: SPI Flash Size : 2MB[0m
+[0;32mI (43) boot: Enabling RNG early entropy source...[0m
+[0;32mI (48) boot: Partition Table:[0m
+[0;32mI (50) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (57) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (63) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (70) boot:  2 factory          factory app      00 00 00010000 00100000[0m
+[0;32mI (76) boot: End of partition table[0m
+[0;32mI (79) esp_image: segment 0: paddr=00010020 vaddr=3c020020 size=0c428h ( 50216) map[0m
+[0;32mI (96) esp_image: segment 1: paddr=0001c450 vaddr=3fc94800 size=02bc0h ( 11200) load[0m
+[0;32mI (98) esp_image: segment 2: paddr=0001f018 vaddr=40374000 size=01000h (  4096) load[0m
+[0;32mI (103) esp_image: segment 3: paddr=00020020 vaddr=42000020 size=1ba78h (113272) map[0m
+[0;32mI (129) esp_image: segment 4: paddr=0003baa0 vaddr=40375000 size=0f708h ( 63240) load[0m
+[0;32mI (143) esp_image: segment 5: paddr=0004b1b0 vaddr=50000000 size=00020h (    32) load[0m
+[0;32mI (150) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (150) boot: Disabling RNG early entropy source...[0m
+[0;32mI (161) cpu_start: Multicore app[0m
+[0;32mI (170) cpu_start: Pro cpu start user code[0m
+[0;32mI (170) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (170) app_init: Application information:[0m
+[0;32mI (170) app_init: Project name:     cubli_firmware[0m
+[0;32mI (175) app_init: App version:      1[0m
+[0;32mI (178) app_init: Compile time:     Jun 16 2026 18:51:25[0m
+[0;32mI (183) app_init: ELF file SHA256:  bbf0909a1...[0m
+[0;32mI (187) app_init: ESP-IDF:          v5.5.1-dirty[0m
+[0;32mI (192) efuse_init: Min chip rev:     v0.0[0m
+[0;32mI (196) efuse_init: Max chip rev:     v0.99 [0m
+[0;32mI (200) efuse_init: Chip rev:         v0.2[0m
+[0;32mI (203) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (210) heap_init: At 3FC97CA8 len 00051A68 (326 KiB): RAM[0m
+[0;32mI (215) heap_init: At 3FCE9710 len 00005724 (21 KiB): RAM[0m
+[0;32mI (220) heap_init: At 3FCF0000 len 00008000 (32 KiB): DRAM[0m
+[0;32mI (225) heap_init: At 600FE000 len 00001FE8 (7 KiB): RTCRAM[0m
+[0;32mI (231) spi_flash: detected chip: boya[0m
+[0;32mI (234) spi_flash: flash io: dio[0m
+[0;33mW (237) spi_flash: Detected size(16384k) larger than the size in the binary image header(2048k). Using the size in the binary image header.[0m
+[0;32mI (249) sleep_gpio: Configure to isolate all GPIO pins in sleep state[0m
+[0;32mI (256) sleep_gpio: Enable automatic switching of GPIO sleep configuration[0m
+[0;32mI (262) main_task: Started on CPU0[0m
+[0;32mI (282) main_task: Calling app_main()[0m
+[0;32mI (392) ICM20948: ICM20948 found (WHO_AM_I=0xEA)[0m
+[0;32mI (392) MAIN: Accel [raw]: X=  -264  Y= -1140  Z= 14968[0m
+[0;32mI (392) MAIN: Gyro  [raw]: X=     0  Y=     0  Z=     0[0m
+[0;32mI (392) MAIN: Temp  [raw]: 0  (21.00 °C)[0m
+[0;32mI (492) MAIN: Accel [raw]: X=  -106  Y=  -284  Z=  3694[0m
+[0;32mI (492) MAIN: Gyro  [raw]: X=    -3  Y=     3  Z=    65[0m
+[0;32mI (492) MAIN: Temp  [raw]: 1232  (24.69 °C)[0m
+[0;32mI (592) MAIN: Accel [raw]: X=   -70  Y=  -302  Z=  3716[0m
+[0;32mI (592) MAIN: Gyro  [raw]: X=   -11  Y=   -47  Z=    24[0m
+[0;32mI (592) MAIN: Temp  [raw]: 1152  (24.45 °C)[0m
+[0;32mI (692) MAIN: Accel [raw]: X=   -86  Y=  -262  Z=  3764[0m
+[0;32mI (692) MAIN: Gyro  [raw]: X=   -15  Y=    27  Z=    75[0m
+[0;32mI (692) MAIN: Temp  [raw]: 1184  (24.55 °C)[0m
+[0;32mI (792) MAIN: Accel [raw]: X=   -82  Y=  -326  Z=  3738[0m
+[0;32mI (792) MAIN: Gyro  [raw]: X=    -9  Y=    35  Z=    -2[0m
+[0;32mI (792) MAIN: Temp  [raw]: 1200  (24.59 °C)[0m
+[0;32mI (892) MAIN: Accel [raw]: X=   -38  Y=  -298  Z=  3732[0m
+[0;32mI (892) MAIN: Gyro  [raw]: X=     2  Y=   -12  Z=   -17[0m
+[0;32mI (892) MAIN: Temp  [raw]: 1152  (24.45 °C)[0m
+[0;32mI (992) MAIN: Accel [raw]: X=   -68  Y=  -324  Z=  3712[0m
+[0;32mI (992) MAIN: Gyro  [raw]: X=    36  Y=    -8  Z=   -48[0m
+[0;32mI (992) MAIN: Temp  [raw]: 1200  (24.59 °C)[0m
+[0;32mI (1092) MAIN: Accel [raw]: X=  -104  Y=  -314  Z=  3724[0m
+[0;32mI (1092) MAIN: Gyro  [raw]: X=   -31  Y=    11  Z=   -48[0m
+[0;32mI (1092) MAIN: Temp  [raw]: 1232  (24.69 °C)[0m
+[0;32mI (1192) MAIN: Accel [raw]: X=  -124  Y=  -252  Z=  3728[0m
+[0;32mI (1192) MAIN: Gyro  [raw]: X=    -2  Y=    21  Z=    17[0m
+[0;32mI (1192) MAIN: Temp  [raw]: 1248  (24.74 °C)[0m
+[0;32mI (1292) MAIN: Accel [raw]: X=   -64  Y=  -300  Z=  3696[0m
+[0;32mI (1292) MAIN: Gyro  [raw]: X=   -15  Y=   -34  Z=    28[0m
+[0;32mI (1292) MAIN: Temp  [raw]: 1296  (24.88 °C)[0m
+[0;32mI (1392) MAIN: Accel [raw]: X=   -26  Y=  -338  Z=  3734[0m
+[0;32mI (1392) MAIN: Gyro  [raw]: X=    18  Y=   -19  Z=    75[0m
+[0;32mI (1392) MAIN: Temp  [raw]: 1200  (24.59 °C)[0m
+[0;32mI (1492) MAIN: Accel [raw]: X=   -56  Y=  -358  Z=  3668[0m
+[0;32mI (1492) MAIN: Gyro  [raw]: X=     0  Y=    -2  Z=    23[0m
+[0;32mI (1492) MAIN: Temp  [raw]: 1264  (24.79 °C)[0m
+[0;32mI (1592) MAIN: Accel [raw]: X=   -98  Y=  -330  Z=  3704[0m
+[0;32mI (1592) MAIN: Gyro  [raw]: X=   -15  Y=   -11  Z=     3[0m
+[0;32mI (1592) MAIN: Temp  [raw]: 1248  (24.74 °C)[0m
+[0;32mI (1692) MAIN: Accel [raw]: X=   -78  Y=  -304  Z=  3696[0m
+[0;32mI (1692) MAIN: Gyro  [raw]: X=     9  Y=   -30  Z=     1[0m
+[0;32mI (1692) MAIN: Temp  [raw]: 1264  (24.79 °C)[0m
+[0;32mI (1792) MAIN: Accel [raw]: X=   -34  Y=  -230  Z=  3706[0m
+[0;32mI (1792) MAIN: Gyro  [raw]: X=     3  Y=   -13  Z=    15[0m
+[0;32mI (1792) MAIN: Temp  [raw]: 1248  (24.74 °C)[0m
+[0;32mI (1892) MAIN: Accel [raw]: X=  -106  Y=  -298  Z=  3710[0m
+[0;32mI (1892) MAIN: Gyro  [raw]: X=    24  Y=   -53  Z=   -62[0m
+[0;32mI (1892) MAIN: Temp  [raw]: 1136  (24.40 °C)[0m
+[0;32mI (1992) MAIN: Accel [raw]: X=   -86  Y=  -356  Z=  3746[0m
+[0;32mI (1992) MAIN: Gyro  [raw]: X=   -17  Y=   -19  Z=    51[0m
+[0;32mI (1992) MAIN: Temp  [raw]: 1264  (24.79 °C)[0m
+[0;32mI (2092) MAIN: Accel [raw]: X=   -80  Y=  -250  Z=  3728[0m
+[0;32mI (2092) MAIN: Gyro  [raw]: X=    -3  Y=     4  Z=   -71[0m
+[0;32mI (2092) MAIN: Temp  [raw]: 1200  (24.59 °C)[0m
+[0;32mI (2192) MAIN: Accel [raw]: X=   -54  Y=  -296  Z=  3746[0m
+[0;32mI (2192) MAIN: Gyro  [raw]: X=     7  Y=   -29  Z=    39[0m
+[0;32mI (2192) MAIN: Temp  [raw]: 1264  (24.79 °C)[0m
+[0;32mI (2292) MAIN: Accel [raw]: X=   -78  Y=  -312  Z=  3718[0m
+[0;32mI (2292) MAIN: Gyro  [raw]: X=    44  Y=    29  Z=   -51[0m
+[0;32mI (2292) MAIN: Temp  [raw]: 1296  (24.88 °C)[0m
+[0;32mI (2392) MAIN: Accel [raw]: X=   -92  Y=  -280  Z=  3776[0m
+[0;32mI (2392) MAIN: Gyro  [raw]: X=   -28  Y=     8  Z=   -11[0m
+[0;32mI (2392) MAIN: Temp  [raw]: 1312  (24.93 °C)[0m
+[0;32mI (2492) MAIN: Accel [raw]: X=   -56  Y=  -336  Z=  3666[0m
+[0;32mI (2492) MAIN: Gyro  [raw]: X=   -50  Y=   -13  Z=    77[0m
+[0;32mI (2492) MAIN: Temp  [raw]: 1248  (24.74 °C)[0m
+[0;32mI (2592) MAIN: Accel [raw]: X=   -50  Y=  -356  Z=  3686[0m
+[0;32mI (2592) MAIN: Gyro  [raw]: X=     6  Y=    18  Z=   -35[0m
+[0;32mI (2592) MAIN: Temp  [raw]: 1296  (24.88 °C)[0m
+[0;32mI (2692) MAIN: Accel [raw]: X=  -102  Y=  -310  Z=  3710[0m
+[0;32mI (2692) MAIN: Gyro  [raw]: X=    14  Y=     6  Z=   -12[0m
+[0;32mI (2692) MAIN: Temp  [raw]: 1152  (24.45 °C)[0m
+[0;32mI (2792) MAIN: Accel [raw]: X=   -96  Y=  -304  Z=  3750[0m
+[0;32mI (2792) MAIN: Gyro  [raw]: X=    34  Y=   -17  Z=   -83[0m
+[0;32mI (2792) MAIN: Temp  [raw]: 1296  (24.88 °C)[0m
+[0;32mI (2892) MAIN: Accel [raw]: X=   -80  Y=  -328  Z=  3666[0m
+[0;32mI (2892) MAIN: Gyro  [raw]: X=    23  Y=   -57  Z=   -51[0m
+[0;32mI (2892) MAIN: Temp  [raw]: 1232  (24.69 °C)[0m
+[0;32mI (2992) MAIN: Accel [raw]: X=   -72  Y=  -346  Z=  3706[0m
+[0;32mI (2992) MAIN: Gyro  [raw]: X=    11  Y=     1  Z=     4[0m
+[0;32mI (2992) MAIN: Temp  [raw]: 1264  (24.79 °C)[0m
+[0;32mI (3092) MAIN: Accel [raw]: X=   -66  Y=  -378  Z=  3784[0m
+[0;32mI (3092) MAIN: Gyro  [raw]: X=     2  Y=   -34  Z=    -6[0m
+[0;32mI (3092) MAIN: Temp  [raw]: 1232  (24.69 °C)[0m
+[0;32mI (3192) MAIN: Accel [raw]: X=   -70  Y=  -262  Z=  3666[0m
+[0;32mI (3192) MAIN: Gyro  [raw]: X=    25  Y=    22  Z=     6[0m
+[0;32mI (3192) MAIN: Temp  [raw]: 1248  (24.74 °C)[0m
+[0;32mI (3292) MAIN: Accel [raw]: X=   -90  Y=  -224  Z=  3860[0m
+[0;32mI (3292) MAIN: Gyro  [raw]: X=    16  Y=    21  Z=   -74[0m
+[0;32mI (3292) MAIN: Temp  [raw]: 1408  (25.22 °C)[0m
+[0;32mI (3392) MAIN: Accel [raw]: X=   -80  Y=  -310  Z=  3820[0m
+[0;32mI (3392) MAIN: Gyro  [raw]: X=     3  Y=   -14  Z=   105[0m
+[0;32mI (3392) MAIN: Temp  [raw]: 1200  (24.59 °C)[0m
+[0;32mI (3492) MAIN: Accel [raw]: X=   -74  Y=  -344  Z=  3672[0m
+[0;32mI (3492) MAIN: Gyro  [raw]: X=    12  Y=    46  Z=     0[0m
+[0;32mI (3492) MAIN: Temp  [raw]: 1296  (24.88 °C)[0m
+[0;32mI (3592) MAIN: Accel [raw]: X=   -32  Y=  -284  Z=  3738[0m
+[0;32mI (3592) MAIN: Gyro  [raw]: X=    -4  Y=   -25  Z=   -24[0m
+[0;32mI (3592) MAIN: Temp  [raw]: 1312  (24.93 °C)[0m
+[0;32mI (3692) MAIN: Accel [raw]: X=   -90  Y=  -318  Z=  3744[0m
+[0;32mI (3692) MAIN: Gyro  [raw]: X=   -31  Y=    -1  Z=    22[0m
+[0;32mI (3692) MAIN: Temp  [raw]: 1264  (24.79 °C)[0m
+[0;32mI (3792) MAIN: Accel [raw]: X=  -112  Y=  -352  Z=  3530[0m
+[0;32mI (3792) MAIN: Gyro  [raw]: X=    -7  Y=    -9  Z=   -82[0m
+[0;32mI (3792) MAIN: Temp  [raw]: 1296  (24.88 °C)[0m
+[0;32mI (3892) MAIN: Accel [raw]: X=  -112  Y=  -376  Z=  3674[0m
+[0;32mI (3892) MAIN: Gyro  [raw]: X=   -20  Y=     5  Z=   -37[0m
+[0;32mI (3892) MAIN: Temp  [raw]: 1264  (24.79 °C)[0m
+[0;32mI (3992) MAIN: Accel [raw]: X=  -150  Y=  -322  Z=  3742[0m
+[0;32mI (3992) MAIN: Gyro  [raw]: X=   -11  Y=    13  Z=    29[0m
+[0;32mI (3992) MAIN: Temp  [raw]: 1296  (24.88 °C)[0m
+[0;32mI (4092) MAIN: Accel [raw]: X=   -94  Y=  -370  Z=  3732[0m
+[0;32mI (4092) MAIN: Gyro  [raw]: X=   -19  Y=   -50  Z=   -82[0m
+[0;32mI (4092) MAIN: Temp  [raw]: 1200  (24.59 °C)[0m
+[0;32mI (4192) MAIN: Accel [raw]: X=   -54  Y=  -330  Z=  3758[0m
+[0;32mI (4192) MAIN: Gyro  [raw]: X=   -29  Y=     6  Z=   -29[0m
+[0;32mI (4192) MAIN: Temp  [raw]: 1264  (24.79 °C)[0m
+[0;32mI (4292) MAIN: Accel [raw]: X=   -80  Y=  -270  Z=  3698[0m
+[0;32mI (4292) MAIN: Gyro  [raw]: X=    11  Y=   -51  Z=   -77[0m
+[0;32mI (4292) MAIN: Temp  [raw]: 1296  (24.88 °C)[0m
+[0;32mI (4392) MAIN: Accel [raw]: X=   -46  Y=  -254  Z=  3746[0m
+[0;32mI (4392) MAIN: Gyro  [raw]: X=   -19  Y=   -58  Z=    -2[0m
+[0;32mI (4392) MAIN: Temp  [raw]: 1312  (24.93 °C)[0m
+[0;32mI (4492) MAIN: Accel [raw]: X=    -8  Y=  -336  Z=  3688[0m
+[0;32mI (4492) MAIN: Gyro  [raw]: X=   -12  Y=   -26  Z=   -11[0m
+[0;32mI (4492) MAIN: Temp  [raw]: 1328  (24.98 °C)[0m
+[0;32mI (4592) MAIN: Accel [raw]: X=  -106  Y=  -274  Z=  3762[0m
+[0;32mI (4592) MAIN: Gyro  [raw]: X=    33  Y=    -7  Z=    70[0m
+[0;32mI (4592) MAIN: Temp  [raw]: 1232  (24.69 °C)[0m
+[0;32mI (4692) MAIN: Accel [raw]: X=   -86  Y=  -286  Z=  3770[0m
+[0;32mI (4692) MAIN: Gyro  [raw]: X=    13  Y=    37  Z=   -39[0m
+[0;32mI (4692) MAIN: Temp  [raw]: 1264  (24.79 °C)[0m
+[0;32mI (4792) MAIN: Accel [raw]: X=   -72  Y=  -282  Z=  3710[0m
+[0;32mI (4792) MAIN: Gyro  [raw]: X=   -15  Y=    17  Z=   133[0m
+[0;32mI (4792) MAIN: Temp  [raw]: 1360  (25.07 °C)[0m
+[0;32mI (4892) MAIN: Accel [raw]: X=  -104  Y=  -300  Z=  3714[0m
+[0;32mI (4892) MAIN: Gyro  [raw]: X=    26  Y=   -36  Z=    13[0m
+[0;32mI (4892) MAIN: Temp  [raw]: 1232  (24.69 °C)[0m
+[0;32mI (4992) MAIN: Accel [raw]: X=   -88  Y=  -266  Z=  3698[0m
+[0;32mI (4992) MAIN: Gyro  [raw]: X=    -6  Y=    29  Z=   -29[0m
+[0;32mI (4992) MAIN: Temp  [raw]: 1296  (24.88 °C)[0m
+[0;32mI (5092) MAIN: Accel [raw]: X=   -44  Y=  -360  Z=  3754[0m
+[0;32mI (5092) MAIN: Gyro  [raw]: X=    16  Y=   -13  Z=    80[0m
+[0;32mI (5092) MAIN: Temp  [raw]: 1296  (24.88 °C)[0m
+[0;32mI (5192) MAIN: Accel [raw]: X=   -90  Y=  -320  Z=  3726[0m
+[0;32mI (5192) MAIN: Gyro  [raw]: X=    10  Y=   -12  Z=   -32[0m
+[0;32mI (5192) MAIN: Temp  [raw]: 1376  (25.12 °C)[0m
+[0;32mI (5292) MAIN: Accel [raw]: X=   -94  Y=  -290  Z=  3736[0m
+[0;32mI (5292) MAIN: Gyro  [raw]: X=    15  Y=    -5  Z=   -28[0m
+[0;32mI (5292) MAIN: Temp  [raw]: 1296  (24.88 °C)[0m
+[0;32mI (5392) MAIN: Accel [raw]: X=   -72  Y=  -354  Z=  3738[0m
+[0;32mI (5392) MAIN: Gyro  [raw]: X=   -21  Y=    27  Z=     0[0m
+[0;32mI (5392) MAIN: Temp  [raw]: 1264  (24.79 °C)[0m
+[0;32mI (5492) MAIN: Accel [raw]: X=   -94  Y=  -316  Z=  3802[0m
+[0;32mI (5492) MAIN: Gyro  [raw]: X=   -11  Y=   -52  Z=   -74[0m
+[0;32mI (5492) MAIN: Temp  [raw]: 1200  (24.59 °C)[0m
+[0;32mI (5592) MAIN: Accel [raw]: X=   -74  Y=  -348  Z=  3654[0m
+[0;32mI (5592) MAIN: Gyro  [raw]: X=    -1  Y=    -2  Z=    12[0m
+[0;32mI (5592) MAIN: Temp  [raw]: 1408  (25.22 °C)[0m
+[0;32mI (5692) MAIN: Accel [raw]: X=  -120  Y=  -298  Z=  3698[0m
+[0;32mI (5692) MAIN: Gyro  [raw]: X=    48  Y=    43  Z=   -98[0m
+[0;32mI (5692) MAIN: Temp  [raw]: 1296  (24.88 °C)[0m
+[0;32mI (5792) MAIN: Accel [raw]: X=   -58  Y=  -276  Z=  3696[0m
+[0;32mI (5792) MAIN: Gyro  [raw]: X=   -30  Y=   -28  Z=   -87[0m
+[0;32mI (5792) MAIN: Temp  [raw]: 1424  (25.27 °C)[0m
+[0;32mI (5892) MAIN: Accel [raw]: X=  -142  Y=  -298  Z=  3758[0m
+[0;32mI (5892) MAIN: Gyro  [raw]: X=    11  Y=   -44  Z=     7[0m
+[0;32mI (5892) MAIN: Temp  [raw]: 1328  (24.98 °C)[0m
+[0;32mI (5992) MAIN: Accel [raw]: X=  -120  Y=  -352  Z=  3720[0m
+[0;32mI (5992) MAIN: Gyro  [raw]: X=   -33  Y=    15  Z=    26[0m
+[0;32mI (5992) MAIN: Temp  [raw]: 1312  (24.93 °C)[0m
+[0;32mI (6092) MAIN: Accel [raw]: X=   -72  Y=  -268  Z=  3744[0m
+[0;32mI (6092) MAIN: Gyro  [raw]: X=    28  Y=   -24  Z=    47[0m
+[0;32mI (6092) MAIN: Temp  [raw]: 1264  (24.79 °C)[0m
+[0;32mI (6192) MAIN: Accel [raw]: X=  -102  Y=  -346  Z=  3776[0m
+[0;32mI (6192) MAIN: Gyro  [raw]: X=   -80  Y=    29  Z=    21[0m
+[0;32mI (6192) MAIN: Temp  [raw]: 1312  (24.93 °C)[0m
+[0;32mI (6292) MAIN: Accel [raw]: X=   -44  Y=  -312  Z=  3780[0m
+[0;32mI (6292) MAIN: Gyro  [raw]: X=     8  Y=     1  Z=    13[0m
+[0;32mI (6292) MAIN: Temp  [raw]: 1296  (24.88 °C)[0m
+[0;32mI (6392) MAIN: Accel [raw]: X=   -66  Y=  -316  Z=  3728[0m
+[0;32mI (6392) MAIN: Gyro  [raw]: X=   -20  Y=    -3  Z=    -3[0m
+[0;32mI (6392) MAIN: Temp  [raw]: 1328  (24.98 °C)[0m
+[0;32mI (6492) MAIN: Accel [raw]: X=   -90  Y=  -310  Z=  3772[0m
+[0;32mI (6492) MAIN: Gyro  [raw]: X=    56  Y=    -4  Z=   -21[0m
+[0;32mI (6492) MAIN: Temp  [raw]: 1328  (24.98 °C)[0m
+[0;32mI (6592) MAIN: Accel [raw]: X=   -40  Y=  -304  Z=  3724[0m
+[0;32mI (6592) MAIN: Gyro  [raw]: X=   -46  Y=   -21  Z=    21[0m
+[0;32mI (6592) MAIN: Temp  [raw]: 1312  (24.93 °C)[0m
+[0;32mI (6692) MAIN: Accel [raw]: X=  -104  Y=  -280  Z=  3786[0m
+[0;32mI (6692) MAIN: Gyro  [raw]: X=   -20  Y=    14  Z=   -61[0m
+[0;32mI (6692) MAIN: Temp  [raw]: 1360  (25.07 °C)[0m
+[0;32mI (6792) MAIN: Accel [raw]: X=   -70  Y=  -352  Z=  3688[0m
+[0;32mI (6792) MAIN: Gyro  [raw]: X=    -6  Y=     5  Z=    27[0m
+[0;32mI (6792) MAIN: Temp  [raw]: 1296  (24.88 °C)[0m
+[0;32mI (6892) MAIN: Accel [raw]: X=   -56  Y=  -332  Z=  3720[0m
+[0;32mI (6892) MAIN: Gyro  [raw]: X=   -20  Y=    -5  Z=   -36[0m
+[0;32mI (6892) MAIN: Temp  [raw]: 1296  (24.88 °C)[0m
+[0;32mI (6992) MAIN: Accel [raw]: X=   -78  Y=  -280  Z=  3802[0m
+[0;32mI (6992) MAIN: Gyro  [raw]: X=    21  Y=   -28  Z=   -41[0m
+[0;32mI (6992) MAIN: Temp  [raw]: 1296  (24.88 °C)[0m
+[0;32mI (7092) MAIN: Accel [raw]: X=   -86  Y=  -290  Z=  3712[0m
+[0;32mI (7092) MAIN: Gyro  [raw]: X=     3  Y=   -39  Z=    -7[0m
+[0;32mI (7092) MAIN: Temp  [raw]: 1408  (25.22 °C)[0m
+[0;32mI (7192) MAIN: Accel [raw]: X=   -92  Y=  -268  Z=  3746[0m
+[0;32mI (7192) MAIN: Gyro  [raw]: X=    -4  Y=    24  Z=   -35[0m
+[0;32mI (7192) MAIN: Temp  [raw]: 1312  (24.93 °C)[0m
+[0;32mI (7292) MAIN: Accel [raw]: X=  -118  Y=  -306  Z=  3732[0m
+[0;32mI (7292) MAIN: Gyro  [raw]: X=     4  Y=   -41  Z=    17[0m
+[0;32mI (7292) MAIN: Temp  [raw]: 1200  (24.59 °C)[0m
+[0;32mI (7392) MAIN: Accel [raw]: X=   -94  Y=  -278  Z=  3690[0m
+[0;32mI (7392) MAIN: Gyro  [raw]: X=     7  Y=    11  Z=    -1[0m
+[0;32mI (7392) MAIN: Temp  [raw]: 1264  (24.79 °C)[0m
+[0;32mI (7492) MAIN: Accel [raw]: X=   -24  Y=  -304  Z=  3688[0m
+[0;32mI (7492) MAIN: Gyro  [raw]: X=    57  Y=     6  Z=   -74[0m
+[0;32mI (7492) MAIN: Temp  [raw]: 1376  (25.12 °C)[0m
+[0;32mI (7592) MAIN: Accel [raw]: X=   -72  Y=  -316  Z=  3710[0m
+[0;32mI (7592) MAIN: Gyro  [raw]: X=   -20  Y=    -6  Z=    -9[0m
+[0;32mI (7592) MAIN: Temp  [raw]: 1264  (24.79 °C)[0m
+[0;32mI (7692) MAIN: Accel [raw]: X=   -66  Y=  -310  Z=  3690[0m
+[0;32mI (7692) MAIN: Gyro  [raw]: X=    29  Y=   -50  Z=    24[0m
+[0;32mI (7692) MAIN: Temp  [raw]: 1328  (24.98 °C)[0m
+[0;32mI (7792) MAIN: Accel [raw]: X=   -34  Y=  -332  Z=  3736[0m
+[0;32mI (7792) MAIN: Gyro  [raw]: X=     9  Y=     4  Z=    57[0m
+[0;32mI (7792) MAIN: Temp  [raw]: 1312  (24.93 °C)[0m
+[0;32mI (7892) MAIN: Accel [raw]: X=   -50  Y=  -328  Z=  3744[0m
+[0;32mI (7892) MAIN: Gyro  [raw]: X=   -29  Y=     1  Z=    72[0m
+[0;32mI (7892) MAIN: Temp  [raw]: 1264  (24.79 °C)[0m
+[0;32mI (7992) MAIN: Accel [raw]: X=   -44  Y=  -316  Z=  3766[0m
+[0;32mI (7992) MAIN: Gyro  [raw]: X=     8  Y=     4  Z=    13[0m
+[0;32mI (7992) MAIN: Temp  [raw]: 1264  (24.79 °C)[0m
+[0;32mI (8092) MAIN: Accel [raw]: X=   -46  Y=  -316  Z=  3750[0m
+[0;32mI (8092) MAIN: Gyro  [raw]: X=    -7  Y=    -7  Z=   -17[0m
+[0;32mI (8092) MAIN: Temp  [raw]: 1360  (25.07 °C)[0m
+[0;32mI (8192) MAIN: Accel [raw]: X=   -94  Y=  -344  Z=  3764[0m
+[0;32mI (8192) MAIN: Gyro  [raw]: X=    20  Y=   -13  Z=    36[0m
+[0;32mI (8192) MAIN: Temp  [raw]: 1328  (24.98 °C)[0m
+[0;32mI (8292) MAIN: Accel [raw]: X=   -76  Y=  -290  Z=  3694[0m
+[0;32mI (8292) MAIN: Gyro  [raw]: X=   -25  Y=    22  Z=    40[0m
+[0;32mI (8292) MAIN: Temp  [raw]: 1328  (24.98 °C)[0m
+[0;32mI (8392) MAIN: Accel [raw]: X=  -106  Y=  -322  Z=  3726[0m
+[0;32mI (8392) MAIN: Gyro  [raw]: X=    -3  Y=     2  Z=   -20[0m
+[0;32mI (8392) MAIN: Temp  [raw]: 1328  (24.98 °C)[0m
+[0;32mI (8492) MAIN: Accel [raw]: X=   -54  Y=  -224  Z=  3742[0m
+[0;32mI (8492) MAIN: Gyro  [raw]: X=   -11  Y=   -39  Z=   -57[0m
+[0;32mI (8492) MAIN: Temp  [raw]: 1264  (24.79 °C)[0m
+[0;32mI (8592) MAIN: Accel [raw]: X=  -214  Y=  -294  Z=  3936[0m
+[0;32mI (8592) MAIN: Gyro  [raw]: X=   -23  Y=   -10  Z=     2[0m
+[0;32mI (8592) MAIN: Temp  [raw]: 1312  (24.93 °C)[0m
+[0;32mI (8692) MAIN: Accel [raw]: X=   -90  Y=  -266  Z=  3770[0m
+[0;32mI (8692) MAIN: Gyro  [raw]: X=   -12  Y=   -23  Z=    -9[0m
+[0;32mI (8692) MAIN: Temp  [raw]: 1376  (25.12 °C)[0m
+[0;32mI (8792) MAIN: Accel [raw]: X=   -60  Y=  -296  Z=  3742[0m
+[0;32mI (8792) MAIN: Gyro  [raw]: X=    27  Y=   -15  Z=    22[0m
+[0;32mI (8792) MAIN: Temp  [raw]: 1312  (24.93 °C)[0m
+[0;32mI (8892) MAIN: Accel [raw]: X=   -76  Y=  -282  Z=  3732[0m
+[0;32mI (8892) MAIN: Gyro  [raw]: X=     6  Y=    -8  Z=    -7[0m
+[0;32mI (8892) MAIN: Temp  [raw]: 1408  (25.22 °C)[0m
+[0;32mI (8992) MAIN: Accel [raw]: X=  -100  Y=  -278  Z=  3690[0m
+[0;32mI (8992) MAIN: Gyro  [raw]: X=    -5  Y=   -46  Z=    36[0m
+[0;32mI (8992) MAIN: Temp  [raw]: 1312  (24.93 °C)[0m
+[0;32mI (9092) MAIN: Accel [raw]: X=  -108  Y=  -268  Z=  3672[0m
+[0;32mI (9092) MAIN: Gyro  [raw]: X=   -17  Y=     8  Z=     8[0m
+[0;32mI (9092) MAIN: Temp  [raw]: 1296  (24.88 °C)[0m
+[0;32mI (9192) MAIN: Accel [raw]: X=  1396  Y= -1154  Z=  1950[0m
+[0;32mI (9192) MAIN: Gyro  [raw]: X=   -28  Y=   229  Z=   -38[0m
+[0;32mI (9192) MAIN: Temp  [raw]: 1264  (24.79 °C)[0m
+[0;32mI (9292) MAIN: Accel [raw]: X=  1028  Y=  -168  Z=  2970[0m
+[0;32mI (9292) MAIN: Gyro  [raw]: X=   -38  Y= -1116  Z=   -98[0m
+[0;32mI (9292) MAIN: Temp  [raw]: 1360  (25.07 °C)[0m
+[0;32mI (9392) MAIN: Accel [raw]: X=   926  Y=  -570  Z=  3530[0m
+[0;32mI (9392) MAIN: Gyro  [raw]: X=    30  Y= -1316  Z=   -26[0m
+[0;32mI (9392) MAIN: Temp  [raw]: 1264  (24.79 °C)[0m
+[0;32mI (9492) MAIN: Accel [raw]: X=  1146  Y=  -346  Z=  3312[0m
+[0;32mI (9492) MAIN: Gyro  [raw]: X=    22  Y= -1152  Z=    49[0m
+[0;32mI (9492) MAIN: Temp  [raw]: 1328  (24.98 °C)[0m
+[0;32mI (9592) MAIN: Accel [raw]: X=  3312  Y=  -944  Z=  2324[0m
+[0;32mI (9592) MAIN: Gyro  [raw]: X=   294  Y= -3028  Z=   503[0m
+[0;32mI (9592) MAIN: Temp  [raw]: 1408  (25.22 °C)[0m
+[0;32mI (9692) MAIN: Accel [raw]: X=  3380  Y=  -466  Z=  2416[0m
+[0;32mI (9692) MAIN: Gyro  [raw]: X=  2116  Y= -3387  Z=   612[0m
+[0;32mI (9692) MAIN: Temp  [raw]: 1328  (24.98 °C)[0m
+[0;32mI (9792) MAIN: Accel [raw]: X=  3716  Y=   -90  Z=  1364[0m
+[0;32mI (9792) MAIN: Gyro  [raw]: X=  1726  Y= -1772  Z=   899[0m
+[0;32mI (9792) MAIN: Temp  [raw]: 1200  (24.59 °C)[0m
+[0;32mI (9892) MAIN: Accel [raw]: X=  3636  Y=    16  Z=   642[0m
+[0;32mI (9892) MAIN: Gyro  [raw]: X=  2670  Y=  -950  Z=   866[0m
+[0;32mI (9892) MAIN: Temp  [raw]: 1376  (25.12 °C)[0m
+[0;32mI (9992) MAIN: Accel [raw]: X=  4300  Y=    42  Z=  -812[0m
+[0;32mI (9992) MAIN: Gyro  [raw]: X=  2450  Y=  -729  Z=  1175[0m
+[0;32mI (9992) MAIN: Temp  [raw]: 1312  (24.93 °C)[0m
+[0;32mI (10092) MAIN: Accel [raw]: X=  3968  Y=  -122  Z=  -180[0m
+[0;32mI (10092) MAIN: Gyro  [raw]: X=   957  Y=  -344  Z=  1078[0m
+[0;32mI (10092) MAIN: Temp  [raw]: 1376  (25.12 °C)[0m
+[0;32mI (10192) MAIN: Accel [raw]: X=  3744  Y=  -800  Z=  -426[0m
+[0;32mI (10192) MAIN: Gyro  [raw]: X=   -69  Y=   196  Z=   868[0m
+[0;32mI (10192) MAIN: Temp  [raw]: 1328  (24.98 °C)[0m
+[0;32mI (10292) MAIN: Accel [raw]: X=  3860  Y= -1334  Z=  -192[0m
+[0;32mI (10292) MAIN: Gyro  [raw]: X=     0  Y=  -457  Z=  1271[0m
+[0;32mI (10292) MAIN: Temp  [raw]: 1312  (24.93 °C)[0m
+[0;32mI (10392) MAIN: Accel [raw]: X=  3784  Y= -2082  Z=   -98[0m
+[0;32mI (10392) MAIN: Gyro  [raw]: X=  -190  Y=   128  Z=  1754[0m
+[0;32mI (10392) MAIN: Temp  [raw]: 1296  (24.88 °C)[0m
+[0;32mI (10492) MAIN: Accel [raw]: X=  3332  Y= -2812  Z=  -188[0m
+[0;32mI (10492) MAIN: Gyro  [raw]: X=   -43  Y=   227  Z=  2052[0m
+[0;32mI (10492) MAIN: Temp  [raw]: 1328  (24.98 °C)[0m
+[0;32mI (10592) MAIN: Accel [raw]: X=  2770  Y= -3180  Z=  -238[0m
+[0;32mI (10592) MAIN: Gyro  [raw]: X=   -57  Y=   167  Z=  1757[0m
+[0;32mI (10592) MAIN: Temp  [raw]: 1376  (25.12 °C)[0m
+[0;32mI (10692) MAIN: Accel [raw]: X=  2586  Y= -3850  Z=  -680[0m
+[0;32mI (10692) MAIN: Gyro  [raw]: X=   -49  Y=   349  Z=  1620[0m
+[0;32mI (10692) MAIN: Temp  [raw]: 1312  (24.93 °C)[0m
+[0;32mI (10792) MAIN: Accel [raw]: X=  1822  Y= -4098  Z=  -278[0m
+[0;32mI (10792) MAIN: Gyro  [raw]: X=  -220  Y=   383  Z=  1307[0m
+[0;32mI (10792) MAIN: Temp  [raw]: 1376  (25.12 °C)[0m
+[0;32mI (10892) MAIN: Accel [raw]: X=  1416  Y= -4294  Z=  -252[0m
+[0;32mI (10892) MAIN: Gyro  [raw]: X=   -86  Y=    67  Z=   767[0m
+[0;32mI (10892) MAIN: Temp  [raw]: 1264  (24.79 °C)[0m
+[0;32mI (10992) MAIN: Accel [raw]: X=  1004  Y= -4442  Z=  -218[0m
+[0;32mI (10992) MAIN: Gyro  [raw]: X=    -7  Y=  -152  Z=   605[0m
+[0;32mI (10992) MAIN: Temp  [raw]: 1328  (24.98 °C)[0m
+[0;32mI (11092) MAIN: Accel [raw]: X=   516  Y= -4108  Z=    54[0m
+[0;32mI (11092) MAIN: Gyro  [raw]: X=   -93  Y=  -340  Z=   866[0m
+[0;32mI (11092) MAIN: Temp  [raw]: 1328  (24.98 °C)[0m
+[0;32mI (11192) MAIN: Accel [raw]: X=   262  Y= -4370  Z=  -134[0m
+[0;32mI (11192) MAIN: Gyro  [raw]: X=    30  Y=  -126  Z=   625[0m
+[0;32mI (11192) MAIN: Temp  [raw]: 1424  (25.27 °C)[0m
+[0;32mI (11292) MAIN: Accel [raw]: X=   144  Y= -4378  Z=  -322[0m
+[0;32mI (11292) MAIN: Gyro  [raw]: X=    83  Y=  -240  Z=    43[0m
+[0;32mI (11292) MAIN: Temp  [raw]: 1376  (25.12 °C)[0m
+[0;32mI (11392) MAIN: Accel [raw]: X=  -544  Y= -3980  Z=  -138[0m
+[0;32mI (11392) MAIN: Gyro  [raw]: X=   286  Y=  -297  Z=   267[0m
+[0;32mI (11392) MAIN: Temp  [raw]: 1312  (24.93 °C)[0m
+[0;32mI (11492) MAIN: Accel [raw]: X=    46  Y= -3774  Z=  -274[0m
+[0;32mI (11492) MAIN: Gyro  [raw]: X=  -177  Y=   252  Z=  -189[0m
+[0;32mI (11492) MAIN: Temp  [raw]: 1312  (24.93 °C)[0m
+[0;32mI (11592) MAIN: Accel [raw]: X=    -8  Y= -4680  Z=  -182[0m
+[0;32mI (11592) MAIN: Gyro  [raw]: X=   -95  Y=    33  Z=    29[0m
+[0;32mI (11592) MAIN: Temp  [raw]: 1312  (24.93 °C)[0m
+[0;32mI (11692) MAIN: Accel [raw]: X=  -380  Y= -4314  Z=  -146[0m
+[0;32mI (11692) MAIN: Gyro  [raw]: X=  -107  Y=    63  Z=   -16[0m
+[0;32mI (11692) MAIN: Temp  [raw]: 1360  (25.07 °C)[0m
+[0;32mI (11792) MAIN: Accel [raw]: X=   652  Y= -5822  Z=  -380[0m
+[0;32mI (11792) MAIN: Gyro  [raw]: X=   431  Y=   596  Z= -2221[0m
+[0;32mI (11792) MAIN: Temp  [raw]: 1424  (25.27 °C)[0m
+[0;32mI (11892) MAIN: Accel [raw]: X=  2502  Y= -4416  Z=  -284[0m
+[0;32mI (11892) MAIN: Gyro  [raw]: X=  -183  Y=    39  Z= -5518[0m
+[0;32mI (11892) MAIN: Temp  [raw]: 1360  (25.07 °C)[0m
+[0;32mI (11992) MAIN: Accel [raw]: X=  4270  Y= -2826  Z=   -68[0m
+[0;32mI (11992) MAIN: Gyro  [raw]: X=   485  Y= -1670  Z= -6488[0m
+[0;32mI (11992) MAIN: Temp  [raw]: 1408  (25.22 °C)[0m
+[0;32mI (12092) MAIN: Accel [raw]: X=  4152  Y=  -704  Z=  -168[0m
+[0;32mI (12092) MAIN: Gyro  [raw]: X=  -856  Y=   899  Z= -6985[0m
+[0;32mI (12092) MAIN: Temp  [raw]: 1296  (24.88 °C)[0m
+[0;32mI (12192) MAIN: Accel [raw]: X=   728  Y=  1642  Z=  -112[0m
+[0;32mI (12192) MAIN: Gyro  [raw]: X=  -827  Y=  1966  Z= -8117[0m
+[0;32mI (12192) MAIN: Temp  [raw]: 1312  (24.93 °C)[0m
+[0;32mI (12292) MAIN: Accel [raw]: X= -2206  Y=  1154  Z=   480[0m
+[0;32mI (12292) MAIN: Gyro  [raw]: X=  -129  Y=   798  Z= -6275[0m
+[0;32mI (12292) MAIN: Temp  [raw]: 1408  (25.22 °C)[0m
+[0;32mI (12392) MAIN: Accel [raw]: X= -3026  Y=  1344  Z=  -374[0m
+[0;32mI (12392) MAIN: Gyro  [raw]: X= -1433  Y=   158  Z= -4468[0m
+[0;32mI (12392) MAIN: Temp  [raw]: 1424  (25.27 °C)[0m
+[0;32mI (12492) MAIN: Accel [raw]: X= -4968  Y=  2208  Z=  1354[0m
+[0;32mI (12492) MAIN: Gyro  [raw]: X= -2064  Y=  1388  Z=  -911[0m
+[0;32mI (12492) MAIN: Temp  [raw]: 1376  (25.12 °C)[0m
+[0;32mI (12592) MAIN: Accel [raw]: X= -6154  Y=   622  Z=  2570[0m
+[0;32mI (12592) MAIN: Gyro  [raw]: X=  -596  Y=  1093  Z= -1440[0m
+[0;32mI (12592) MAIN: Temp  [raw]: 1360  (25.07 °C)[0m
+[0;32mI (12692) MAIN: Accel [raw]: X= -4470  Y=  -544  Z=   564[0m
+[0;32mI (12692) MAIN: Gyro  [raw]: X=   739  Y=   587  Z= -1374[0m
+[0;32mI (12692) MAIN: Temp  [raw]: 1296  (24.88 °C)[0m
+[0;32mI (12792) MAIN: Accel [raw]: X= -3488  Y= -1158  Z=  -612[0m
+[0;32mI (12792) MAIN: Gyro  [raw]: X=    84  Y=  1146  Z= -1319[0m
+[0;32mI (12792) MAIN: Temp  [raw]: 1296  (24.88 °C)[0m
+[0;32mI (12892) MAIN: Accel [raw]: X= -4146  Y= -1722  Z=  -890[0m
+[0;32mI (12892) MAIN: Gyro  [raw]: X=   758  Y=   763  Z= -1214[0m
+[0;32mI (12892) MAIN: Temp  [raw]: 1408  (25.22 °C)[0m
+[0;32mI (12992) MAIN: Accel [raw]: X= -4172  Y= -2186  Z=  -888[0m
+[0;32mI (12992) MAIN: Gyro  [raw]: X=   143  Y=   539  Z=   -93[0m
+[0;32mI (12992) MAIN: Temp  [raw]: 1424  (25.27 °C)[0m
+[0;32mI (13092) MAIN: Accel [raw]: X= -3622  Y= -2028  Z= -1290[0m
+[0;32mI (13092) MAIN: Gyro  [raw]: X=    21  Y=    90  Z=   243[0m
+[0;32mI (13092) MAIN: Temp  [raw]: 1408  (25.22 °C)[0m
+[0;32mI (13192) MAIN: Accel [raw]: X= -3162  Y= -2016  Z= -1584[0m
+[0;32mI (13192) MAIN: Gyro  [raw]: X=   250  Y=   212  Z=   946[0m
+[0;32mI (13192) MAIN: Temp  [raw]: 1328  (24.98 °C)[0m
+[0;32mI (13292) MAIN: Accel [raw]: X= -2916  Y= -1034  Z= -2572[0m
+[0;32mI (13292) MAIN: Gyro  [raw]: X= -2050  Y=  1481  Z=  2351[0m
+[0;32mI (13292) MAIN: Temp  [raw]: 1312  (24.93 °C)[0m
+[0;32mI (13392) MAIN: Accel [raw]: X= -3558  Y=   452  Z= -1970[0m
+[0;32mI (13392) MAIN: Gyro  [raw]: X= -1330  Y=   365  Z=  1655[0m
+[0;32mI (13392) MAIN: Temp  [raw]: 1296  (24.88 °C)[0m
+[0;32mI (13492) MAIN: Accel [raw]: X= -2922  Y=   918  Z= -1682[0m
+[0;32mI (13492) MAIN: Gyro  [raw]: X=    70  Y=  1440  Z=   256[0m
+[0;32mI (13492) MAIN: Temp  [raw]: 1424  (25.27 °C)[0m
+[0;32mI (13592) MAIN: Accel [raw]: X= -3354  Y=   780  Z= -2650[0m
+[0;32mI (13592) MAIN: Gyro  [raw]: X=  1160  Y=  2000  Z=  -446[0m
+[0;32mI (13592) MAIN: Temp  [raw]: 1408  (25.22 °C)[0m
+[0;32mI (13692) MAIN: Accel [raw]: X= -2276  Y=   -90  Z= -3956[0m
+[0;32mI (13692) MAIN: Gyro  [raw]: X=   108  Y=  2398  Z=  -321[0m
+[0;32mI (13692) MAIN: Temp  [raw]: 1376  (25.12 °C)[0m
+[0;32mI (13792) MAIN: Accel [raw]: X= -1574  Y=  -338  Z= -4044[0m
+[0;32mI (13792) MAIN: Gyro  [raw]: X=    28  Y=   884  Z=  -130[0m
+[0;32mI (13792) MAIN: Temp  [raw]: 1376  (25.12 °C)[0m
+[0;32mI (13892) MAIN: Accel [raw]: X= -1584  Y=  -210  Z= -3778[0m
+[0;32mI (13892) MAIN: Gyro  [raw]: X=  -207  Y=   888  Z=    45[0m
+[0;32mI (13892) MAIN: Temp  [raw]: 1264  (24.79 °C)[0m
+[0;32mI (13992) MAIN: Accel [raw]: X= -1282  Y=  -182  Z= -4244[0m
+[0;32mI (13992) MAIN: Gyro  [raw]: X=   965  Y=  1618  Z=   308[0m
+[0;32mI (13992) MAIN: Temp  [raw]: 1312  (24.93 °C)[0m
+[0;32mI (14092) MAIN: Accel [raw]: X=  -630  Y=  -474  Z= -5748[0m
+[0;32mI (14092) MAIN: Gyro  [raw]: X=  -285  Y=   550  Z=   129[0m
+[0;32mI (14092) MAIN: Temp  [raw]: 1312  (24.93 °C)[0m
+[0;32mI (14192) MAIN: Accel [raw]: X=  -504  Y=  -194  Z= -4966[0m
+[0;32mI (14192) MAIN: Gyro  [raw]: X=  -190  Y= -1376  Z=    81[0m
+[0;32mI (14192) MAIN: Temp  [raw]: 1312  (24.93 °C)[0m
+[0;32mI (14292) MAIN: Accel [raw]: X= -1396  Y=    28  Z= -4342[0m
+[0;32mI (14292) MAIN: Gyro  [raw]: X=  -960  Y= -1783  Z=   -86[0m
+[0;32mI (14292) MAIN: Temp  [raw]: 1328  (24.98 °C)[0m
+[0;32mI (14392) MAIN: Accel [raw]: X= -2200  Y=   280  Z= -3960[0m
+[0;32mI (14392) MAIN: Gyro  [raw]: X= -1099  Y= -2392  Z=  -428[0m
+[0;32mI (14392) MAIN: Temp  [raw]: 1328  (24.98 °C)[0m
+[0;32mI (14492) MAIN: Accel [raw]: X= -2890  Y=   368  Z= -3232[0m
+[0;32mI (14492) MAIN: Gyro  [raw]: X=  -589  Y= -3278  Z=   -93[0m
+[0;32mI (14492) MAIN: Temp  [raw]: 1264  (24.79 °C)[0m
+[0;32mI (14592) MAIN: Accel [raw]: X= -3732  Y=   416  Z= -1306[0m
+[0;32mI (14592) MAIN: Gyro  [raw]: X=  -938  Y= -4053  Z=   857[0m
+[0;32mI (14592) MAIN: Temp  [raw]: 1328  (24.98 °C)[0m
+[0;32mI (14692) MAIN: Accel [raw]: X= -2894  Y=   602  Z=   866[0m
+[0;32mI (14692) MAIN: Gyro  [raw]: X=    88  Y= -3124  Z=   896[0m
+[0;32mI (14692) MAIN: Temp  [raw]: 1408  (25.22 °C)[0m
+[0;32mI (14792) MAIN: Accel [raw]: X= -2874  Y=  1444  Z=  1758[0m
+[0;32mI (14792) MAIN: Gyro  [raw]: X=   553  Y= -1741  Z=   602[0m
+[0;32mI (14792) MAIN: Temp  [raw]: 1440  (25.31 °C)[0m
+[0;32mI (14892) MAIN: Accel [raw]: X= -2486  Y=  1854  Z=  1798[0m
+[0;32mI (14892) MAIN: Gyro  [raw]: X=  -552  Y= -1746  Z=  1043[0m
+[0;32mI (14892) MAIN: Temp  [raw]: 1488  (25.46 °C)[0m
+[0;32mI (14992) MAIN: Accel [raw]: X= -1920  Y=  1822  Z=  2418[0m
+[0;32mI (14992) MAIN: Gyro  [raw]: X=  -357  Y= -1329  Z=   655[0m
+[0;32mI (14992) MAIN: Temp  [raw]: 1328  (24.98 °C)[0m
+[0;32mI (15092) MAIN: Accel [raw]: X= -1836  Y=  1824  Z=  2680[0m
+[0;32mI (15092) MAIN: Gyro  [raw]: X=   335  Y=  -675  Z=   291[0m
+[0;32mI (15092) MAIN: Temp  [raw]: 1328  (24.98 °C)[0m
+[0;32mI (15192) MAIN: Accel [raw]: X= -1702  Y=  1844  Z=  2950[0m
+[0;32mI (15192) MAIN: Gyro  [raw]: X=    64  Y=  -278  Z=   448[0m
+[0;32mI (15192) MAIN: Temp  [raw]: 1264  (24.79 °C)[0m
+[0;32mI (15292) MAIN: Accel [raw]: X= -1328  Y=  1860  Z=  2694[0m
+[0;32mI (15292) MAIN: Gyro  [raw]: X=    27  Y=   288  Z=   682[0m
+[0;32mI (15292) MAIN: Temp  [raw]: 1424  (25.27 °C)[0m
+[0;32mI (15392) MAIN: Accel [raw]: X= -1238  Y=  2226  Z=  2396[0m
+[0;32mI (15392) MAIN: Gyro  [raw]: X=   320  Y=    66  Z=   884[0m
+[0;32mI (15392) MAIN: Temp  [raw]: 1360  (25.07 °C)[0m
+[0;32mI (15492) MAIN: Accel [raw]: X=  -764  Y=  2478  Z=  2212[0m
+[0;32mI (15492) MAIN: Gyro  [raw]: X=   600  Y=  -233  Z=  1170[0m
+[0;32mI (15492) MAIN: Temp  [raw]: 1408  (25.22 °C)[0m
+[0;32mI (15592) MAIN: Accel [raw]: X=  -328  Y=  3512  Z=  1918[0m
+[0;32mI (15592) MAIN: Gyro  [raw]: X=   951  Y=  -390  Z=   622[0m
+[0;32mI (15592) MAIN: Temp  [raw]: 1424  (25.27 °C)[0m
+[0;32mI (15692) MAIN: Accel [raw]: X=    -2  Y=  3456  Z=  1754[0m
+[0;32mI (15692) MAIN: Gyro  [raw]: X=   373  Y=  -302  Z=   -55[0m
+[0;32mI (15692) MAIN: Temp  [raw]: 1296  (24.88 °C)[0m
+[0;32mI (15792) MAIN: Accel [raw]: X=  -410  Y=  3206  Z=  1846[0m
+[0;32mI (15792) MAIN: Gyro  [raw]: X=  -183  Y=   -63  Z=     3[0m
+[0;32mI (15792) MAIN: Temp  [raw]: 1312  (24.93 °C)[0m
+[0;32mI (15892) MAIN: Accel [raw]: X=  -322  Y=  2652  Z=  2090[0m
+[0;32mI (15892) MAIN: Gyro  [raw]: X= -1030  Y=   550  Z=   216[0m
+[0;32mI (15892) MAIN: Temp  [raw]: 1376  (25.12 °C)[0m
+[0;32mI (15992) MAIN: Accel [raw]: X=  -728  Y=  2816  Z=  2420[0m
+[0;32mI (15992) MAIN: Gyro  [raw]: X= -1246  Y=   114  Z=   136[0m
+[0;32mI (15992) MAIN: Temp  [raw]: 1328  (24.98 °C)[0m
+[0;32mI (16092) MAIN: Accel [raw]: X=  -102  Y=  2346  Z=  2906[0m
+[0;32mI (16092) MAIN: Gyro  [raw]: X=  -515  Y=  -309  Z=   430[0m
+[0;32mI (16092) MAIN: Temp  [raw]: 1424  (25.27 °C)[0m
+[0;32mI (16192) MAIN: Accel [raw]: X=   248  Y=  2360  Z=  3176[0m
+[0;32mI (16192) MAIN: Gyro  [raw]: X= -1868  Y=   456  Z=   363[0m
+[0;32mI (16192) MAIN: Temp  [raw]: 1376  (25.12 °C)[0m
+[0;32mI (16292) MAIN: Accel [raw]: X=  -620  Y=  1164  Z=  3636[0m
+[0;32mI (16292) MAIN: Gyro  [raw]: X= -2051  Y=  1121  Z=   405[0m
+[0;32mI (16292) MAIN: Temp  [raw]: 1360  (25.07 °C)[0m
+[0;32mI (16392) MAIN: Accel [raw]: X= -1066  Y=   530  Z=  3540[0m
+[0;32mI (16392) MAIN: Gyro  [raw]: X= -1010  Y=   610  Z=  -566[0m
+[0;32mI (16392) MAIN: Temp  [raw]: 1328  (24.98 °C)[0m
+[0;32mI (16492) MAIN: Accel [raw]: X= -1050  Y=   -66  Z=  4204[0m
+[0;32mI (16492) MAIN: Gyro  [raw]: X=  -696  Y=  -110  Z=  -119[0m
+[0;32mI (16492) MAIN: Temp  [raw]: 1376  (25.12 °C)[0m
+[0;32mI (16592) MAIN: Accel [raw]: X=  -524  Y=  -400  Z=  4246[0m
+[0;32mI (16592) MAIN: Gyro  [raw]: X= -1938  Y=  -335  Z=   390[0m
+[0;32mI (16592) MAIN: Temp  [raw]: 1408  (25.22 °C)[0m
+[0;32mI (16692) MAIN: Accel [raw]: X=  -552  Y= -1878  Z=  2952[0m
+[0;32mI (16692) MAIN: Gyro  [raw]: X= -1254  Y=  -269  Z=   883[0m
+[0;32mI (16692) MAIN: Temp  [raw]: 1408  (25.22 °C)[0m
+[0;32mI (16792) MAIN: Accel [raw]: X= -1056  Y= -1076  Z=  3618[0m
+[0;32mI (16792) MAIN: Gyro  [raw]: X=   880  Y=  -940  Z=   277[0m
+[0;32mI (16792) MAIN: Temp  [raw]: 1408  (25.22 °C)[0m
+[0;32mI (16892) MAIN: Accel [raw]: X=  -892  Y=  -798  Z=  5914[0m
+[0;32mI (16892) MAIN: Gyro  [raw]: X= -1785  Y= -1572  Z=    90[0m
+[0;32mI (16892) MAIN: Temp  [raw]: 1360  (25.07 °C)[0m
+[0;32mI (16992) MAIN: Accel [raw]: X=   228  Y= -2266  Z=  3126[0m
+[0;32mI (16992) MAIN: Gyro  [raw]: X= -1976  Y= -1296  Z=   681[0m
+[0;32mI (16992) MAIN: Temp  [raw]: 1312  (24.93 °C)[0m
+[0;32mI (17092) MAIN: Accel [raw]: X=  -392  Y= -2010  Z=  4844[0m
+[0;32mI (17092) MAIN: Gyro  [raw]: X= -2734  Y= -1597  Z=   868[0m
+[0;32mI (17092) MAIN: Temp  [raw]: 1504  (25.50 °C)[0m
+[0;32mI (17192) MAIN: Accel [raw]: X=  1618  Y= -3616  Z=  2534[0m
+[0;32mI (17192) MAIN: Gyro  [raw]: X= -1151  Y=  1114  Z=   282[0m
+[0;32mI (17192) MAIN: Temp  [raw]: 1376  (25.12 °C)[0m
+[0;32mI (17292) MAIN: Accel [raw]: X=   520  Y= -3270  Z=  1804[0m
+[0;32mI (17292) MAIN: Gyro  [raw]: X=  -613  Y=  -444  Z=   599[0m
+[0;32mI (17292) MAIN: Temp  [raw]: 1328  (24.98 °C)[0m
+[0;32mI (17392) MAIN: Accel [raw]: X=  -314  Y= -3822  Z=  2252[0m
+[0;32mI (17392) MAIN: Gyro  [raw]: X= -1282  Y=   333  Z=   375[0m
+[0;32mI (17392) MAIN: Temp  [raw]: 1440  (25.31 °C)[0m
+[0;32mI (17492) MAIN: Accel [raw]: X=   -88  Y= -4192  Z=  1194[0m
+[0;32mI (17492) MAIN: Gyro  [raw]: X= -1653  Y=    71  Z=  -167[0m
+[0;32mI (17492) MAIN: Temp  [raw]: 1312  (24.93 °C)[0m
+[0;32mI (17592) MAIN: Accel [raw]: X=   180  Y= -4296  Z=   436[0m
+[0;32mI (17592) MAIN: Gyro  [raw]: X= -1536  Y=   174  Z=  -126[0m
+[0;32mI (17592) MAIN: Temp  [raw]: 1328  (24.98 °C)[0m
+[0;32mI (17692) MAIN: Accel [raw]: X=    50  Y= -4364  Z=  -148[0m
+[0;32mI (17692) MAIN: Gyro  [raw]: X= -1450  Y=   413  Z=  -128[0m
+[0;32mI (17692) MAIN: Temp  [raw]: 1408  (25.22 °C)[0m
+[0;32mI (17792) MAIN: Accel [raw]: X=  -514  Y= -4582  Z=   296[0m
+[0;32mI (17792) MAIN: Gyro  [raw]: X= -1690  Y=   204  Z=  -647[0m
+[0;32mI (17792) MAIN: Temp  [raw]: 1408  (25.22 °C)[0m
+[0;32mI (17892) MAIN: Accel [raw]: X=   600  Y= -4342  Z= -1446[0m
+[0;32mI (17892) MAIN: Gyro  [raw]: X=   -53  Y=  -358  Z=    64[0m
+[0;32mI (17892) MAIN: Temp  [raw]: 1360  (25.07 °C)[0m
+[0;32mI (17992) MAIN: Accel [raw]: X=   462  Y= -4566  Z= -1848[0m
+[0;32mI (17992) MAIN: Gyro  [raw]: X=  -534  Y=   -87  Z=   556[0m
+[0;32mI (17992) MAIN: Temp  [raw]: 1424  (25.27 °C)[0m
+[0;32mI (18092) MAIN: Accel [raw]: X=   150  Y= -4586  Z= -1930[0m
+[0;32mI (18092) MAIN: Gyro  [raw]: X=   300  Y=  -164  Z=  1126[0m
+[0;32mI (18092) MAIN: Temp  [raw]: 1264  (24.79 °C)[0m
+[0;32mI (18192) MAIN: Accel [raw]: X=  -970  Y= -4218  Z=  -906[0m
+[0;32mI (18192) MAIN: Gyro  [raw]: X=   146  Y=    -4  Z=  1799[0m
+[0;32mI (18192) MAIN: Temp  [raw]: 1264  (24.79 °C)[0m
+[0;32mI (18292) MAIN: Accel [raw]: X= -3450  Y= -4134  Z=   396[0m
+[0;32mI (18292) MAIN: Gyro  [raw]: X=  1292  Y=  -584  Z=  1675[0m
+[0;32mI (18292) MAIN: Temp  [raw]: 1376  (25.12 °C)[0m
+[0;32mI (18392) MAIN: Accel [raw]: X= -2072  Y= -3846  Z= -1472[0m
+[0;32mI (18392) MAIN: Gyro  [raw]: X=   325  Y=  -525  Z=  1738[0m
+[0;32mI (18392) MAIN: Temp  [raw]: 1440  (25.31 °C)[0m
+[0;32mI (18492) MAIN: Accel [raw]: X= -2746  Y= -2622  Z=  -830[0m
+[0;32mI (18492) MAIN: Gyro  [raw]: X=   301  Y=  -593  Z=   980[0m
+[0;32mI (18492) MAIN: Temp  [raw]: 1376  (25.12 °C)[0m
+[0;32mI (18592) MAIN: Accel [raw]: X= -3002  Y= -3684  Z=  -204[0m
+[0;32mI (18592) MAIN: Gyro  [raw]: X=   376  Y=  -764  Z=   410[0m
+[0;32mI (18592) MAIN: Temp  [raw]: 1424  (25.27 °C)[0m
+[0;32mI (18692) MAIN: Accel [raw]: X= -2994  Y= -2484  Z=  -286[0m
+[0;32mI (18692) MAIN: Gyro  [raw]: X=   131  Y=  -590  Z=   916[0m
+[0;32mI (18692) MAIN: Temp  [raw]: 1328  (24.98 °C)[0m
+[0;32mI (18792) MAIN: Accel [raw]: X= -2958  Y= -2056  Z=  -468[0m
+[0;32mI (18792) MAIN: Gyro  [raw]: X=   113  Y=   121  Z=  1618[0m
+[0;32mI (18792) MAIN: Temp  [raw]: 1312  (24.93 °C)[0m
+[0;32mI (18892) MAIN: Accel [raw]: X= -3324  Y= -1978  Z=  -386[0m
+[0;32mI (18892) MAIN: Gyro  [raw]: X=  -224  Y=   424  Z=  2272[0m
+[0;32mI (18892) MAIN: Temp  [raw]: 1440  (25.31 °C)[0m
+[0;32mI (18992) MAIN: Accel [raw]: X= -3412  Y= -2058  Z=  -634[0m
+[0;32mI (18992) MAIN: Gyro  [raw]: X=  -995  Y=  1947  Z=   117[0m
+[0;32mI (18992) MAIN: Temp  [raw]: 1408  (25.22 °C)[0m
+[0;32mI (19092) MAIN: Accel [raw]: X= -4200  Y= -2072  Z= -2128[0m
+[0;32mI (19092) MAIN: Gyro  [raw]: X=  -878  Y=  4159  Z=   -81[0m
+[0;32mI (19092) MAIN: Temp  [raw]: 1424  (25.27 °C)[0m
+[0;32mI (19192) MAIN: Accel [raw]: X= -2488  Y= -1246  Z= -3530[0m
+[0;32mI (19192) MAIN: Gyro  [raw]: X=   262  Y=  2423  Z=    39[0m
+[0;32mI (19192) MAIN: Temp  [raw]: 1440  (25.31 °C)[0m
+[0;32mI (19292) MAIN: Accel [raw]: X= -1716  Y= -1356  Z= -4060[0m
+[0;32mI (19292) MAIN: Gyro  [raw]: X=   116  Y=  1297  Z=  -127[0m
+[0;32mI (19292) MAIN: Temp  [raw]: 1440  (25.31 °C)[0m
+[0;32mI (19392) MAIN: Accel [raw]: X= -1980  Y= -1512  Z= -4598[0m
+[0;32mI (19392) MAIN: Gyro  [raw]: X=   291  Y=  -496  Z=   -42[0m
+[0;32mI (19392) MAIN: Temp  [raw]: 1360  (25.07 °C)[0m
+[0;32mI (19492) MAIN: Accel [raw]: X= -2536  Y=  -984  Z= -3814[0m
+[0;32mI (19492) MAIN: Gyro  [raw]: X=   720  Y= -2582  Z=   378[0m
+[0;32mI (19492) MAIN: Temp  [raw]: 1472  (25.41 °C)[0m
+[0;32mI (19592) MAIN: Accel [raw]: X= -2850  Y=  -702  Z= -4318[0m
+[0;32mI (19592) MAIN: Gyro  [raw]: X=  -171  Y= -1383  Z=   947[0m
+[0;32mI (19592) MAIN: Temp  [raw]: 1424  (25.27 °C)[0m
+[0;32mI (19692) MAIN: Accel [raw]: X= -2304  Y=  -584  Z= -2780[0m
+[0;32mI (19692) MAIN: Gyro  [raw]: X= -1373  Y=   223  Z=  1056[0m
+[0;32mI (19692) MAIN: Temp  [raw]: 1472  (25.41 °C)[0m
+[0;32mI (19792) MAIN: Accel [raw]: X= -2994  Y=  -344  Z= -2892[0m
+[0;32mI (19792) MAIN: Gyro  [raw]: X=   131  Y= -2402  Z=  1262[0m
+[0;32mI (19792) MAIN: Temp  [raw]: 1376  (25.12 °C)[0m
+[0;32mI (19892) MAIN: Accel [raw]: X= -3964  Y=  -342  Z= -1648[0m
+[0;32mI (19892) MAIN: Gyro  [raw]: X=    11  Y= -1486  Z=   803[0m
+[0;32mI (19892) MAIN: Temp  [raw]: 1360  (25.07 °C)[0m
+[0;32mI (19992) MAIN: Accel [raw]: X= -4294  Y=  -280  Z=  -612[0m
+[0;32mI (19992) MAIN: Gyro  [raw]: X=   -45  Y= -1281  Z=   481[0m
+[0;32mI (19992) MAIN: Temp  [raw]: 1360  (25.07 °C)[0m
+[0;32mI (20092) MAIN: Accel [raw]: X= -3902  Y=    20  Z=  -224[0m
+[0;32mI (20092) MAIN: Gyro  [raw]: X=    56  Y= -1059  Z=   366[0m
+[0;32mI (20092) MAIN: Temp  [raw]: 1376  (25.12 °C)[0m
+[0;32mI (20192) MAIN: Accel [raw]: X= -3740  Y=   340  Z=  -576[0m
+[0;32mI (20192) MAIN: Gyro  [raw]: X=   607  Y= -1290  Z=   646[0m
+[0;32mI (20192) MAIN: Temp  [raw]: 1408  (25.22 °C)[0m
+[0;32mI (20292) MAIN: Accel [raw]: X= -3804  Y=   836  Z=   234[0m
+[0;32mI (20292) MAIN: Gyro  [raw]: X=   522  Y=  -207  Z=   850[0m
+[0;32mI (20292) MAIN: Temp  [raw]: 1376  (25.12 °C)[0m
+[0;32mI (20392) MAIN: Accel [raw]: X= -3876  Y=  1734  Z=   618[0m
+[0;32mI (20392) MAIN: Gyro  [raw]: X=   325  Y=  -522  Z=  1118[0m
+[0;32mI (20392) MAIN: Temp  [raw]: 1408  (25.22 °C)[0m
+[0;32mI (20492) MAIN: Accel [raw]: X= -3516  Y=  1956  Z=   466[0m
+[0;32mI (20492) MAIN: Gyro  [raw]: X=  -105  Y=   108  Z=   783[0m
+[0;32mI (20492) MAIN: Temp  [raw]: 1360  (25.07 °C)[0m
+[0;32mI (20592) MAIN: Accel [raw]: X= -3414  Y=  2046  Z=   334[0m
+[0;32mI (20592) MAIN: Gyro  [raw]: X=   -45  Y=   281  Z=   398[0m
+[0;32mI (20592) MAIN: Temp  [raw]: 1408  (25.22 °C)[0m
+[0;32mI (20692) MAIN: Accel [raw]: X= -3172  Y=  1956  Z=   120[0m
+[0;32mI (20692) MAIN: Gyro  [raw]: X=   145  Y=   -27  Z=   409[0m
+[0;32mI (20692) MAIN: Temp  [raw]: 1472  (25.41 °C)[0m
+[0;32mI (20792) MAIN: Accel [raw]: X= -2958  Y=  2158  Z=   120[0m
+[0;32mI (20792) MAIN: Gyro  [raw]: X=    36  Y=  -248  Z=   712[0m
+[0;32mI (20792) MAIN: Temp  [raw]: 1424  (25.27 °C)[0m
+[0;32mI (20892) MAIN: Accel [raw]: X= -2926  Y=  2678  Z=     8[0m
+[0;32mI (20892) MAIN: Gyro  [raw]: X=    27  Y=  -214  Z=   963[0m
+[0;32mI (20892) MAIN: Temp  [raw]: 1408  (25.22 °C)[0m
+[0;32mI (20992) MAIN: Accel [raw]: X= -2772  Y=  3088  Z=   306[0m
+[0;32mI (20992) MAIN: Gyro  [raw]: X=    70  Y=  -286  Z=   431[0m
+[0;32mI (20992) MAIN: Temp  [raw]: 1472  (25.41 °C)[0m
+[0;32mI (21092) MAIN: Accel [raw]: X= -3092  Y=  3138  Z=   588[0m
+[0;32mI (21092) MAIN: Gyro  [raw]: X=   -82  Y=  -772  Z=  -331[0m
+[0;32mI (21092) MAIN: Temp  [raw]: 1408  (25.22 °C)[0m
+[0;32mI (21192) MAIN: Accel [raw]: X= -3190  Y=  2722  Z=   928[0m
+[0;32mI (21192) MAIN: Gyro  [raw]: X=  -488  Y= -1874  Z= -1381[0m
+[0;32mI (21192) MAIN: Temp  [raw]: 1408  (25.22 °C)[0m
+[0;32mI (21292) MAIN: Accel [raw]: X= -2560  Y=  1404  Z=  1512[0m
+[0;32mI (21292) MAIN: Gyro  [raw]: X= -1354  Y= -1694  Z= -2222[0m
+[0;32mI (21292) MAIN: Temp  [raw]: 1376  (25.12 °C)[0m
+[0;32mI (21392) MAIN: Accel [raw]: X= -2696  Y=   760  Z=  1926[0m
+[0;32mI (21392) MAIN: Gyro  [raw]: X=  -386  Y= -1944  Z= -1831[0m
+[0;32mI (21392) MAIN: Temp  [raw]: 1360  (25.07 °C)[0m
+[0;32mI (21492) MAIN: Accel [raw]: X= -1612  Y=   608  Z=  2088[0m
+[0;32mI (21492) MAIN: Gyro  [raw]: X=  1082  Y= -3560  Z= -1418[0m
+[0;32mI (21492) MAIN: Temp  [raw]: 1376  (25.12 °C)[0m
+[0;32mI (21592) MAIN: Accel [raw]: X=    66  Y=   736  Z=  3798[0m
+[0;32mI (21592) MAIN: Gyro  [raw]: X=   648  Y= -2668  Z= -1102[0m
+[0;32mI (21592) MAIN: Temp  [raw]: 1376  (25.12 °C)[0m
+[0;32mI (21692) MAIN: Accel [raw]: X=  -276  Y=   824  Z=  4032[0m
+[0;32mI (21692) MAIN: Gyro  [raw]: X=  1014  Y=   525  Z= -1026[0m
+[0;32mI (21692) MAIN: Temp  [raw]: 1328  (24.98 °C)[0m
+[0;32mI (21792) MAIN: Accel [raw]: X=  -632  Y=  1508  Z=  3484[0m
+[0;32mI (21792) MAIN: Gyro  [raw]: X=  2447  Y=   705  Z= -1201[0m
+[0;32mI (21792) MAIN: Temp  [raw]: 1312  (24.93 °C)[0m
+[0;32mI (21892) MAIN: Accel [raw]: X= -1086  Y=  1620  Z=  2070[0m
+[0;32mI (21892) MAIN: Gyro  [raw]: X=  2059  Y=  3965  Z=  -919[0m
+[0;32mI (21892) MAIN: Temp  [raw]: 1408  (25.22 °C)[0m
+[0;32mI (21992) MAIN: Accel [raw]: X= -1782  Y=  2356  Z=  -152[0m
+[0;32mI (21992) MAIN: Gyro  [raw]: X=  -581  Y=  6944  Z=   604[0m
+[0;32mI (21992) MAIN: Temp  [raw]: 1408  (25.22 °C)[0m
+[0;32mI (22092) MAIN: Accel [raw]: X= -1456  Y=  2698  Z= -2604[0m
+[0;32mI (22092) MAIN: Gyro  [raw]: X= -1867  Y=  5654  Z=  1174[0m
+[0;32mI (22092) MAIN: Temp  [raw]: 1424  (25.27 °C)[0m
+[0;32mI (22192) MAIN: Accel [raw]: X= -1412  Y=  3484  Z= -4160[0m
+[0;32mI (22192) MAIN: Gyro  [raw]: X=   440  Y=   -76  Z=   673[0m
+[0;32mI (22192) MAIN: Temp  [raw]: 1408  (25.22 °C)[0m
+[0;32mI (22292) MAIN: Accel [raw]: X= -2622  Y=  3370  Z= -3428[0m
+[0;32mI (22292) MAIN: Gyro  [raw]: X=  2459  Y= -5535  Z= -1665[0m
+[0;32mI (22292) MAIN: Temp  [raw]: 1424  (25.27 °C)[0m
+[0;32mI (22392) MAIN: Accel [raw]: X= -2018  Y=  2578  Z= -1448[0m
+[0;32mI (22392) MAIN: Gyro  [raw]: X=  3373  Y= -9362  Z= -1579[0m
+[0;32mI (22392) MAIN: Temp  [raw]: 1312  (24.93 °C)[0m
+[0;32mI (22492) MAIN: Accel [raw]: X=     0  Y=  2930  Z=  2900[0m
+[0;32mI (22492) MAIN: Gyro  [raw]: X=  2214  Y= -8213  Z=  -663[0m
+[0;32mI (22492) MAIN: Temp  [raw]: 1424  (25.27 °C)[0m
+[0;32mI (22592) MAIN: Accel [raw]: X=   326  Y=  1870  Z=  4516[0m
+[0;32mI (22592) MAIN: Gyro  [raw]: X=  -392  Y=  3890  Z=   -36[0m
+[0;32mI (22592) MAIN: Temp  [raw]: 1424  (25.27 °C)[0m
+[0;32mI (22692) MAIN: Accel [raw]: X=   -38  Y=  2296  Z=     8[0m
+[0;32mI (22692) MAIN: Gyro  [raw]: X= -3428  Y= 12665  Z=  1806[0m
+[0;32mI (22692) MAIN: Temp  [raw]: 1440  (25.31 °C)[0m
+[0;32mI (22792) MAIN: Accel [raw]: X=  -218  Y=  4176  Z= -2654[0m
+[0;32mI (22792) MAIN: Gyro  [raw]: X= -7071  Y= 10156  Z=  4313[0m
+[0;32mI (22792) MAIN: Temp  [raw]: 1424  (25.27 °C)[0m
+[0;32mI (22892) MAIN: Accel [raw]: X=   716  Y=  5206  Z= -1516[0m
+[0;32mI (22892) MAIN: Gyro  [raw]: X=  1135  Y= -2845  Z=    93[0m
+[0;32mI (22892) MAIN: Temp  [raw]: 1328  (24.98 °C)[0m
+[0;32mI (22992) MAIN: Accel [raw]: X=  -104  Y=  4774  Z= -3066[0m
+[0;32mI (22992) MAIN: Gyro  [raw]: X=  3125  Y= -5849  Z= -2064[0m
+[0;32mI (22992) MAIN: Temp  [raw]: 1408  (25.22 °C)[0m
+[0;32mI (23092) MAIN: Accel [raw]: X=  -272  Y=  3300  Z= -1386[0m
+[0;32mI (23092) MAIN: Gyro  [raw]: X=  3166  Y=-11038  Z= -2655[0m
+[0;32mI (23092) MAIN: Temp  [raw]: 1440  (25.31 °C)[0m
+[0;32mI (23192) MAIN: Accel [raw]: X=  -514  Y=  3054  Z=  3176[0m
+[0;32mI (23192) MAIN: Gyro  [raw]: X=   423  Y= -3924  Z= -1237[0m
+[0;32mI (23192) MAIN: Temp  [raw]: 1408  (25.22 °C)[0m
+[0;32mI (23292) MAIN: Accel [raw]: X= -1360  Y=  2140  Z=  2058[0m
+[0;32mI (23292) MAIN: Gyro  [raw]: X= -3556  Y=  8938  Z=  1183[0m
+[0;32mI (23292) MAIN: Temp  [raw]: 1424  (25.27 °C)[0m
+[0;32mI (23392) MAIN: Accel [raw]: X=   -72  Y=  4022  Z= -2282[0m
+[0;32mI (23392) MAIN: Gyro  [raw]: X= -7606  Y= 12767  Z=  3944[0m
+[0;32mI (23392) MAIN: Temp  [raw]: 1440  (25.31 °C)[0m
+[0;32mI (23492) MAIN: Accel [raw]: X=  -290  Y=  5006  Z= -2336[0m
+[0;32mI (23492) MAIN: Gyro  [raw]: X=  1583  Y= -2092  Z=  1170[0m
+[0;32mI (23492) MAIN: Temp  [raw]: 1296  (24.88 °C)[0m
+[0;32mI (23592) MAIN: Accel [raw]: X=  -296  Y=  4162  Z= -3732[0m
+[0;32mI (23592) MAIN: Gyro  [raw]: X=  4030  Y= -6856  Z= -2335[0m
+[0;32mI (23592) MAIN: Temp  [raw]: 1488  (25.46 °C)[0m
+[0;32mI (23692) MAIN: Accel [raw]: X=  -768  Y=  3056  Z= -1416[0m
+[0;32mI (23692) MAIN: Gyro  [raw]: X=  3725  Y=-11845  Z= -2513[0m
+[0;32mI (23692) MAIN: Temp  [raw]: 1328  (24.98 °C)[0m
+[0;32mI (23792) MAIN: Accel [raw]: X= -1030  Y=  2226  Z=  4524[0m
+[0;32mI (23792) MAIN: Gyro  [raw]: X= -1048  Y= -1637  Z= -1088[0m
+[0;32mI (23792) MAIN: Temp  [raw]: 1360  (25.07 °C)[0m
+[0;32mI (23892) MAIN: Accel [raw]: X= -1300  Y=  1814  Z=   286[0m
+[0;32mI (23892) MAIN: Gyro  [raw]: X= -5723  Y= 11843  Z=  2759[0m
+[0;32mI (23892) MAIN: Temp  [raw]: 1472  (25.41 °C)[0m
+[0;32mI (23992) MAIN: Accel [raw]: X= -1090  Y=  3924  Z= -3178[0m
+[0;32mI (23992) MAIN: Gyro  [raw]: X= -5933  Y=  9821  Z=  4345[0m
+[0;32mI (23992) MAIN: Temp  [raw]: 1408  (25.22 °C)[0m
+[0;32mI (24092) MAIN: Accel [raw]: X=   722  Y=  4472  Z= -3818[0m
+[0;32mI (24092) MAIN: Gyro  [raw]: X=  3291  Y= -5587  Z= -1601[0m
+[0;32mI (24092) MAIN: Temp  [raw]: 1376  (25.12 °C)[0m
+[0;32mI (24192) MAIN: Accel [raw]: X= -1528  Y=  3292  Z= -3600[0m
+[0;32mI (24192) MAIN: Gyro  [raw]: X=  4136  Y=-10627  Z= -2877[0m
+[0;32mI (24192) MAIN: Temp  [raw]: 1376  (25.12 °C)[0m
+[0;32mI (24292) MAIN: Accel [raw]: X= -1048  Y=  3196  Z=  2908[0m
+[0;32mI (24292) MAIN: Gyro  [raw]: X=  2953  Y= -8481  Z= -1591[0m
+[0;32mI (24292) MAIN: Temp  [raw]: 1424  (25.27 °C)[0m
+[0;32mI (24392) MAIN: Accel [raw]: X= -1890  Y=  1174  Z=  3644[0m
+[0;32mI (24392) MAIN: Gyro  [raw]: X= -3088  Y=  7003  Z=   893[0m
+[0;32mI (24392) MAIN: Temp  [raw]: 1328  (24.98 °C)[0m
+[0;32mI (24492) MAIN: Accel [raw]: X=    52  Y=  4308  Z= -3000[0m
+[0;32mI (24492) MAIN: Gyro  [raw]: X= -9414  Y= 14448  Z=  5135[0m
+[0;32mI (24492) MAIN: Temp  [raw]: 1376  (25.12 °C)[0m
+[0;32mI (24592) MAIN: Accel [raw]: X=  -970  Y=  4534  Z= -3248[0m
+[0;32mI (24592) MAIN: Gyro  [raw]: X=  3124  Y= -2687  Z=   542[0m
+[0;32mI (24592) MAIN: Temp  [raw]: 1328  (24.98 °C)[0m
+[0;32mI (24692) MAIN: Accel [raw]: X= -1110  Y=  3738  Z= -4268[0m
+[0;32mI (24692) MAIN: Gyro  [raw]: X=  5805  Y=-11948  Z= -3315[0m
+[0;32mI (24692) MAIN: Temp  [raw]: 1408  (25.22 °C)[0m
+[0;32mI (24792) MAIN: Accel [raw]: X= -1028  Y=  3892  Z=  2840[0m
+[0;32mI (24792) MAIN: Gyro  [raw]: X=  4116  Y= -9956  Z= -1710[0m
+[0;32mI (24792) MAIN: Temp  [raw]: 1424  (25.27 °C)[0m
+[0;32mI (24892) MAIN: Accel [raw]: X= -1670  Y=   952  Z=  2660[0m
+[0;32mI (24892) MAIN: Gyro  [raw]: X= -4190  Y=  9573  Z=  1185[0m
+[0;32mI (24892) MAIN: Temp  [raw]: 1408  (25.22 °C)[0m
+[0;32mI (24992) MAIN: Accel [raw]: X= -1708  Y=  3624  Z= -3114[0m
+[0;32mI (24992) MAIN: Gyro  [raw]: X= -7637  Y= 11312  Z=  4224[0m
+[0;32mI (24992) MAIN: Temp  [raw]: 1376  (25.12 °C)[0m
+[0;32mI (25092) MAIN: Accel [raw]: X= -1268  Y=  3270  Z= -6042[0m
+[0;32mI (25092) MAIN: Gyro  [raw]: X=  6283  Y=-10342  Z= -2487[0m
+[0;32mI (25092) MAIN: Temp  [raw]: 1440  (25.31 °C)[0m
+[0;32mI (25192) MAIN: Accel [raw]: X= -1340  Y=  2976  Z=  4210[0m
+[0;32mI (25192) MAIN: Gyro  [raw]: X=  1633  Y= -6857  Z= -2237[0m
+[0;32mI (25192) MAIN: Temp  [raw]: 1440  (25.31 °C)[0m
+[0;32mI (25292) MAIN: Accel [raw]: X=  -794  Y=  4060  Z= -2512[0m
+[0;32mI (25292) MAIN: Gyro  [raw]: X=-10158  Y= 13265  Z=  5647[0m
+[0;32mI (25292) MAIN: Temp  [raw]: 1296  (24.88 °C)[0m
+[0;32mI (25392) MAIN: Accel [raw]: X= -1822  Y=  4258  Z= -5066[0m
+[0;32mI (25392) MAIN: Gyro  [raw]: X=  7016  Y=-10683  Z= -3224[0m
+[0;32mI (25392) MAIN: Temp  [raw]: 1440  (25.31 °C)[0m
+[0;32mI (25492) MAIN: Accel [raw]: X= -2952  Y=  3408  Z=  3840[0m
+[0;32mI (25492) MAIN: Gyro  [raw]: X=  1931  Y= -4801  Z= -2443[0m
+[0;32mI (25492) MAIN: Temp  [raw]: 1424  (25.27 °C)[0m
+[0;32mI (25592) MAIN: Accel [raw]: X= -3836  Y=   174  Z= -1136[0m
+[0;32mI (25592) MAIN: Gyro  [raw]: X= -6107  Y=  3999  Z=  2564[0m
+[0;32mI (25592) MAIN: Temp  [raw]: 1408  (25.22 °C)[0m
+[0;32mI (25692) MAIN: Accel [raw]: X= -3210  Y=   486  Z=  -340[0m
+[0;32mI (25692) MAIN: Gyro  [raw]: X= -4039  Y=  1649  Z=   834[0m
+[0;32mI (25692) MAIN: Temp  [raw]: 1488  (25.46 °C)[0m
+[0;32mI (25792) MAIN: Accel [raw]: X= -4956  Y=  1394  Z=   698[0m
+[0;32mI (25792) MAIN: Gyro  [raw]: X= -3850  Y=   791  Z=  -319[0m
+[0;32mI (25792) MAIN: Temp  [raw]: 1408  (25.22 °C)[0m
+[0;32mI (25892) MAIN: Accel [raw]: X=-15826  Y=  -196  Z= 15886[0m
+[0;32mI (25892) MAIN: Gyro  [raw]: X=   580  Y= -1330  Z=   372[0m
+[0;32mI (25892) MAIN: Temp  [raw]: 1360  (25.07 °C)[0m
+[0;32mI (25992) MAIN: Accel [raw]: X= -1020  Y= -2354  Z= -1974[0m
+[0;32mI (25992) MAIN: Gyro  [raw]: X=   757  Y= -6459  Z=  -441[0m
+[0;32mI (25992) MAIN: Temp  [raw]: 1408  (25.22 °C)[0m
+[0;32mI (26092) MAIN: Accel [raw]: X= -2222  Y=  3058  Z= -3996[0m
+[0;32mI (26092) MAIN: Gyro  [raw]: X=  -152  Y=  9389  Z=   219[0m
+[0;32mI (26092) MAIN: Temp  [raw]: 1408  (25.22 °C)[0m
+[0;32mI (26192) MAIN: Accel [raw]: X= -1512  Y= -1100  Z=  7538[0m
+[0;32mI (26192) MAIN: Gyro  [raw]: X=   788  Y= -5317  Z=   154[0m
+[0;32mI (26192) MAIN: Temp  [raw]: 1424  (25.27 °C)[0m
+[0;32mI (26292) MAIN: Accel [raw]: X= -4048  Y=  1754  Z=-13116[0m
+[0;32mI (26292) MAIN: Gyro  [raw]: X=   785  Y=  3449  Z=  -347[0m
+[0;32mI (26292) MAIN: Temp  [raw]: 1376  (25.12 °C)[0m
+[0;32mI (26392) MAIN: Accel [raw]: X=   386  Y=    90  Z= 16384[0m
+[0;32mI (26392) MAIN: Gyro  [raw]: X=  -762  Y=  1045  Z=    50[0m
+[0;32mI (26392) MAIN: Temp  [raw]: 1504  (25.50 °C)[0m
+[0;32mI (26492) MAIN: Accel [raw]: X= -4220  Y=   124  Z= -9714[0m
+[0;32mI (26492) MAIN: Gyro  [raw]: X=  1284  Y= -7193  Z=   362[0m
+[0;32mI (26492) MAIN: Temp  [raw]: 1408  (25.22 °C)[0m
+[0;32mI (26592) MAIN: Accel [raw]: X=    22  Y=  1796  Z=  3930[0m
+[0;32mI (26592) MAIN: Gyro  [raw]: X= -1591  Y=  7669  Z=    49[0m
+[0;32mI (26592) MAIN: Temp  [raw]: 1424  (25.27 °C)[0m
+[0;32mI (26692) MAIN: Accel [raw]: X=  -482  Y= -1152  Z= 12364[0m
+[0;32mI (26692) MAIN: Gyro  [raw]: X=   878  Y= -6430  Z=   393[0m
+[0;32mI (26692) MAIN: Temp  [raw]: 1440  (25.31 °C)[0m
+[0;32mI (26792) MAIN: Accel [raw]: X= -5098  Y=  2274  Z=-19598[0m
+[0;32mI (26792) MAIN: Gyro  [raw]: X=   753  Y=  -164  Z=  -505[0m
+[0;32mI (26792) MAIN: Temp  [raw]: 1424  (25.27 °C)[0m
+[0;32mI (26892) MAIN: Accel [raw]: X=  2278  Y=   436  Z= 15806[0m
+[0;32mI (26892) MAIN: Gyro  [raw]: X= -1244  Y=  5450  Z=   120[0m
+[0;32mI (26892) MAIN: Temp  [raw]: 1424  (25.27 °C)[0m
+[0;32mI (26992) MAIN: Accel [raw]: X= -1974  Y=  -422  Z=  1468[0m
+[0;32mI (26992) MAIN: Gyro  [raw]: X=  1300  Y= -8089  Z=   303[0m
+[0;32mI (26992) MAIN: Temp  [raw]: 1408  (25.22 °C)[0m
+[0;32mI (27092) MAIN: Accel [raw]: X= -2956  Y=  2122  Z=-14908[0m
+[0;32mI (27092) MAIN: Gyro  [raw]: X=  -367  Y=  7099  Z=  -666[0m
+[0;32mI (27092) MAIN: Temp  [raw]: 1376  (25.12 °C)[0m
+[0;32mI (27192) MAIN: Accel [raw]: X=  2396  Y=   214  Z= 19778[0m
+[0;32mI (27192) MAIN: Gyro  [raw]: X=  -447  Y=   945  Z=   262[0m
+[0;32mI (27192) MAIN: Temp  [raw]: 1424  (25.27 °C)[0m
+[0;32mI (27292) MAIN: Accel [raw]: X= -5024  Y=   592  Z=-10538[0m
+[0;32mI (27292) MAIN: Gyro  [raw]: X=  1040  Y= -8028  Z=   -57[0m
+[0;32mI (27292) MAIN: Temp  [raw]: 1360  (25.07 °C)[0m
+[0;32mI (27392) MAIN: Accel [raw]: X=  2172  Y=  1394  Z=  3148[0m
+[0;32mI (27392) MAIN: Gyro  [raw]: X= -1365  Y=  9973  Z=   -60[0m
+[0;32mI (27392) MAIN: Temp  [raw]: 1408  (25.22 °C)[0m
+[0;32mI (27492) MAIN: Accel [raw]: X=    68  Y=  -836  Z= 14640[0m
+[0;32mI (27492) MAIN: Gyro  [raw]: X=   739  Y= -6724  Z=   261[0m
+[0;32mI (27492) MAIN: Temp  [raw]: 1408  (25.22 °C)[0m
+[0;32mI (27592) MAIN: Accel [raw]: X= -4756  Y=  1024  Z= -9252[0m
+[0;32mI (27592) MAIN: Gyro  [raw]: X=   617  Y=  1878  Z=  -344[0m
+[0;32mI (27592) MAIN: Temp  [raw]: 1472  (25.41 °C)[0m
+[0;32mI (27692) MAIN: Accel [raw]: X=  2804  Y= -1162  Z= -5182[0m
+[0;32mI (27692) MAIN: Gyro  [raw]: X=   458  Y=  1220  Z=  -267[0m
+[0;32mI (27692) MAIN: Temp  [raw]: 1408  (25.22 °C)[0m
+[0;32mI (27792) MAIN: Accel [raw]: X= -3086  Y=  -294  Z=  1052[0m
+[0;32mI (27792) MAIN: Gyro  [raw]: X=  1087  Y= -2312  Z= -1920[0m
+[0;32mI (27792) MAIN: Temp  [raw]: 1408  (25.22 °C)[0m
+[0;32mI (27892) MAIN: Accel [raw]: X= -2690  Y=  -620  Z=  1478[0m
+[0;32mI (27892) MAIN: Gyro  [raw]: X=  3547  Y= -1474  Z= -2730[0m
+[0;32mI (27892) MAIN: Temp  [raw]: 1440  (25.31 °C)[0m
+[0;32mI (27992) MAIN: Accel [raw]: X= -2412  Y=  -388  Z=  1498[0m
+[0;32mI (27992) MAIN: Gyro  [raw]: X=  1607  Y= -1891  Z= -3165[0m
+[0;32mI (27992) MAIN: Temp  [raw]: 1440  (25.31 °C)[0m
+[0;32mI (28092) MAIN: Accel [raw]: X= -3150  Y=  -912  Z=  2362[0m
+[0;32mI (28092) MAIN: Gyro  [raw]: X=    67  Y= -1876  Z= -1653[0m
+[0;32mI (28092) MAIN: Temp  [raw]: 1440  (25.31 °C)[0m
+[0;32mI (28192) MAIN: Accel [raw]: X= -1426  Y= -1160  Z=  3792[0m
+[0;32mI (28192) MAIN: Gyro  [raw]: X=  -352  Y= -2792  Z=   135[0m
+[0;32mI (28192) MAIN: Temp  [raw]: 1408  (25.22 °C)[0m
+[0;32mI (28292) MAIN: Accel [raw]: X=  -916  Y= -2396  Z=  3764[0m
+[0;32mI (28292) MAIN: Gyro  [raw]: X=  -411  Y= -1214  Z=   258[0m
+[0;32mI (28292) MAIN: Temp  [raw]: 1360  (25.07 °C)[0m
+[0;32mI (28392) MAIN: Accel [raw]: X=  -498  Y= -3250  Z=  3554[0m
+[0;32mI (28392) MAIN: Gyro  [raw]: X=   -10  Y=  -535  Z=  -135[0m
+[0;32mI (28392) MAIN: Temp  [raw]: 1440  (25.31 °C)[0m
+[0;32mI (28492) MAIN: Accel [raw]: X=  1068  Y=  -826  Z=  3456[0m
+[0;32mI (28492) MAIN: Gyro  [raw]: X=   634  Y=   102  Z=    10[0m
+[0;32mI (28492) MAIN: Temp  [raw]: 1440  (25.31 °C)[0m
+[0;32mI (28592) MAIN: Accel [raw]: X=   250  Y= -1536  Z=  2556[0m
+[0;32mI (28592) MAIN: Gyro  [raw]: X=  1323  Y=   -72  Z=   415[0m
+[0;32mI (28592) MAIN: Temp  [raw]: 1424  (25.27 °C)[0m
+[0;32mI (28692) MAIN: Accel [raw]: X=  -770  Y=   174  Z=  6192[0m
+[0;32mI (28692) MAIN: Gyro  [raw]: X=  -503  Y=   434  Z=  -107[0m
+[0;32mI (28692) MAIN: Temp  [raw]: 1408  (25.22 °C)[0m
+[0;32mI (28792) MAIN: Accel [raw]: X=   484  Y=  -138  Z=  4438[0m
+[0;32mI (28792) MAIN: Gyro  [raw]: X=   149  Y=    25  Z=   100[0m
+[0;32mI (28792) MAIN: Temp  [raw]: 1472  (25.41 °C)[0m
+[0;32mI (28892) MAIN: Accel [raw]: X= -2896  Y=  -886  Z=  5856[0m
+[0;32mI (28892) MAIN: Gyro  [raw]: X=   287  Y=   -35  Z=    52[0m
+[0;32mI (28892) MAIN: Temp  [raw]: 1408  (25.22 °C)[0m
+[0;32mI (28992) MAIN: Accel [raw]: X=   -22  Y=  -214  Z=  4050[0m
+[0;32mI (28992) MAIN: Gyro  [raw]: X=     6  Y=    17  Z=   -11[0m
+[0;32mI (28992) MAIN: Temp  [raw]: 1440  (25.31 °C)[0m
+[0;32mI (29092) MAIN: Accel [raw]: X=   -68  Y=  -348  Z=  3754[0m
+[0;32mI (29092) MAIN: Gyro  [raw]: X=    29  Y=    -9  Z=    29[0m
+[0;32mI (29092) MAIN: Temp  [raw]: 1504  (25.50 °C)[0m
+[0;32mI (29192) MAIN: Accel [raw]: X=  -120  Y=  -310  Z=  3766[0m
+[0;32mI (29192) MAIN: Gyro  [raw]: X=   -10  Y=    -4  Z=   -67[0m
+[0;32mI (29192) MAIN: Temp  [raw]: 1408  (25.22 °C)[0m
+[0;32mI (29292) MAIN: Accel [raw]: X=   -16  Y=  -278  Z=  3752[0m
+[0;32mI (29292) MAIN: Gyro  [raw]: X=   -28  Y=   -46  Z=   -12[0m
+[0;32mI (29292) MAIN: Temp  [raw]: 1472  (25.41 °C)[0m
+[0;32mI (29392) MAIN: Accel [raw]: X=  -104  Y=  -308  Z=  3740[0m
+[0;32mI (29392) MAIN: Gyro  [raw]: X=    13  Y=     1  Z=   -37[0m
+[0;32mI (29392) MAIN: Temp  [raw]: 1328  (24.98 °C)[0m
+[0;32mI (29492) MAIN: Accel [raw]: X=  -118  Y=  -318  Z=  3676[0m
+[0;32mI (29492) MAIN: Gyro  [raw]: X=    19  Y=   -49  Z=   -27[0m
+[0;32mI (29492) MAIN: Temp  [raw]: 1424  (25.27 °C)[0m
+[0;32mI (29592) MAIN: Accel [raw]: X=   -82  Y=  -342  Z=  3740[0m
+[0;32mI (29592) MAIN: Gyro  [raw]: X=   -14  Y=    -7  Z=    21[0m
+[0;32mI (29592) MAIN: Temp  [raw]: 1472  (25.41 °C)[0m
+[0;32mI (29692) MAIN: Accel [raw]: X=  -110  Y=  -324  Z=  3716[0m
+[0;32mI (29692) MAIN: Gyro  [raw]: X=    26  Y=    23  Z=    19[0m
+[0;32mI (29692) MAIN: Temp  [raw]: 1440  (25.31 °C)[0m
+[0;32mI (29792) MAIN: Accel [raw]: X=   -16  Y=  -228  Z=  3770[0m
+[0;32mI (29792) MAIN: Gyro  [raw]: X=     5  Y=   -20  Z=     8[0m
+[0;32mI (29792) MAIN: Temp  [raw]: 1488  (25.46 °C)[0m
+[0;32mI (29892) MAIN: Accel [raw]: X=   -14  Y=  -272  Z=  3740[0m
+[0;32mI (29892) MAIN: Gyro  [raw]: X=    34  Y=     4  Z=   -10[0m
+[0;32mI (29892) MAIN: Temp  [raw]: 1424  (25.27 °C)[0m
+[0;32mI (29992) MAIN: Accel [raw]: X=   -78  Y=  -342  Z=  3762[0m
+[0;32mI (29992) MAIN: Gyro  [raw]: X=     3  Y=    12  Z=    27[0m
+[0;32mI (29992) MAIN: Temp  [raw]: 1472  (25.41 °C)[0m
+[0;32mI (30092) MAIN: Accel [raw]: X=   -36  Y=  -256  Z=  3738[0m
+[0;32mI (30092) MAIN: Gyro  [raw]: X=   -44  Y=    35  Z=    -7[0m
+[0;32mI (30092) MAIN: Temp  [raw]: 1408  (25.22 °C)[0m
+[0;32mI (30192) MAIN: Accel [raw]: X=  -146  Y=  -362  Z=  3708[0m
+[0;32mI (30192) MAIN: Gyro  [raw]: X=   -24  Y=    -9  Z=   -61[0m
+[0;32mI (30192) MAIN: Temp  [raw]: 1376  (25.12 °C)[0m
+[0;32mI (30292) MAIN: Accel [raw]: X=   -96  Y=  -272  Z=  3704[0m
+[0;32mI (30292) MAIN: Gyro  [raw]: X=    26  Y=   -38  Z=   -25[0m
+[0;32mI (30292) MAIN: Temp  [raw]: 1424  (25.27 °C)[0m
+[0;32mI (30392) MAIN: Accel [raw]: X=   -82  Y=  -304  Z=  3698[0m
+[0;32mI (30392) MAIN: Gyro  [raw]: X=    10  Y=    34  Z=   -49[0m
+[0;32mI (30392) MAIN: Temp  [raw]: 1376  (25.12 °C)[0m
+[0;32mI (30492) MAIN: Accel [raw]: X=   -84  Y=  -282  Z=  3634[0m
+[0;32mI (30492) MAIN: Gyro  [raw]: X=    21  Y=     3  Z=    23[0m
+[0;32mI (30492) MAIN: Temp  [raw]: 1472  (25.41 °C)[0m
+[0;32mI (30592) MAIN: Accel [raw]: X=   -70  Y=  -350  Z=  3742[0m
+[0;32mI (30592) MAIN: Gyro  [raw]: X=   -22  Y=   -21  Z=    -8[0m
+[0;32mI (30592) MAIN: Temp  [raw]: 1424  (25.27 °C)[0m
+[0;32mI (30692) MAIN: Accel [raw]: X=   -80  Y=  -272  Z=  3724[0m
+[0;32mI (30692) MAIN: Gyro  [raw]: X=    17  Y=   -18  Z=   -78[0m
+[0;32mI (30692) MAIN: Temp  [raw]: 1408  (25.22 °C)[0m
+[0;32mI (30792) MAIN: Accel [raw]: X=   -92  Y=  -294  Z=  3798[0m
+[0;32mI (30792) MAIN: Gyro  [raw]: X=    11  Y=   -31  Z=     0[0m
+[0;32mI (30792) MAIN: Temp  [raw]: 1472  (25.41 °C)[0m
+[0;32mI (30892) MAIN: Accel [raw]: X=   -42  Y=  -294  Z=  3730[0m
+[0;32mI (30892) MAIN: Gyro  [raw]: X=     2  Y=    37  Z=   -13[0m
+[0;32mI (30892) MAIN: Temp  [raw]: 1408  (25.22 °C)[0m
+[0;32mI (30992) MAIN: Accel [raw]: X=   -46  Y=  -338  Z=  3728[0m
+[0;32mI (30992) MAIN: Gyro  [raw]: X=    -1  Y=   -26  Z=    62[0m
+[0;32mI (30992) MAIN: Temp  [raw]: 1424  (25.27 °C)[0m
+[0;32mI (31092) MAIN: Accel [raw]: X=   -98  Y=  -258  Z=  3728[0m
+[0;32mI (31092) MAIN: Gyro  [raw]: X=    24  Y=    20  Z=   -22[0m
+[0;32mI (31092) MAIN: Temp  [raw]: 1424  (25.27 °C)[0m
+[0;32mI (31192) MAIN: Accel [raw]: X=   -68  Y=  -296  Z=  3744[0m
+[0;32mI (31192) MAIN: Gyro  [raw]: X=    21  Y=   -27  Z=   -46[0m
+[0;32mI (31192) MAIN: Temp  [raw]: 1376  (25.12 °C)[0m
+[0;32mI (31292) MAIN: Accel [raw]: X=  -142  Y=  -354  Z=  3768[0m
+[0;32mI (31292) MAIN: Gyro  [raw]: X=     3  Y=    25  Z=     3[0m
+[0;32mI (31292) MAIN: Temp  [raw]: 1424  (25.27 °C)[0m
+[0;32mI (31392) MAIN: Accel [raw]: X=   -50  Y=  -278  Z=  3732[0m
+[0;32mI (31392) MAIN: Gyro  [raw]: X=   -10  Y=    -2  Z=   -58[0m
+[0;32mI (31392) MAIN: Temp  [raw]: 1408  (25.22 °C)[0m
+[0;32mI (31492) MAIN: Accel [raw]: X=   -84  Y=  -312  Z=  3752[0m
+[0;32mI (31492) MAIN: Gyro  [raw]: X=    14  Y=   -34  Z=   -38[0m
+[0;32mI (31492) MAIN: Temp  [raw]: 1424  (25.27 °C)[0m
+[0;32mI (31592) MAIN: Accel [raw]: X=   -92  Y=  -318  Z=  3738[0m
+[0;32mI (31592) MAIN: Gyro  [raw]: X=    -8  Y=   -15  Z=   -13[0m
+[0;32mI (31592) MAIN: Temp  [raw]: 1408  (25.22 °C)[0m
+[0;32mI (31692) MAIN: Accel [raw]: X=  -100  Y=  -282  Z=  3712[0m
+[0;32mI (31692) MAIN: Gyro  [raw]: X=     0  Y=   -45  Z=    10[0m
+[0;32mI (31692) MAIN: Temp  [raw]: 1472  (25.41 °C)[0m
+[0;32mI (31792) MAIN: Accel [raw]: X=   -40  Y=  -272  Z=  3718[0m
+[0;32mI (31792) MAIN: Gyro  [raw]: X=   -14  Y=     8  Z=   -13[0m
+[0;32mI (31792) MAIN: Temp  [raw]: 1488  (25.46 °C)[0m
+[0;32mI (31892) MAIN: Accel [raw]: X=   -96  Y=  -340  Z=  3714[0m
+[0;32mI (31892) MAIN: Gyro  [raw]: X=   -10  Y=   -38  Z=     3[0m
+[0;32mI (31892) MAIN: Temp  [raw]: 1376  (25.12 °C)[0m
+[0;32mI (31992) MAIN: Accel [raw]: X=  -102  Y=  -242  Z=  3766[0m
+[0;32mI (31992) MAIN: Gyro  [raw]: X=     2  Y=    18  Z=   -45[0m
+[0;32mI (31992) MAIN: Temp  [raw]: 1424  (25.27 °C)[0m
+[0;32mI (32092) MAIN: Accel [raw]: X=  -130  Y=  -300  Z=  3738[0m
+[0;32mI (32092) MAIN: Gyro  [raw]: X=     6  Y=    27  Z=     6[0m
+[0;32mI (32092) MAIN: Temp  [raw]: 1408  (25.22 °C)[0m
+[0;32mI (32192) MAIN: Accel [raw]: X=   -80  Y=  -314  Z=  3734[0m
+[0;32mI (32192) MAIN: Gyro  [raw]: X=   -11  Y=   -69  Z=    26[0m
+[0;32mI (32192) MAIN: Temp  [raw]: 1504  (25.50 °C)[0m
+[0;32mI (32292) MAIN: Accel [raw]: X=   -76  Y=  -292  Z=  3688[0m
+[0;32mI (32292) MAIN: Gyro  [raw]: X=     6  Y=   -32  Z=    -6[0m
+[0;32mI (32292) MAIN: Temp  [raw]: 1472  (25.41 °C)[0m
+[0;32mI (32392) MAIN: Accel [raw]: X=   -12  Y=  -282  Z=  3696[0m
+[0;32mI (32392) MAIN: Gyro  [raw]: X=    37  Y=   -11  Z=    11[0m
+[0;32mI (32392) MAIN: Temp  [raw]: 1408  (25.22 °C)[0m
+[0;32mI (32492) MAIN: Accel [raw]: X=  -120  Y=  -320  Z=  3776[0m
+[0;32mI (32492) MAIN: Gyro  [raw]: X=   -61  Y=     6  Z=    45[0m
+[0;32mI (32492) MAIN: Temp  [raw]: 1360  (25.07 °C)[0m
+[0;32mI (32592) MAIN: Accel [raw]: X=   -76  Y=  -330  Z=  3724[0m
+[0;32mI (32592) MAIN: Gyro  [raw]: X=   -30  Y=   -35  Z=    -5[0m
+[0;32mI (32592) MAIN: Temp  [raw]: 1440  (25.31 °C)[0m
+[0;32mI (32692) MAIN: Accel [raw]: X=   -70  Y=  -334  Z=  3740[0m
+[0;32mI (32692) MAIN: Gyro  [raw]: X=    24  Y=   -19  Z=     1[0m
+[0;32mI (32692) MAIN: Temp  [raw]: 1488  (25.46 °C)[0m
+[0;32mI (32792) MAIN: Accel [raw]: X=   -78  Y=  -266  Z=  3698[0m
+[0;32mI (32792) MAIN: Gyro  [raw]: X=   -38  Y=     2  Z=    12[0m
+[0;32mI (32792) MAIN: Temp  [raw]: 1504  (25.50 °C)[0m
+[0;32mI (32892) MAIN: Accel [raw]: X=   -94  Y=  -316  Z=  3668[0m
+[0;32mI (32892) MAIN: Gyro  [raw]: X=    -3  Y=     2  Z=    57[0m
+[0;32mI (32892) MAIN: Temp  [raw]: 1424  (25.27 °C)[0m
+[0;32mI (32992) MAIN: Accel [raw]: X=  -124  Y=  -310  Z=  3728[0m
+[0;32mI (32992) MAIN: Gyro  [raw]: X=    -2  Y=   -22  Z=    28[0m
+[0;32mI (32992) MAIN: Temp  [raw]: 1472  (25.41 °C)[0m
+[0;32mI (33092) MAIN: Accel [raw]: X=   -80  Y=  -316  Z=  3724[0m
+[0;32mI (33092) MAIN: Gyro  [raw]: X=    36  Y=     0  Z=   -15[0m
+[0;32mI (33092) MAIN: Temp  [raw]: 1424  (25.27 °C)[0m
+[0;32mI (33192) MAIN: Accel [raw]: X=   -72  Y=  -348  Z=  3750[0m
+[0;32mI (33192) MAIN: Gyro  [raw]: X=   -41  Y=    10  Z=    12[0m
+[0;32mI (33192) MAIN: Temp  [raw]: 1408  (25.22 °C)[0m
+[0;32mI (33292) MAIN: Accel [raw]: X=   -56  Y=  -242  Z=  3762[0m
+[0;32mI (33292) MAIN: Gyro  [raw]: X=     6  Y=    25  Z=   -84[0m
+[0;32mI (33292) MAIN: Temp  [raw]: 1408  (25.22 °C)[0m
+[0;32mI (33392) MAIN: Accel [raw]: X=  -134  Y=  -270  Z=  3724[0m
+[0;32mI (33392) MAIN: Gyro  [raw]: X=    16  Y=     8  Z=   -29[0m
+[0;32mI (33392) MAIN: Temp  [raw]: 1472  (25.41 °C)[0m
+[0;32mI (33492) MAIN: Accel [raw]: X=   -96  Y=  -302  Z=  3742[0m
+[0;32mI (33492) MAIN: Gyro  [raw]: X=    15  Y=    -5  Z=    16[0m
+[0;32mI (33492) MAIN: Temp  [raw]: 1440  (25.31 °C)[0m
+[0;32mI (33592) MAIN: Accel [raw]: X=   -76  Y=  -310  Z=  3762[0m
+[0;32mI (33592) MAIN: Gyro  [raw]: X=     2  Y=   -26  Z=    -4[0m
+[0;32mI (33592) MAIN: Temp  [raw]: 1504  (25.50 °C)[0m
+[0;32mI (33692) MAIN: Accel [raw]: X=   -88  Y=  -274  Z=  3702[0m
+[0;32mI (33692) MAIN: Gyro  [raw]: X=   -29  Y=   -29  Z=    48[0m
+[0;32mI (33692) MAIN: Temp  [raw]: 1360  (25.07 °C)[0m
+[0;32mI (33792) MAIN: Accel [raw]: X=  -108  Y=  -274  Z=  3744[0m
+[0;32mI (33792) MAIN: Gyro  [raw]: X=    28  Y=    15  Z=    51[0m
+[0;32mI (33792) MAIN: Temp  [raw]: 1440  (25.31 °C)[0m
+[0;32mI (33892) MAIN: Accel [raw]: X=   -70  Y=  -322  Z=  3694[0m
+[0;32mI (33892) MAIN: Gyro  [raw]: X=     4  Y=   -30  Z=    -4[0m
+[0;32mI (33892) MAIN: Temp  [raw]: 1424  (25.27 °C)[0m
+[0;32mI (33992) MAIN: Accel [raw]: X=   -36  Y=  -318  Z=  3742[0m
+[0;32mI (33992) MAIN: Gyro  [raw]: X=   -24  Y=   -14  Z=   -47[0m
+[0;32mI (33992) MAIN: Temp  [raw]: 1488  (25.46 °C)[0m
+[0;32mI (34092) MAIN: Accel [raw]: X=   -62  Y=  -276  Z=  3732[0m
+[0;32mI (34092) MAIN: Gyro  [raw]: X=    -7  Y=   -21  Z=    17[0m
+[0;32mI (34092) MAIN: Temp  [raw]: 1424  (25.27 °C)[0m
+[0;32mI (34192) MAIN: Accel [raw]: X=    -6  Y=  -316  Z=  3724[0m
+[0;32mI (34192) MAIN: Gyro  [raw]: X=   -29  Y=     3  Z=   -13[0m
+[0;32mI (34192) MAIN: Temp  [raw]: 1440  (25.31 °C)[0m
+[0;32mI (34292) MAIN: Accel [raw]: X=  -100  Y=  -288  Z=  3722[0m
+[0;32mI (34292) MAIN: Gyro  [raw]: X=     7  Y=   -42  Z=     7[0m
+[0;32mI (34292) MAIN: Temp  [raw]: 1232  (24.69 °C)[0m
+[0;32mI (34392) MAIN: Accel [raw]: X=  -118  Y=  -274  Z=  3670[0m
+[0;32mI (34392) MAIN: Gyro  [raw]: X=     7  Y=   -26  Z=   -42[0m
+[0;32mI (34392) MAIN: Temp  [raw]: 1408  (25.22 °C)[0m
+[0;32mI (34492) MAIN: Accel [raw]: X=  -104  Y=  -284  Z=  3722[0m
+[0;32mI (34492) MAIN: Gyro  [raw]: X=   -22  Y=     1  Z=   -56[0m
+[0;32mI (34492) MAIN: Temp  [raw]: 1440  (25.31 °C)[0m
+[0;32mI (34592) MAIN: Accel [raw]: X=  -156  Y=  -272  Z=  3720[0m
+[0;32mI (34592) MAIN: Gyro  [raw]: X=    -9  Y=   -35  Z=    20[0m
+[0;32mI (34592) MAIN: Temp  [raw]: 1488  (25.46 °C)[0m
+[0;32mI (34692) MAIN: Accel [raw]: X=   -70  Y=  -286  Z=  3800[0m
+[0;32mI (34692) MAIN: Gyro  [raw]: X=     9  Y=     4  Z=    10[0m
+[0;32mI (34692) MAIN: Temp  [raw]: 1376  (25.12 °C)[0m
+[0;32mI (34792) MAIN: Accel [raw]: X=   -94  Y=  -330  Z=  3714[0m
+[0;32mI (34792) MAIN: Gyro  [raw]: X=    31  Y=    -2  Z=    13[0m
+[0;32mI (34792) MAIN: Temp  [raw]: 1472  (25.41 °C)[0m
+[0;32mI (34892) MAIN: Accel [raw]: X=   -56  Y=  -312  Z=  3698[0m
+[0;32mI (34892) MAIN: Gyro  [raw]: X=     7  Y=    10  Z=    46[0m
+[0;32mI (34892) MAIN: Temp  [raw]: 1408  (25.22 °C)[0m
+[0;32mI (34992) MAIN: Accel [raw]: X=   -78  Y=  -316  Z=  3686[0m
+[0;32mI (34992) MAIN: Gyro  [raw]: X=    22  Y=   -70  Z=    70[0m
+[0;32mI (34992) MAIN: Temp  [raw]: 1408  (25.22 °C)[0m
+[0;32mI (35092) MAIN: Accel [raw]: X=   -66  Y=  -340  Z=  3740[0m
+[0;32mI (35092) MAIN: Gyro  [raw]: X=   -34  Y=    44  Z=   -57[0m
+[0;32mI (35092) MAIN: Temp  [raw]: 1408  (25.22 °C)[0m
+[0;32mI (35192) MAIN: Accel [raw]: X=   -98  Y=  -306  Z=  3664[0m
+[0;32mI (35192) MAIN: Gyro  [raw]: X=   -11  Y=    22  Z=   -26[0m
+[0;32mI (35192) MAIN: Temp  [raw]: 1424  (25.27 °C)[0m
+[0;32mI (35292) MAIN: Accel [raw]: X=   -70  Y=  -282  Z=  3732[0m
+[0;32mI (35292) MAIN: Gyro  [raw]: X=    33  Y=   -14  Z=    23[0m
+[0;32mI (35292) MAIN: Temp  [raw]: 1408  (25.22 °C)[0m
+[0;32mI (35392) MAIN: Accel [raw]: X=  -100  Y=  -302  Z=  3710[0m
+[0;32mI (35392) MAIN: Gyro  [raw]: X=   -24  Y=    19  Z=   -24[0m
+[0;32mI (35392) MAIN: Temp  [raw]: 1488  (25.46 °C)[0m
+[0;32mI (35492) MAIN: Accel [raw]: X=   -86  Y=  -296  Z=  3760[0m
+[0;32mI (35492) MAIN: Gyro  [raw]: X=    -3  Y=    -7  Z=   -14[0m
+[0;32mI (35492) MAIN: Temp  [raw]: 1376  (25.12 °C)[0m
+[0;32mI (35592) MAIN: Accel [raw]: X=   -96  Y=  -268  Z=  3754[0m
+[0;32mI (35592) MAIN: Gyro  [raw]: X=   -12  Y=   -46  Z=   -13[0m
+[0;32mI (35592) MAIN: Temp  [raw]: 1424  (25.27 °C)[0m
+[0;32mI (35692) MAIN: Accel [raw]: X=   -66  Y=  -310  Z=  3772[0m
+[0;32mI (35692) MAIN: Gyro  [raw]: X=   -18  Y=   -15  Z=   -16[0m
+[0;32mI (35692) MAIN: Temp  [raw]: 1424  (25.27 °C)[0m
+[0;32mI (35792) MAIN: Accel [raw]: X=  -104  Y=  -324  Z=  3742[0m
+[0;32mI (35792) MAIN: Gyro  [raw]: X=    16  Y=   -14  Z=    -5[0m
+[0;32mI (35792) MAIN: Temp  [raw]: 1424  (25.27 °C)[0m
+[0;32mI (35892) MAIN: Accel [raw]: X=   -58  Y=  -264  Z=  3718[0m
+[0;32mI (35892) MAIN: Gyro  [raw]: X=     0  Y=    22  Z=     6[0m
+[0;32mI (35892) MAIN: Temp  [raw]: 1408  (25.22 °C)[0m
+[0;32mI (35992) MAIN: Accel [raw]: X=  -112  Y=  -352  Z=  3730[0m
+[0;32mI (35992) MAIN: Gyro  [raw]: X=    27  Y=   -29  Z=    13[0m
+[0;32mI (35992) MAIN: Temp  [raw]: 1440  (25.31 °C)[0m
+[0;32mI (36092) MAIN: Accel [raw]: X=  -112  Y=  -320  Z=  3788[0m
+[0;32mI (36092) MAIN: Gyro  [raw]: X=   -23  Y=    16  Z=   -59[0m
+[0;32mI (36092) MAIN: Temp  [raw]: 1360  (25.07 °C)[0m
+[0;32mI (36192) MAIN: Accel [raw]: X=   -68  Y=  -348  Z=  3704[0m
+[0;32mI (36192) MAIN: Gyro  [raw]: X=   -12  Y=    -3  Z=   -15[0m
+[0;32mI (36192) MAIN: Temp  [raw]: 1408  (25.22 °C)[0m
+[0;32mI (36292) MAIN: Accel [raw]: X=  -132  Y=  -272  Z=  3796[0m
+[0;32mI (36292) MAIN: Gyro  [raw]: X=   -19  Y=    45  Z=   -73[0m
+[0;32mI (36292) MAIN: Temp  [raw]: 1376  (25.12 °C)[0m
+[0;32mI (36392) MAIN: Accel [raw]: X=   -60  Y=  -328  Z=  3710[0m
+[0;32mI (36392) MAIN: Gyro  [raw]: X=   -13  Y=   -20  Z=     6[0m
+[0;32mI (36392) MAIN: Temp  [raw]: 1488  (25.46 °C)[0m
+[0;32mI (36492) MAIN: Accel [raw]: X=   -62  Y=  -306  Z=  3690[0m
+[0;32mI (36492) MAIN: Gyro  [raw]: X=    29  Y=   -22  Z=   -34[0m
+[0;32mI (36492) MAIN: Temp  [raw]: 1536  (25.60 °C)[0m
+[0;32mI (36592) MAIN: Accel [raw]: X=  -104  Y=  -300  Z=  3742[0m
+[0;32mI (36592) MAIN: Gyro  [raw]: X=     5  Y=    -3  Z=    -4[0m
+[0;32mI (36592) MAIN: Temp  [raw]: 1408  (25.22 °C)[0m
+[0;32mI (36692) MAIN: Accel [raw]: X=   -84  Y=  -294  Z=  3736[0m
+[0;32mI (36692) MAIN: Gyro  [raw]: X=     4  Y=     8  Z=   -17[0m
+[0;32mI (36692) MAIN: Temp  [raw]: 1408  (25.22 °C)[0m
+[0;32mI (36792) MAIN: Accel [raw]: X=   -74  Y=  -358  Z=  3722[0m
+[0;32mI (36792) MAIN: Gyro  [raw]: X=    24  Y=     7  Z=    22[0m
+[0;32mI (36792) MAIN: Temp  [raw]: 1440  (25.31 °C)[0m
+[0;32mI (36892) MAIN: Accel [raw]: X=   -58  Y=  -290  Z=  3744[0m
+[0;32mI (36892) MAIN: Gyro  [raw]: X=    18  Y=   -72  Z=   -38[0m
+[0;32mI (36892) MAIN: Temp  [raw]: 1504  (25.50 °C)[0m

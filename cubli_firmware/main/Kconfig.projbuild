@@ -1,0 +1,19 @@
+menu "Cubli configuration"
+
+    config CUBLI_WIFI_SSID
+        string "WiFi SSID"
+        default ""
+        help
+            Name of the WiFi network the Cubli should join so the phone
+            app can stream telemetry over WebSocket (required for Expo
+            Go, which cannot use Bluetooth). Leave empty to disable
+            WiFi entirely - BLE telemetry still works.
+
+    config CUBLI_WIFI_PASSWORD
+        string "WiFi password"
+        default ""
+        help
+            Password for the WiFi network. Leave empty for an open
+            network.
+
+endmenu

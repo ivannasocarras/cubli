@@ -1,0 +1,500 @@
+Command: C:\Users\ivann\esp\tools\.espressif\python_env\idf5.5_py3.11_env\Scripts\python.exe C:\Users\ivann\esp\esp-idf\tools/idf_monitor.py -p COM5 -b 115200 --toolchain-prefix xtensa-esp32s3-elf- --target esp32s3 --revision 0 C:\Users\ivann\Personal_Projects\cubli\cubli_firmware\build\cubli_firmware.elf C:\Users\ivann\Personal_Projects\cubli\cubli_firmware\build\bootloader\bootloader.elf --force-color -m 'C:\Users\ivann\esp\tools\.espressif\python_env\idf5.5_py3.11_env\Scripts\python.exe' 'C:\Users\ivann\esp\esp-idf\tools\idf.py' '-p' 'COM5'
+[0;32mI (103) esp_image: segment 1: paddr=00026648 vaddr=3fc9b900 sizeESP-ROM:esp32s3-20210327[0m
+Build:Mar 27 2021
+rst:0x15 (USB_UART_CHIP_RESET),boot:0x9 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x4037ed8a
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x158c
+load:0x403c8700,len:0xd24
+load:0x403cb700,len:0x2f34
+entry 0x403c8924
+[0;32mI (24) boot: ESP-IDF v5.5.1-dirty 2nd stage bootloader[0m
+[0;32mI (24) boot: compile time Jun 16 2026 18:52:12[0m
+[0;32mI (25) boot: Multicore bootloader[0m
+[0;32mI (25) boot: chip revision: v0.2[0m
+[0;32mI (28) boot: efuse block revision: v1.3[0m
+[0;32mI (32) boot.esp32s3: Boot SPI Speed : 80MHz[0m
+[0;32mI (35) boot.esp32s3: SPI Mode       : DIO[0m
+[0;32mI (39) boot.esp32s3: SPI Flash Size : 2MB[0m
+[0;32mI (43) boot: Enabling RNG early entropy source...[0m
+[0;32mI (47) boot: Partition Table:[0m
+[0;32mI (50) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (56) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (63) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (69) boot:  2 factory          factory app      00 00 00010000 00100000[0m
+[0;32mI (76) boot: End of partition table[0m
+[0;32mI (79) esp_image: segment 0: paddr=00010020 vaddr=3c060020 size=16620h ( 91680) map[0m
+[0;32mI (103) esp_image: segment 1: paddr=00026648 vaddr=3fc9b900 size=03fe4h ( 16356) load[0m
+[0;32mI (107) esp_image: segment 2: paddr=0002a634 vaddr=40374000 size=059e4h ( 23012) load[0m
+[0;32mI (112) esp_image: segment 3: paddr=00030020 vaddr=42000020 size=584d8h (361688) map[0m
+[0;32mI (178) esp_image: segment 4: paddr=00088500 vaddr=403799e4 size=11e88h ( 73352) load[0m
+[0;32mI (194) esp_image: segment 5: paddr=0009a390 vaddr=50000000 size=00020h (    32) load[0m
+[0;32mI (204) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (204) boot: Disabling RNG early entropy source...[0m
+[0;32mI (214) cpu_start: Multicore app[0m
+[0;32mI (223) cpu_start: Pro cpu start user code[0m
+[0;32mI (223) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (223) app_init: Application information:[0m
+[0;32mI (223) app_init: Project name:     cubli_firmware[0m
+[0;32mI (228) app_init: App version:      1[0m
+[0;32mI (231) app_init: Compile time:     Jul  9 2026 17:08:14[0m
+[0;32mI (236) app_init: ELF file SHA256:  8cab3cc17...[0m
+[0;32mI (240) app_init: ESP-IDF:          v5.5.1-dirty[0m
+[0;32mI (245) efuse_init: Min chip rev:     v0.0[0m
+[0;32mI (249) efuse_init: Max chip rev:     v0.99 [0m
+[0;32mI (252) efuse_init: Chip rev:         v0.2[0m
+[0;32mI (256) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (263) heap_init: At 3FCA1A90 len 00047C80 (287 KiB): RAM[0m
+[0;32mI (268) heap_init: At 3FCE9710 len 00005724 (21 KiB): RAM[0m
+[0;32mI (273) heap_init: At 3FCF0000 len 00008000 (32 KiB): DRAM[0m
+[0;32mI (278) heap_init: At 600FE000 len 00001FE8 (7 KiB): RTCRAM[0m
+[0;32mI (284) spi_flash: detected chip: boya[0m
+[0;32mI (287) spi_flash: flash io: dio[0m
+[0;33mW (290) spi_flash: Detected size(16384k) larger than the size in the binary image header(2048k). Using the size in the binary image header.[0m
+[0;32mI (302) sleep_gpio: Configure to isolate all GPIO pins in sleep state[0m
+[0;32mI (309) sleep_gpio: Enable automatic switching of GPIO sleep configuration[0m
+[0;32mI (315) coexist: coex firmware version: b0bcc39[0m
+[0;32mI (319) coexist: coexist rom version e7ae62f[0m
+[0;32mI (324) main_task: Started on CPU0[0m
+[0;32mI (334) main_task: Calling app_main()[0m
+[0;32mI (344) BLE_INIT: BT controller compile version [2edb0b0][0m
+[0;32mI (344) BLE_INIT: Using main XTAL as clock source[0m
+[0;32mI (344) BLE_INIT: Feature Config, ADV:1, BLE_50:1, DTM:1, SCAN:1, CCA:0, SMP:1, CONNECT:1[0m
+[0;32mI (354) BLE_INIT: Bluetooth MAC: 3c:dc:75:6b:b2:92[0m
+[0;32mI (354) phy_init: phy_version 701,f4f1da3a,Mar  3 2025,15:50:10[0m
+[0;32mI (404) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (404) NimBLE: Failed to restore IRKs from store; status=8[0m
+
+[0;32mI (404) BLE_MANAGER: NimBLE synced, advertising as "cubli".[0m
+[0;32mI (404) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (414) NimBLE: disc_mode=2[0m
+[0;32mI (414) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=0 adv_itvl_max=0[0m
+[0;32mI (424) NimBLE: [0m
+
+[0;32mI (534) ICM20948: ICM20948 found (WHO_AM_I=0xEA)[0m
+[0;32mI (534) IMU_CAL_STORAGE: Accel calibration loaded from flash.[0m
+[0;32mI (534) CUBLI_MAIN: Using saved accel calibration: scale=(0.999841, 0.996303, 0.992010) bias=(-40.484, 286.517, 365.705)[0m
+[0;32mI (544) CUBLI_MAIN: Accel: X=0.987g Y=-0.011g Z=-0.222g |mag|=1.011g[0m
+[0;32mI (744) CUBLI_MAIN: Accel: X=0.976g Y=-0.015g Z=-0.234g |mag|=1.004g[0m
+[0;32mI (944) CUBLI_MAIN: Accel: X=0.989g Y=-0.003g Z=-0.217g |mag|=1.013g[0m
+[0;32mI (1144) CUBLI_MAIN: Accel: X=0.971g Y=-0.006g Z=-0.215g |mag|=0.995g[0m
+[0;32mI (1344) CUBLI_MAIN: Accel: X=0.983g Y=-0.006g Z=-0.231g |mag|=1.009g[0m
+[0;32mI (1544) CUBLI_MAIN: Accel: X=0.980g Y=0.009g Z=-0.211g |mag|=1.003g[0m
+[0;32mI (1744) CUBLI_MAIN: Accel: X=0.983g Y=-0.003g Z=-0.225g |mag|=1.009g[0m
+[0;32mI (1944) CUBLI_MAIN: Accel: X=0.977g Y=-0.003g Z=-0.220g |mag|=1.001g[0m
+[0;32mI (2144) CUBLI_MAIN: Accel: X=0.977g Y=-0.001g Z=-0.215g |mag|=1.000g[0m
+[0;32mI (2344) CUBLI_MAIN: Accel: X=0.983g Y=0.006g Z=-0.220g |mag|=1.007g[0m
+[0;32mI (2544) CUBLI_MAIN: Accel: X=0.981g Y=0.001g Z=-0.233g |mag|=1.008g[0m
+[0;32mI (2744) CUBLI_MAIN: Accel: X=0.973g Y=0.001g Z=-0.222g |mag|=0.998g[0m
+[0;32mI (2944) CUBLI_MAIN: Accel: X=0.974g Y=0.013g Z=-0.211g |mag|=0.996g[0m
+[0;32mI (3144) CUBLI_MAIN: Accel: X=0.969g Y=0.009g Z=-0.225g |mag|=0.995g[0m
+[0;32mI (3344) CUBLI_MAIN: Accel: X=0.987g Y=0.012g Z=-0.224g |mag|=1.012g[0m
+[0;32mI (3544) CUBLI_MAIN: Accel: X=0.985g Y=-0.006g Z=-0.231g |mag|=1.012g[0m
+[0;32mI (3744) CUBLI_MAIN: Accel: X=0.976g Y=-0.004g Z=-0.210g |mag|=0.999g[0m
+[0;32mI (3944) CUBLI_MAIN: Accel: X=0.985g Y=0.000g Z=-0.225g |mag|=1.010g[0m
+[0;32mI (4144) CUBLI_MAIN: Accel: X=0.971g Y=-0.004g Z=-0.222g |mag|=0.996g[0m
+[0;32mI (4344) CUBLI_MAIN: Accel: X=0.984g Y=-0.004g Z=-0.221g |mag|=1.009g[0m
+[0;32mI (4544) CUBLI_MAIN: Accel: X=0.967g Y=-0.005g Z=-0.215g |mag|=0.991g[0m
+[0;32mI (4744) CUBLI_MAIN: Accel: X=0.979g Y=0.011g Z=-0.216g |mag|=1.003g[0m
+[0;32mI (4944) CUBLI_MAIN: Accel: X=0.963g Y=-0.009g Z=-0.223g |mag|=0.989g[0m
+[0;32mI (5144) CUBLI_MAIN: Accel: X=0.978g Y=-0.005g Z=-0.218g |mag|=1.002g[0m
+[0;32mI (5344) CUBLI_MAIN: Accel: X=0.974g Y=-0.003g Z=-0.222g |mag|=0.999g[0m
+[0;32mI (5544) CUBLI_MAIN: Accel: X=0.993g Y=0.007g Z=-0.208g |mag|=1.014g[0m
+[0;32mI (5744) CUBLI_MAIN: Accel: X=0.978g Y=0.015g Z=-0.209g |mag|=1.000g[0m
+[0;32mI (5944) CUBLI_MAIN: Accel: X=0.968g Y=-0.003g Z=-0.220g |mag|=0.993g[0m
+[0;32mI (6144) CUBLI_MAIN: Accel: X=0.985g Y=-0.002g Z=-0.219g |mag|=1.009g[0m
+[0;32mI (6344) CUBLI_MAIN: Accel: X=0.973g Y=-0.003g Z=-0.226g |mag|=0.999g[0m
+[0;32mI (6544) CUBLI_MAIN: Accel: X=0.976g Y=0.010g Z=-0.224g |mag|=1.001g[0m
+[0;32mI (6744) CUBLI_MAIN: Accel: X=0.976g Y=0.007g Z=-0.209g |mag|=0.998g[0m
+[0;32mI (6944) CUBLI_MAIN: Accel: X=0.969g Y=-0.002g Z=-0.209g |mag|=0.991g[0m
+[0;32mI (7144) CUBLI_MAIN: Accel: X=0.980g Y=0.005g Z=-0.217g |mag|=1.004g[0m
+[0;32mI (7344) CUBLI_MAIN: Accel: X=0.972g Y=0.005g Z=-0.217g |mag|=0.996g[0m
+[0;32mI (7544) CUBLI_MAIN: Accel: X=0.967g Y=0.010g Z=-0.229g |mag|=0.993g[0m
+[0;32mI (7744) CUBLI_MAIN: Accel: X=0.978g Y=-0.006g Z=-0.218g |mag|=1.002g[0m
+[0;32mI (7944) CUBLI_MAIN: Accel: X=0.991g Y=0.002g Z=-0.233g |mag|=1.018g[0m
+[0;32mI (8144) CUBLI_MAIN: Accel: X=0.969g Y=-0.004g Z=-0.227g |mag|=0.995g[0m
+[0;32mI (8344) CUBLI_MAIN: Accel: X=0.991g Y=0.009g Z=-0.217g |mag|=1.014g[0m
+[0;32mI (8344) BLE_MANAGER: Connection established; status=0[0m
+[0;32mI (8544) CUBLI_MAIN: Accel: X=0.980g Y=0.007g Z=-0.214g |mag|=1.003g[0m
+[0;32mI (8744) CUBLI_MAIN: Accel: X=0.988g Y=-0.002g Z=-0.217g |mag|=1.011g[0m
+[0;32mI (8944) CUBLI_MAIN: Accel: X=0.979g Y=-0.002g Z=-0.216g |mag|=1.003g[0m
+[0;32mI (9144) CUBLI_MAIN: Accel: X=0.966g Y=-0.004g Z=-0.218g |mag|=0.990g[0m
+[0;32mI (9344) CUBLI_MAIN: Accel: X=0.990g Y=0.001g Z=-0.212g |mag|=1.012g[0m
+[0;32mI (9544) CUBLI_MAIN: Accel: X=0.977g Y=-0.006g Z=-0.226g |mag|=1.003g[0m
+[0;32mI (9744) CUBLI_MAIN: Accel: X=0.972g Y=-0.004g Z=-0.224g |mag|=0.998g[0m
+[0;32mI (9944) CUBLI_MAIN: Accel: X=0.976g Y=0.004g Z=-0.218g |mag|=1.000g[0m
+[0;32mI (10144) CUBLI_MAIN: Accel: X=0.964g Y=0.000g Z=-0.206g |mag|=0.985g[0m
+[0;32mI (10344) CUBLI_MAIN: Accel: X=0.982g Y=-0.006g Z=-0.221g |mag|=1.006g[0m
+[0;32mI (10544) CUBLI_MAIN: Accel: X=0.973g Y=-0.008g Z=-0.216g |mag|=0.997g[0m
+[0;32mI (10744) CUBLI_MAIN: Accel: X=0.977g Y=-0.008g Z=-0.236g |mag|=1.005g[0m
+[0;32mI (10944) CUBLI_MAIN: Accel: X=0.972g Y=-0.003g Z=-0.212g |mag|=0.995g[0m
+[0;32mI (11144) CUBLI_MAIN: Accel: X=0.975g Y=0.000g Z=-0.214g |mag|=0.998g[0m
+[0;32mI (11344) CUBLI_MAIN: Accel: X=0.975g Y=0.007g Z=-0.206g |mag|=0.997g[0m
+[0;32mI (11544) CUBLI_MAIN: Accel: X=0.968g Y=0.019g Z=-0.219g |mag|=0.993g[0m
+[0;32mI (11744) CUBLI_MAIN: Accel: X=0.985g Y=0.013g Z=-0.228g |mag|=1.011g[0m
+[0;32mI (11944) CUBLI_MAIN: Accel: X=0.977g Y=0.002g Z=-0.225g |mag|=1.002g[0m
+[0;32mI (12144) CUBLI_MAIN: Accel: X=0.985g Y=0.006g Z=-0.218g |mag|=1.009g[0m
+[0;32mI (12344) CUBLI_MAIN: Accel: X=0.988g Y=0.002g Z=-0.224g |mag|=1.013g[0m
+[0;32mI (12544) CUBLI_MAIN: Accel: X=0.984g Y=0.002g Z=-0.224g |mag|=1.009g[0m
+[0;32mI (12744) CUBLI_MAIN: Accel: X=0.974g Y=0.010g Z=-0.213g |mag|=0.997g[0m
+[0;32mI (12944) CUBLI_MAIN: Accel: X=0.972g Y=-0.003g Z=-0.212g |mag|=0.995g[0m
+[0;32mI (13144) CUBLI_MAIN: Accel: X=0.974g Y=-0.004g Z=-0.211g |mag|=0.997g[0m
+[0;32mI (13344) CUBLI_MAIN: Accel: X=0.985g Y=0.007g Z=-0.228g |mag|=1.011g[0m
+[0;32mI (13544) CUBLI_MAIN: Accel: X=0.993g Y=0.005g Z=-0.223g |mag|=1.018g[0m
+[0;32mI (13744) CUBLI_MAIN: Accel: X=0.978g Y=0.003g Z=-0.208g |mag|=1.000g[0m
+[0;32mI (13944) CUBLI_MAIN: Accel: X=0.969g Y=-0.004g Z=-0.221g |mag|=0.994g[0m
+[0;32mI (14144) CUBLI_MAIN: Accel: X=0.970g Y=-0.006g Z=-0.225g |mag|=0.996g[0m
+[0;32mI (14344) CUBLI_MAIN: Accel: X=0.979g Y=-0.012g Z=-0.237g |mag|=1.007g[0m
+[0;32mI (14544) CUBLI_MAIN: Accel: X=0.976g Y=0.007g Z=-0.232g |mag|=1.003g[0m
+[0;32mI (14744) CUBLI_MAIN: Accel: X=0.988g Y=-0.007g Z=-0.223g |mag|=1.012g[0m
+[0;32mI (14944) CUBLI_MAIN: Accel: X=0.976g Y=-0.006g Z=-0.219g |mag|=1.000g[0m
+[0;32mI (15144) CUBLI_MAIN: Accel: X=0.966g Y=-0.015g Z=-0.219g |mag|=0.990g[0m
+[0;32mI (15344) CUBLI_MAIN: Accel: X=0.977g Y=-0.001g Z=-0.211g |mag|=1.000g[0m
+[0;32mI (15544) CUBLI_MAIN: Accel: X=0.968g Y=-0.010g Z=-0.215g |mag|=0.992g[0m
+[0;32mI (15744) CUBLI_MAIN: Accel: X=0.984g Y=-0.006g Z=-0.215g |mag|=1.007g[0m
+[0;32mI (15944) CUBLI_MAIN: Accel: X=0.982g Y=0.003g Z=-0.227g |mag|=1.008g[0m
+[0;32mI (16144) CUBLI_MAIN: Accel: X=0.970g Y=0.009g Z=-0.224g |mag|=0.995g[0m
+[0;32mI (16344) CUBLI_MAIN: Accel: X=0.963g Y=0.004g Z=-0.228g |mag|=0.989g[0m
+[0;32mI (16544) CUBLI_MAIN: Accel: X=0.968g Y=-0.005g Z=-0.226g |mag|=0.993g[0m
+[0;32mI (16744) CUBLI_MAIN: Accel: X=0.977g Y=-0.005g Z=-0.220g |mag|=1.001g[0m
+[0;32mI (16944) CUBLI_MAIN: Accel: X=0.969g Y=0.006g Z=-0.225g |mag|=0.995g[0m
+[0;32mI (17144) CUBLI_MAIN: Accel: X=0.994g Y=-0.000g Z=-0.212g |mag|=1.016g[0m
+[0;32mI (17344) CUBLI_MAIN: Accel: X=0.978g Y=-0.007g Z=-0.207g |mag|=1.000g[0m
+[0;32mI (17544) CUBLI_MAIN: Accel: X=0.969g Y=0.009g Z=-0.224g |mag|=0.995g[0m
+[0;32mI (17744) CUBLI_MAIN: Accel: X=0.977g Y=0.001g Z=-0.215g |mag|=1.001g[0m
+[0;32mI (17944) CUBLI_MAIN: Accel: X=0.988g Y=0.002g Z=-0.220g |mag|=1.012g[0m
+[0;32mI (18144) CUBLI_MAIN: Accel: X=0.979g Y=-0.008g Z=-0.219g |mag|=1.003g[0m
+[0;32mI (18344) CUBLI_MAIN: Accel: X=0.973g Y=0.009g Z=-0.213g |mag|=0.996g[0m
+[0;32mI (18544) CUBLI_MAIN: Accel: X=0.974g Y=-0.010g Z=-0.219g |mag|=0.999g[0m
+[0;32mI (18744) CUBLI_MAIN: Accel: X=0.999g Y=-0.017g Z=-0.215g |mag|=1.022g[0m
+[0;32mI (18944) CUBLI_MAIN: Accel: X=0.972g Y=0.005g Z=-0.229g |mag|=0.999g[0m
+[0;32mI (19144) CUBLI_MAIN: Accel: X=0.985g Y=0.004g Z=-0.221g |mag|=1.010g[0m
+[0;32mI (19344) CUBLI_MAIN: Accel: X=0.973g Y=0.005g Z=-0.215g |mag|=0.996g[0m
+[0;32mI (19544) CUBLI_MAIN: Accel: X=0.976g Y=-0.004g Z=-0.215g |mag|=1.000g[0m
+[0;32mI (19744) CUBLI_MAIN: Accel: X=0.981g Y=0.000g Z=-0.220g |mag|=1.005g[0m
+[0;32mI (19944) CUBLI_MAIN: Accel: X=0.979g Y=0.003g Z=-0.235g |mag|=1.007g[0m
+[0;32mI (20144) CUBLI_MAIN: Accel: X=0.968g Y=0.005g Z=-0.227g |mag|=0.994g[0m
+[0;32mI (20344) CUBLI_MAIN: Accel: X=0.983g Y=-0.004g Z=-0.227g |mag|=1.009g[0m
+[0;32mI (20544) CUBLI_MAIN: Accel: X=0.978g Y=-0.011g Z=-0.216g |mag|=1.002g[0m
+[0;32mI (20744) CUBLI_MAIN: Accel: X=0.978g Y=-0.000g Z=-0.218g |mag|=1.002g[0m
+[0;32mI (20944) CUBLI_MAIN: Accel: X=0.980g Y=0.001g Z=-0.223g |mag|=1.005g[0m
+[0;32mI (21144) CUBLI_MAIN: Accel: X=0.975g Y=0.008g Z=-0.220g |mag|=1.000g[0m
+[0;32mI (21344) CUBLI_MAIN: Accel: X=0.964g Y=0.002g Z=-0.227g |mag|=0.990g[0m
+[0;32mI (21544) CUBLI_MAIN: Accel: X=0.981g Y=-0.006g Z=-0.228g |mag|=1.007g[0m
+[0;32mI (21744) CUBLI_MAIN: Accel: X=0.985g Y=-0.002g Z=-0.221g |mag|=1.009g[0m
+[0;32mI (21944) CUBLI_MAIN: Accel: X=0.989g Y=-0.001g Z=-0.212g |mag|=1.012g[0m
+[0;32mI (22144) CUBLI_MAIN: Accel: X=0.981g Y=-0.000g Z=-0.223g |mag|=1.006g[0m
+[0;32mI (22344) CUBLI_MAIN: Accel: X=0.993g Y=-0.007g Z=-0.227g |mag|=1.018g[0m
+[0;32mI (22544) CUBLI_MAIN: Accel: X=0.985g Y=-0.002g Z=-0.232g |mag|=1.012g[0m
+[0;32mI (22744) CUBLI_MAIN: Accel: X=0.975g Y=0.002g Z=-0.209g |mag|=0.997g[0m
+[0;32mI (22944) CUBLI_MAIN: Accel: X=0.977g Y=0.005g Z=-0.224g |mag|=1.002g[0m
+[0;32mI (23144) CUBLI_MAIN: Accel: X=0.980g Y=0.017g Z=-0.217g |mag|=1.004g[0m
+[0;32mI (23344) CUBLI_MAIN: Accel: X=0.973g Y=0.009g Z=-0.212g |mag|=0.996g[0m
+[0;32mI (23544) CUBLI_MAIN: Accel: X=0.985g Y=-0.001g Z=-0.220g |mag|=1.009g[0m
+[0;32mI (23744) CUBLI_MAIN: Accel: X=0.985g Y=-0.004g Z=-0.222g |mag|=1.010g[0m
+[0;32mI (23944) CUBLI_MAIN: Accel: X=0.987g Y=0.005g Z=-0.227g |mag|=1.013g[0m
+[0;32mI (24144) CUBLI_MAIN: Accel: X=0.991g Y=0.007g Z=-0.222g |mag|=1.016g[0m
+[0;32mI (24344) CUBLI_MAIN: Accel: X=0.986g Y=-0.013g Z=-0.202g |mag|=1.006g[0m
+[0;32mI (24544) CUBLI_MAIN: Accel: X=0.975g Y=-0.004g Z=-0.213g |mag|=0.998g[0m
+[0;32mI (24744) CUBLI_MAIN: Accel: X=0.985g Y=0.002g Z=-0.211g |mag|=1.007g[0m
+[0;32mI (24944) CUBLI_MAIN: Accel: X=0.991g Y=0.009g Z=-0.218g |mag|=1.015g[0m
+[0;32mI (25144) CUBLI_MAIN: Accel: X=0.979g Y=0.020g Z=-0.223g |mag|=1.004g[0m
+[0;32mI (25344) CUBLI_MAIN: Accel: X=0.980g Y=0.006g Z=-0.228g |mag|=1.006g[0m
+[0;32mI (25544) CUBLI_MAIN: Accel: X=0.981g Y=0.001g Z=-0.229g |mag|=1.008g[0m
+[0;32mI (25744) CUBLI_MAIN: Accel: X=0.981g Y=-0.001g Z=-0.216g |mag|=1.005g[0m
+[0;32mI (25944) CUBLI_MAIN: Accel: X=0.974g Y=-0.002g Z=-0.228g |mag|=1.000g[0m
+[0;32mI (26144) CUBLI_MAIN: Accel: X=0.974g Y=-0.002g Z=-0.225g |mag|=1.000g[0m
+[0;32mI (26344) CUBLI_MAIN: Accel: X=0.978g Y=-0.010g Z=-0.223g |mag|=1.003g[0m
+[0;32mI (26544) CUBLI_MAIN: Accel: X=0.977g Y=0.006g Z=-0.208g |mag|=0.999g[0m
+[0;32mI (26744) CUBLI_MAIN: Accel: X=0.977g Y=-0.005g Z=-0.217g |mag|=1.001g[0m
+[0;32mI (26944) CUBLI_MAIN: Accel: X=0.979g Y=-0.009g Z=-0.213g |mag|=1.002g[0m
+[0;32mI (27144) CUBLI_MAIN: Accel: X=0.981g Y=-0.012g Z=-0.214g |mag|=1.004g[0m
+[0;32mI (27344) CUBLI_MAIN: Accel: X=0.972g Y=-0.003g Z=-0.216g |mag|=0.996g[0m
+[0;32mI (27544) CUBLI_MAIN: Accel: X=0.973g Y=-0.005g Z=-0.220g |mag|=0.998g[0m
+[0;32mI (27744) CUBLI_MAIN: Accel: X=0.974g Y=-0.000g Z=-0.225g |mag|=1.000g[0m
+[0;32mI (27944) CUBLI_MAIN: Accel: X=0.984g Y=0.002g Z=-0.229g |mag|=1.010g[0m
+[0;32mI (28144) CUBLI_MAIN: Accel: X=0.987g Y=0.014g Z=-0.218g |mag|=1.010g[0m
+[0;32mI (28344) CUBLI_MAIN: Accel: X=0.989g Y=0.002g Z=-0.216g |mag|=1.012g[0m
+[0;32mI (28544) CUBLI_MAIN: Accel: X=0.975g Y=-0.006g Z=-0.224g |mag|=1.000g[0m
+[0;32mI (28744) CUBLI_MAIN: Accel: X=0.981g Y=0.004g Z=-0.209g |mag|=1.003g[0m
+[0;32mI (28944) CUBLI_MAIN: Accel: X=0.985g Y=-0.008g Z=-0.224g |mag|=1.010g[0m
+[0;32mI (29144) CUBLI_MAIN: Accel: X=0.982g Y=-0.001g Z=-0.223g |mag|=1.007g[0m
+[0;32mI (29344) CUBLI_MAIN: Accel: X=0.977g Y=-0.005g Z=-0.221g |mag|=1.001g[0m
+[0;32mI (29544) CUBLI_MAIN: Accel: X=0.971g Y=0.009g Z=-0.223g |mag|=0.997g[0m
+[0;32mI (29744) CUBLI_MAIN: Accel: X=0.973g Y=0.000g Z=-0.204g |mag|=0.994g[0m
+[0;32mI (29944) CUBLI_MAIN: Accel: X=0.982g Y=0.010g Z=-0.222g |mag|=1.007g[0m
+[0;32mI (30144) CUBLI_MAIN: Accel: X=0.969g Y=0.002g Z=-0.221g |mag|=0.994g[0m
+[0;32mI (30344) CUBLI_MAIN: Accel: X=0.973g Y=0.006g Z=-0.226g |mag|=0.999g[0m
+[0;32mI (30544) CUBLI_MAIN: Accel: X=0.977g Y=-0.003g Z=-0.220g |mag|=1.001g[0m
+[0;32mI (30744) CUBLI_MAIN: Accel: X=0.969g Y=-0.004g Z=-0.212g |mag|=0.992g[0m
+[0;32mI (30944) CUBLI_MAIN: Accel: X=0.970g Y=0.010g Z=-0.227g |mag|=0.997g[0m
+[0;32mI (31144) CUBLI_MAIN: Accel: X=0.981g Y=0.000g Z=-0.225g |mag|=1.006g[0m
+[0;32mI (31344) CUBLI_MAIN: Accel: X=0.974g Y=0.000g Z=-0.227g |mag|=1.000g[0m
+[0;32mI (31544) CUBLI_MAIN: Accel: X=0.984g Y=0.002g Z=-0.231g |mag|=1.011g[0m
+[0;32mI (31744) CUBLI_MAIN: Accel: X=0.972g Y=0.007g Z=-0.213g |mag|=0.995g[0m
+[0;32mI (31944) CUBLI_MAIN: Accel: X=0.976g Y=0.005g Z=-0.218g |mag|=1.000g[0m
+[0;32mI (32144) CUBLI_MAIN: Accel: X=0.986g Y=-0.007g Z=-0.227g |mag|=1.011g[0m
+[0;32mI (32344) CUBLI_MAIN: Accel: X=0.986g Y=-0.005g Z=-0.217g |mag|=1.010g[0m
+[0;32mI (32544) CUBLI_MAIN: Accel: X=0.971g Y=0.006g Z=-0.217g |mag|=0.995g[0m
+[0;32mI (32744) CUBLI_MAIN: Accel: X=0.984g Y=0.003g Z=-0.225g |mag|=1.009g[0m
+[0;32mI (32944) CUBLI_MAIN: Accel: X=0.986g Y=-0.029g Z=-0.240g |mag|=1.015g[0m
+[0;32mI (33144) CUBLI_MAIN: Accel: X=0.972g Y=-0.016g Z=-0.236g |mag|=1.001g[0m
+[0;32mI (33344) CUBLI_MAIN: Accel: X=0.968g Y=-0.006g Z=-0.244g |mag|=0.999g[0m
+[0;32mI (33544) CUBLI_MAIN: Accel: X=0.965g Y=0.007g Z=-0.247g |mag|=0.996g[0m
+[0;32mI (33744) CUBLI_MAIN: Accel: X=0.971g Y=0.002g Z=-0.219g |mag|=0.995g[0m
+[0;32mI (33944) CUBLI_MAIN: Accel: X=0.977g Y=-0.009g Z=-0.247g |mag|=1.008g[0m
+[0;32mI (34144) CUBLI_MAIN: Accel: X=0.965g Y=0.025g Z=-0.221g |mag|=0.990g[0m
+[0;32mI (34344) CUBLI_MAIN: Accel: X=0.993g Y=0.048g Z=-0.191g |mag|=1.012g[0m
+[0;32mI (34544) CUBLI_MAIN: Accel: X=0.988g Y=0.017g Z=-0.212g |mag|=1.010g[0m
+[0;32mI (34744) CUBLI_MAIN: Accel: X=0.964g Y=-0.004g Z=-0.212g |mag|=0.987g[0m
+[0;32mI (34944) CUBLI_MAIN: Accel: X=0.978g Y=0.011g Z=-0.219g |mag|=1.002g[0m
+[0;32mI (35144) CUBLI_MAIN: Accel: X=0.971g Y=0.002g Z=-0.224g |mag|=0.996g[0m
+[0;32mI (35344) CUBLI_MAIN: Accel: X=0.976g Y=-0.007g Z=-0.228g |mag|=1.002g[0m
+[0;32mI (35544) CUBLI_MAIN: Accel: X=0.976g Y=-0.007g Z=-0.218g |mag|=1.000g[0m
+[0;32mI (35744) CUBLI_MAIN: Accel: X=0.979g Y=0.003g Z=-0.210g |mag|=1.001g[0m
+[0;32mI (35944) CUBLI_MAIN: Accel: X=0.984g Y=0.001g Z=-0.212g |mag|=1.006g[0m
+[0;32mI (36144) CUBLI_MAIN: Accel: X=0.986g Y=-0.003g Z=-0.212g |mag|=1.008g[0m
+[0;32mI (36344) CUBLI_MAIN: Accel: X=0.968g Y=-0.006g Z=-0.213g |mag|=0.991g[0m
+[0;32mI (36544) CUBLI_MAIN: Accel: X=0.978g Y=0.000g Z=-0.213g |mag|=1.001g[0m
+[0;32mI (36744) CUBLI_MAIN: Accel: X=0.964g Y=-0.002g Z=-0.224g |mag|=0.990g[0m
+[0;32mI (36944) CUBLI_MAIN: Accel: X=0.983g Y=0.004g Z=-0.217g |mag|=1.006g[0m
+[0;32mI (37144) CUBLI_MAIN: Accel: X=0.980g Y=-0.001g Z=-0.210g |mag|=1.002g[0m
+[0;32mI (37344) CUBLI_MAIN: Accel: X=0.959g Y=-0.007g Z=-0.228g |mag|=0.986g[0m
+[0;32mI (37544) CUBLI_MAIN: Accel: X=0.986g Y=0.000g Z=-0.222g |mag|=1.011g[0m
+[0;32mI (37744) CUBLI_MAIN: Accel: X=0.981g Y=0.010g Z=-0.208g |mag|=1.003g[0m
+[0;32mI (37944) CUBLI_MAIN: Accel: X=0.968g Y=-0.006g Z=-0.222g |mag|=0.993g[0m
+[0;32mI (38144) CUBLI_MAIN: Accel: X=0.969g Y=0.007g Z=-0.235g |mag|=0.998g[0m
+[0;32mI (38344) CUBLI_MAIN: Accel: X=0.980g Y=-0.008g Z=-0.219g |mag|=1.004g[0m
+[0;32mI (38544) CUBLI_MAIN: Accel: X=0.976g Y=-0.017g Z=-0.228g |mag|=1.003g[0m
+[0;32mI (38744) CUBLI_MAIN: Accel: X=0.968g Y=-0.005g Z=-0.213g |mag|=0.992g[0m
+[0;32mI (38944) CUBLI_MAIN: Accel: X=0.969g Y=-0.009g Z=-0.218g |mag|=0.993g[0m
+[0;32mI (39144) CUBLI_MAIN: Accel: X=0.977g Y=-0.004g Z=-0.220g |mag|=1.001g[0m
+[0;32mI (39344) CUBLI_MAIN: Accel: X=0.988g Y=0.001g Z=-0.228g |mag|=1.013g[0m
+[0;32mI (39544) CUBLI_MAIN: Accel: X=0.975g Y=-0.013g Z=-0.230g |mag|=1.002g[0m
+[0;32mI (39744) CUBLI_MAIN: Accel: X=0.989g Y=0.008g Z=-0.228g |mag|=1.015g[0m
+[0;32mI (39944) CUBLI_MAIN: Accel: X=0.993g Y=-0.004g Z=-0.227g |mag|=1.019g[0m
+[0;32mI (40144) CUBLI_MAIN: Accel: X=0.982g Y=0.006g Z=-0.226g |mag|=1.007g[0m
+[0;32mI (40344) CUBLI_MAIN: Accel: X=0.981g Y=0.014g Z=-0.226g |mag|=1.007g[0m
+[0;32mI (40544) CUBLI_MAIN: Accel: X=0.974g Y=0.001g Z=-0.225g |mag|=1.000g[0m
+[0;32mI (40744) CUBLI_MAIN: Accel: X=0.984g Y=0.004g Z=-0.222g |mag|=1.008g[0m
+[0;32mI (40944) CUBLI_MAIN: Accel: X=0.982g Y=0.004g Z=-0.210g |mag|=1.004g[0m
+[0;32mI (41144) CUBLI_MAIN: Accel: X=0.973g Y=0.008g Z=-0.230g |mag|=1.000g[0m
+[0;32mI (41344) CUBLI_MAIN: Accel: X=0.966g Y=0.001g Z=-0.224g |mag|=0.991g[0m
+[0;32mI (41544) CUBLI_MAIN: Accel: X=0.968g Y=-0.000g Z=-0.217g |mag|=0.992g[0m
+[0;32mI (41744) CUBLI_MAIN: Accel: X=0.967g Y=-0.004g Z=-0.219g |mag|=0.992g[0m
+[0;32mI (41944) CUBLI_MAIN: Accel: X=0.989g Y=-0.001g Z=-0.228g |mag|=1.015g[0m
+[0;32mI (42144) CUBLI_MAIN: Accel: X=0.980g Y=-0.005g Z=-0.235g |mag|=1.008g[0m
+[0;32mI (42344) CUBLI_MAIN: Accel: X=0.979g Y=0.011g Z=-0.233g |mag|=1.006g[0m
+[0;32mI (42544) CUBLI_MAIN: Accel: X=0.970g Y=-0.003g Z=-0.220g |mag|=0.995g[0m
+[0;32mI (42744) CUBLI_MAIN: Accel: X=0.987g Y=-0.018g Z=-0.223g |mag|=1.012g[0m
+[0;32mI (42944) CUBLI_MAIN: Accel: X=0.968g Y=-0.000g Z=-0.219g |mag|=0.992g[0m
+[0;32mI (43144) CUBLI_MAIN: Accel: X=0.972g Y=0.013g Z=-0.232g |mag|=0.999g[0m
+[0;32mI (43344) CUBLI_MAIN: Accel: X=0.974g Y=-0.002g Z=-0.221g |mag|=0.999g[0m
+[0;32mI (43544) CUBLI_MAIN: Accel: X=0.979g Y=0.002g Z=-0.216g |mag|=1.002g[0m
+[0;32mI (43744) CUBLI_MAIN: Accel: X=0.976g Y=-0.005g Z=-0.221g |mag|=1.001g[0m
+[0;32mI (43944) CUBLI_MAIN: Accel: X=0.985g Y=0.009g Z=-0.216g |mag|=1.009g[0m
+[0;32mI (44144) CUBLI_MAIN: Accel: X=0.962g Y=0.009g Z=-0.225g |mag|=0.988g[0m
+[0;32mI (44344) CUBLI_MAIN: Accel: X=0.980g Y=-0.015g Z=-0.231g |mag|=1.007g[0m
+[0;32mI (44544) CUBLI_MAIN: Accel: X=0.960g Y=0.004g Z=-0.214g |mag|=0.983g[0m
+[0;32mI (44744) CUBLI_MAIN: Accel: X=0.987g Y=-0.011g Z=-0.215g |mag|=1.010g[0m
+[0;32mI (44944) CUBLI_MAIN: Accel: X=0.984g Y=0.022g Z=-0.201g |mag|=1.004g[0m
+[0;32mI (45144) CUBLI_MAIN: Accel: X=0.982g Y=0.017g Z=-0.212g |mag|=1.005g[0m
+[0;32mI (45344) CUBLI_MAIN: Accel: X=0.967g Y=0.007g Z=-0.213g |mag|=0.990g[0m
+[0;32mI (45544) CUBLI_MAIN: Accel: X=1.074g Y=-0.195g Z=-0.323g |mag|=1.138g[0m
+[0;32mI (45744) CUBLI_MAIN: Accel: X=1.003g Y=0.010g Z=-0.190g |mag|=1.020g[0m
+[0;32mI (45944) CUBLI_MAIN: Accel: X=0.954g Y=0.002g Z=-0.221g |mag|=0.979g[0m
+[0;32mI (46144) CUBLI_MAIN: Accel: X=0.960g Y=-0.000g Z=-0.198g |mag|=0.980g[0m
+[0;32mI (46344) CUBLI_MAIN: Accel: X=0.987g Y=-0.001g Z=-0.218g |mag|=1.011g[0m
+[0;32mI (46544) CUBLI_MAIN: Accel: X=0.963g Y=-0.007g Z=-0.215g |mag|=0.986g[0m
+[0;32mI (46744) CUBLI_MAIN: Accel: X=0.975g Y=-0.009g Z=-0.220g |mag|=1.000g[0m
+[0;32mI (46944) CUBLI_MAIN: Accel: X=0.974g Y=0.002g Z=-0.212g |mag|=0.997g[0m
+[0;32mI (47144) CUBLI_MAIN: Accel: X=0.984g Y=-0.014g Z=-0.216g |mag|=1.007g[0m
+[0;32mI (47344) CUBLI_MAIN: Accel: X=0.981g Y=0.012g Z=-0.219g |mag|=1.005g[0m
+[0;32mI (47544) CUBLI_MAIN: Accel: X=0.985g Y=-0.005g Z=-0.229g |mag|=1.011g[0m
+[0;32mI (47744) CUBLI_MAIN: Accel: X=0.959g Y=-0.004g Z=-0.216g |mag|=0.983g[0m
+[0;32mI (47944) CUBLI_MAIN: Accel: X=0.985g Y=-0.010g Z=-0.216g |mag|=1.008g[0m
+[0;32mI (48144) CUBLI_MAIN: Accel: X=0.970g Y=0.017g Z=-0.206g |mag|=0.992g[0m
+[0;32mI (48344) CUBLI_MAIN: Accel: X=0.967g Y=-0.006g Z=-0.209g |mag|=0.989g[0m
+[0;32mI (48544) CUBLI_MAIN: Accel: X=0.971g Y=0.002g Z=-0.228g |mag|=0.998g[0m
+[0;32mI (48744) CUBLI_MAIN: Accel: X=0.971g Y=0.010g Z=-0.223g |mag|=0.997g[0m
+[0;32mI (48944) CUBLI_MAIN: Accel: X=0.977g Y=-0.004g Z=-0.223g |mag|=1.002g[0m
+[0;32mI (49144) CUBLI_MAIN: Accel: X=0.982g Y=0.003g Z=-0.219g |mag|=1.006g[0m
+[0;32mI (49344) CUBLI_MAIN: Accel: X=0.978g Y=0.001g Z=-0.231g |mag|=1.005g[0m
+[0;32mI (49544) CUBLI_MAIN: Accel: X=0.980g Y=0.001g Z=-0.216g |mag|=1.004g[0m
+[0;32mI (49744) CUBLI_MAIN: Accel: X=0.988g Y=-0.015g Z=-0.231g |mag|=1.015g[0m
+[0;32mI (49944) CUBLI_MAIN: Accel: X=0.984g Y=-0.008g Z=-0.226g |mag|=1.010g[0m
+[0;32mI (50144) CUBLI_MAIN: Accel: X=0.981g Y=0.001g Z=-0.220g |mag|=1.005g[0m
+[0;32mI (50344) CUBLI_MAIN: Accel: X=0.982g Y=-0.011g Z=-0.216g |mag|=1.006g[0m
+[0;32mI (50544) CUBLI_MAIN: Accel: X=0.976g Y=-0.005g Z=-0.229g |mag|=1.003g[0m
+[0;32mI (50744) CUBLI_MAIN: Accel: X=0.982g Y=-0.003g Z=-0.217g |mag|=1.005g[0m
+[0;32mI (50944) CUBLI_MAIN: Accel: X=0.984g Y=-0.002g Z=-0.217g |mag|=1.007g[0m
+[0;32mI (51144) CUBLI_MAIN: Accel: X=0.968g Y=-0.001g Z=-0.219g |mag|=0.993g[0m
+[0;32mI (51344) CUBLI_MAIN: Accel: X=0.970g Y=0.001g Z=-0.218g |mag|=0.994g[0m
+[0;32mI (51544) CUBLI_MAIN: Accel: X=0.972g Y=0.003g Z=-0.215g |mag|=0.996g[0m
+[0;32mI (51744) CUBLI_MAIN: Accel: X=0.991g Y=0.007g Z=-0.222g |mag|=1.016g[0m
+[0;32mI (51944) CUBLI_MAIN: Accel: X=0.981g Y=-0.010g Z=-0.221g |mag|=1.005g[0m
+[0;32mI (52144) CUBLI_MAIN: Accel: X=0.982g Y=0.001g Z=-0.224g |mag|=1.007g[0m
+[0;32mI (52344) CUBLI_MAIN: Accel: X=0.978g Y=0.001g Z=-0.232g |mag|=1.005g[0m
+[0;32mI (52544) CUBLI_MAIN: Accel: X=0.982g Y=0.003g Z=-0.219g |mag|=1.006g[0m
+[0;32mI (52744) CUBLI_MAIN: Accel: X=0.987g Y=-0.002g Z=-0.222g |mag|=1.011g[0m
+[0;32mI (52944) CUBLI_MAIN: Accel: X=0.973g Y=0.000g Z=-0.221g |mag|=0.998g[0m
+[0;32mI (53144) CUBLI_MAIN: Accel: X=0.997g Y=0.005g Z=-0.218g |mag|=1.020g[0m
+[0;32mI (53344) CUBLI_MAIN: Accel: X=0.993g Y=0.001g Z=-0.219g |mag|=1.017g[0m
+[0;32mI (53544) CUBLI_MAIN: Accel: X=0.970g Y=-0.003g Z=-0.212g |mag|=0.993g[0m
+[0;32mI (53744) CUBLI_MAIN: Accel: X=0.968g Y=-0.006g Z=-0.226g |mag|=0.994g[0m
+[0;32mI (53944) CUBLI_MAIN: Accel: X=0.989g Y=0.008g Z=-0.223g |mag|=1.014g[0m
+[0;32mI (54144) CUBLI_MAIN: Accel: X=0.984g Y=-0.003g Z=-0.215g |mag|=1.007g[0m
+[0;32mI (54344) CUBLI_MAIN: Accel: X=0.976g Y=0.006g Z=-0.227g |mag|=1.002g[0m
+[0;32mI (54544) CUBLI_MAIN: Accel: X=0.973g Y=-0.011g Z=-0.228g |mag|=0.999g[0m
+[0;32mI (54744) CUBLI_MAIN: Accel: X=0.977g Y=0.003g Z=-0.222g |mag|=1.002g[0m
+[0;32mI (54944) CUBLI_MAIN: Accel: X=0.974g Y=0.009g Z=-0.211g |mag|=0.996g[0m
+[0;32mI (55144) CUBLI_MAIN: Accel: X=0.974g Y=-0.006g Z=-0.214g |mag|=0.998g[0m
+[0;32mI (55344) CUBLI_MAIN: Accel: X=0.977g Y=0.010g Z=-0.225g |mag|=1.003g[0m
+[0;32mI (55544) CUBLI_MAIN: Accel: X=0.972g Y=-0.002g Z=-0.226g |mag|=0.998g[0m
+[0;32mI (55744) CUBLI_MAIN: Accel: X=0.974g Y=-0.004g Z=-0.219g |mag|=0.999g[0m
+[0;32mI (55944) CUBLI_MAIN: Accel: X=0.979g Y=0.003g Z=-0.218g |mag|=1.003g[0m
+[0;32mI (56144) CUBLI_MAIN: Accel: X=0.983g Y=-0.008g Z=-0.214g |mag|=1.006g[0m
+[0;32mI (56344) CUBLI_MAIN: Accel: X=0.981g Y=-0.001g Z=-0.213g |mag|=1.004g[0m
+[0;32mI (56544) CUBLI_MAIN: Accel: X=0.982g Y=0.011g Z=-0.213g |mag|=1.005g[0m
+[0;32mI (56744) CUBLI_MAIN: Accel: X=0.996g Y=-0.002g Z=-0.228g |mag|=1.022g[0m
+[0;32mI (56944) CUBLI_MAIN: Accel: X=0.986g Y=-0.008g Z=-0.205g |mag|=1.007g[0m
+[0;32mI (57144) CUBLI_MAIN: Accel: X=0.974g Y=-0.001g Z=-0.214g |mag|=0.998g[0m
+[0;32mI (57344) CUBLI_MAIN: Accel: X=0.978g Y=-0.009g Z=-0.220g |mag|=1.002g[0m
+[0;32mI (57544) CUBLI_MAIN: Accel: X=0.970g Y=-0.004g Z=-0.289g |mag|=1.013g[0m
+[0;32mI (57744) CUBLI_MAIN: Accel: X=1.017g Y=0.005g Z=-0.217g |mag|=1.040g[0m
+[0;32mI (57944) CUBLI_MAIN: Accel: X=0.969g Y=0.003g Z=-0.224g |mag|=0.994g[0m
+[0;32mI (58144) CUBLI_MAIN: Accel: X=0.906g Y=0.025g Z=-0.296g |mag|=0.954g[0m
+[0;32mI (58344) CUBLI_MAIN: Accel: X=1.035g Y=0.025g Z=-0.206g |mag|=1.055g[0m
+[0;32mI (58544) CUBLI_MAIN: Accel: X=0.949g Y=0.008g Z=-0.209g |mag|=0.972g[0m
+[0;32mI (58744) CUBLI_MAIN: Accel: X=0.996g Y=0.010g Z=-0.224g |mag|=1.021g[0m
+[0;32mI (58944) CUBLI_MAIN: Accel: X=0.982g Y=0.014g Z=-0.228g |mag|=1.008g[0m
+[0;32mI (59144) CUBLI_MAIN: Accel: X=0.975g Y=0.009g Z=-0.218g |mag|=0.999g[0m
+[0;32mI (59344) CUBLI_MAIN: Accel: X=0.994g Y=0.018g Z=-0.231g |mag|=1.020g[0m
+[0;32mI (59544) CUBLI_MAIN: Accel: X=0.944g Y=-0.006g Z=-0.249g |mag|=0.976g[0m
+[0;32mI (59744) CUBLI_MAIN: Accel: X=0.988g Y=0.002g Z=-0.226g |mag|=1.013g[0m
+[0;32mI (59944) CUBLI_MAIN: Accel: X=0.968g Y=0.016g Z=-0.226g |mag|=0.994g[0m
+[0;32mI (60144) CUBLI_MAIN: Accel: X=0.974g Y=0.003g Z=-0.217g |mag|=0.998g[0m
+[0;32mI (60344) CUBLI_MAIN: Accel: X=0.974g Y=-0.012g Z=-0.254g |mag|=1.006g[0m
+[0;32mI (60544) CUBLI_MAIN: Accel: X=0.977g Y=0.002g Z=-0.230g |mag|=1.004g[0m
+[0;32mI (60744) CUBLI_MAIN: Accel: X=0.978g Y=0.016g Z=-0.229g |mag|=1.005g[0m
+[0;32mI (60944) CUBLI_MAIN: Accel: X=0.972g Y=0.003g Z=-0.219g |mag|=0.996g[0m
+[0;32mI (61144) CUBLI_MAIN: Accel: X=0.977g Y=0.013g Z=-0.214g |mag|=1.000g[0m
+[0;32mI (61344) CUBLI_MAIN: Accel: X=0.981g Y=0.007g Z=-0.217g |mag|=1.005g[0m
+[0;32mI (61544) CUBLI_MAIN: Accel: X=0.982g Y=0.007g Z=-0.231g |mag|=1.008g[0m
+[0;32mI (61744) CUBLI_MAIN: Accel: X=0.990g Y=-0.002g Z=-0.231g |mag|=1.017g[0m
+[0;32mI (61944) CUBLI_MAIN: Accel: X=0.988g Y=0.004g Z=-0.213g |mag|=1.011g[0m
+[0;32mI (62144) CUBLI_MAIN: Accel: X=0.967g Y=-0.004g Z=-0.224g |mag|=0.993g[0m
+[0;32mI (62344) CUBLI_MAIN: Accel: X=0.982g Y=-0.007g Z=-0.229g |mag|=1.009g[0m
+[0;32mI (62544) CUBLI_MAIN: Accel: X=0.987g Y=0.005g Z=-0.219g |mag|=1.011g[0m
+[0;32mI (62744) CUBLI_MAIN: Accel: X=0.973g Y=-0.004g Z=-0.227g |mag|=0.999g[0m
+[0;32mI (62944) CUBLI_MAIN: Accel: X=0.978g Y=-0.002g Z=-0.226g |mag|=1.004g[0m
+[0;32mI (63144) CUBLI_MAIN: Accel: X=0.962g Y=0.002g Z=-0.225g |mag|=0.988g[0m
+[0;32mI (63344) CUBLI_MAIN: Accel: X=0.974g Y=-0.011g Z=-0.219g |mag|=0.999g[0m
+[0;32mI (63544) CUBLI_MAIN: Accel: X=0.977g Y=-0.001g Z=-0.224g |mag|=1.002g[0m
+[0;32mI (63744) CUBLI_MAIN: Accel: X=0.976g Y=0.001g Z=-0.218g |mag|=1.000g[0m
+[0;32mI (63944) CUBLI_MAIN: Accel: X=0.981g Y=0.008g Z=-0.223g |mag|=1.006g[0m
+[0;32mI (64144) CUBLI_MAIN: Accel: X=0.970g Y=-0.003g Z=-0.232g |mag|=0.998g[0m
+[0;32mI (64344) CUBLI_MAIN: Accel: X=0.969g Y=0.010g Z=-0.218g |mag|=0.994g[0m
+[0;32mI (64544) CUBLI_MAIN: Accel: X=0.979g Y=-0.003g Z=-0.208g |mag|=1.001g[0m
+[0;32mI (64744) CUBLI_MAIN: Accel: X=0.962g Y=0.005g Z=-0.231g |mag|=0.989g[0m
+[0;32mI (64944) CUBLI_MAIN: Accel: X=0.971g Y=-0.001g Z=-0.216g |mag|=0.995g[0m
+[0;32mI (65144) CUBLI_MAIN: Accel: X=0.981g Y=-0.018g Z=-0.222g |mag|=1.006g[0m
+[0;32mI (65344) CUBLI_MAIN: Accel: X=0.972g Y=-0.003g Z=-0.219g |mag|=0.996g[0m
+[0;32mI (65544) CUBLI_MAIN: Accel: X=0.979g Y=0.003g Z=-0.221g |mag|=1.003g[0m
+[0;32mI (65744) CUBLI_MAIN: Accel: X=0.983g Y=0.010g Z=-0.218g |mag|=1.007g[0m
+[0;32mI (65944) CUBLI_MAIN: Accel: X=0.971g Y=-0.008g Z=-0.217g |mag|=0.995g[0m
+[0;32mI (66144) CUBLI_MAIN: Accel: X=0.973g Y=-0.002g Z=-0.226g |mag|=0.999g[0m
+[0;32mI (66344) CUBLI_MAIN: Accel: X=0.978g Y=0.009g Z=-0.212g |mag|=1.001g[0m
+[0;32mI (66544) CUBLI_MAIN: Accel: X=0.983g Y=0.002g Z=-0.221g |mag|=1.007g[0m
+[0;32mI (66744) CUBLI_MAIN: Accel: X=0.980g Y=0.004g Z=-0.209g |mag|=1.002g[0m
+[0;32mI (66944) CUBLI_MAIN: Accel: X=0.993g Y=0.009g Z=-0.211g |mag|=1.015g[0m
+[0;32mI (67144) CUBLI_MAIN: Accel: X=0.969g Y=0.005g Z=-0.224g |mag|=0.994g[0m
+[0;32mI (67344) CUBLI_MAIN: Accel: X=0.990g Y=0.003g Z=-0.232g |mag|=1.017g[0m
+[0;32mI (67544) CUBLI_MAIN: Accel: X=0.972g Y=0.000g Z=-0.206g |mag|=0.994g[0m
+[0;32mI (67744) CUBLI_MAIN: Accel: X=0.974g Y=0.007g Z=-0.234g |mag|=1.002g[0m
+[0;32mI (67944) CUBLI_MAIN: Accel: X=0.975g Y=-0.001g Z=-0.239g |mag|=1.004g[0m
+[0;32mI (68144) CUBLI_MAIN: Accel: X=0.973g Y=-0.002g Z=-0.223g |mag|=0.999g[0m
+[0;32mI (68344) CUBLI_MAIN: Accel: X=0.978g Y=0.009g Z=-0.228g |mag|=1.004g[0m
+[0;32mI (68544) CUBLI_MAIN: Accel: X=0.970g Y=-0.005g Z=-0.232g |mag|=0.997g[0m
+[0;32mI (68744) CUBLI_MAIN: Accel: X=0.971g Y=0.001g Z=-0.240g |mag|=1.001g[0m
+[0;32mI (68944) CUBLI_MAIN: Accel: X=0.974g Y=0.002g Z=-0.225g |mag|=1.000g[0m
+[0;32mI (69144) CUBLI_MAIN: Accel: X=0.959g Y=-0.007g Z=-0.227g |mag|=0.985g[0m
+[0;32mI (69344) CUBLI_MAIN: Accel: X=0.981g Y=-0.004g Z=-0.213g |mag|=1.004g[0m
+[0;32mI (69544) CUBLI_MAIN: Accel: X=0.988g Y=0.009g Z=-0.215g |mag|=1.012g[0m
+[0;32mI (69744) CUBLI_MAIN: Accel: X=0.969g Y=0.006g Z=-0.216g |mag|=0.993g[0m
+[0;32mI (69944) CUBLI_MAIN: Accel: X=0.957g Y=0.001g Z=-0.225g |mag|=0.983g[0m
+[0;32mI (70144) CUBLI_MAIN: Accel: X=0.969g Y=0.009g Z=-0.221g |mag|=0.994g[0m
+[0;32mI (70344) CUBLI_MAIN: Accel: X=0.974g Y=-0.001g Z=-0.218g |mag|=0.998g[0m
+[0;32mI (70544) CUBLI_MAIN: Accel: X=0.967g Y=-0.007g Z=-0.227g |mag|=0.993g[0m
+[0;32mI (70744) CUBLI_MAIN: Accel: X=0.994g Y=-0.007g Z=-0.228g |mag|=1.020g[0m
+[0;32mI (70944) CUBLI_MAIN: Accel: X=0.969g Y=-0.000g Z=-0.228g |mag|=0.996g[0m
+[0;32mI (71144) CUBLI_MAIN: Accel: X=0.985g Y=-0.004g Z=-0.225g |mag|=1.010g[0m
+[0;32mI (71344) CUBLI_MAIN: Accel: X=0.975g Y=0.009g Z=-0.220g |mag|=1.000g[0m
+[0;32mI (71544) CUBLI_MAIN: Accel: X=0.976g Y=0.001g Z=-0.224g |mag|=1.002g[0m
+[0;32mI (71744) CUBLI_MAIN: Accel: X=0.964g Y=0.007g Z=-0.226g |mag|=0.990g[0m
+[0;32mI (71944) CUBLI_MAIN: Accel: X=0.980g Y=0.003g Z=-0.216g |mag|=1.004g[0m
+[0;32mI (72144) CUBLI_MAIN: Accel: X=0.981g Y=-0.003g Z=-0.227g |mag|=1.007g[0m
+[0;32mI (72344) CUBLI_MAIN: Accel: X=0.989g Y=0.007g Z=-0.231g |mag|=1.016g[0m
+[0;32mI (72544) CUBLI_MAIN: Accel: X=0.979g Y=-0.011g Z=-0.227g |mag|=1.005g[0m
+[0;32mI (72744) CUBLI_MAIN: Accel: X=0.977g Y=-0.005g Z=-0.221g |mag|=1.002g[0m
+[0;32mI (72944) CUBLI_MAIN: Accel: X=0.969g Y=-0.014g Z=-0.228g |mag|=0.996g[0m
+[0;32mI (73144) CUBLI_MAIN: Accel: X=0.976g Y=-0.018g Z=-0.220g |mag|=1.000g[0m
+[0;32mI (73344) CUBLI_MAIN: Accel: X=0.982g Y=-0.005g Z=-0.222g |mag|=1.007g[0m
+[0;32mI (73544) CUBLI_MAIN: Accel: X=0.973g Y=0.001g Z=-0.220g |mag|=0.998g[0m
+[0;32mI (73744) CUBLI_MAIN: Accel: X=0.989g Y=0.000g Z=-0.219g |mag|=1.013g[0m
+[0;32mI (73944) CUBLI_MAIN: Accel: X=0.965g Y=0.002g Z=-0.225g |mag|=0.991g[0m
+[0;32mI (74144) CUBLI_MAIN: Accel: X=0.980g Y=0.006g Z=-0.232g |mag|=1.007g[0m
+[0;32mI (74344) CUBLI_MAIN: Accel: X=0.983g Y=0.015g Z=-0.224g |mag|=1.008g[0m
+[0;32mI (74544) CUBLI_MAIN: Accel: X=0.982g Y=-0.001g Z=-0.223g |mag|=1.007g[0m
+[0;32mI (74744) CUBLI_MAIN: Accel: X=0.988g Y=0.004g Z=-0.222g |mag|=1.013g[0m
+[0;32mI (74944) CUBLI_MAIN: Accel: X=0.969g Y=0.003g Z=-0.220g |mag|=0.994g[0m
+[0;32mI (75144) CUBLI_MAIN: Accel: X=0.980g Y=-0.002g Z=-0.212g |mag|=1.002g[0m
+[0;32mI (75344) CUBLI_MAIN: Accel: X=0.981g Y=0.001g Z=-0.231g |mag|=1.007g[0m
+[0;32mI (75544) CUBLI_MAIN: Accel: X=0.981g Y=0.004g Z=-0.211g |mag|=1.003g[0m
+[0;32mI (75744) CUBLI_MAIN: Accel: X=0.979g Y=-0.001g Z=-0.229g |mag|=1.006g[0m
+[0;32mI (75944) CUBLI_MAIN: Accel: X=0.977g Y=-0.010g Z=-0.220g |mag|=1.002g[0m
+[0;32mI (76144) CUBLI_MAIN: Accel: X=0.977g Y=0.010g Z=-0.233g |mag|=1.004g[0m
+[0;32mI (76344) CUBLI_MAIN: Accel: X=0.983g Y=-0.001g Z=-0.224g |mag|=1.008g[0m
+[0;32mI (76544) CUBLI_MAIN: Accel: X=0.990g Y=0.008g Z=-0.228g |mag|=1.016g[0m
+[0;32mI (76744) CUBLI_MAIN: Accel: X=0.977g Y=0.003g Z=-0.212g |mag|=1.000g[0m
+[0;32mI (76944) CUBLI_MAIN: Accel: X=0.975g Y=-0.006g Z=-0.237g |mag|=1.003g[0m
+[0;32mI (77144) CUBLI_MAIN: Accel: X=0.979g Y=-0.004g Z=-0.227g |mag|=1.005g[0m
+[0;32mI (77344) CUBLI_MAIN: Accel: X=0.966g Y=-0.003g Z=-0.223g |mag|=0.991g[0m
+[0;32mI (77544) CUBLI_MAIN: Accel: X=0.983g Y=-0.007g Z=-0.213g |mag|=1.005g[0m
+[0;32mI (77744) CUBLI_MAIN: Accel: X=0.979g Y=0.010g Z=-0.215g |mag|=1.003g[0m
+[0;32mI (77944) CUBLI_MAIN: Accel: X=0.985g Y=-0.012g Z=-0.226g |mag|=1.010g[0m
+[0;32mI (78144) CUBLI_MAIN: Accel: X=0.966g Y=0.006g Z=-0.226g |mag|=0.992g[0m
+[0;32mI (78344) CUBLI_MAIN: Accel: X=0.988g Y=-0.006g Z=-0.225g |mag|=1.013g[0m
+[0;32mI (78544) CUBLI_MAIN: Accel: X=0.973g Y=0.007g Z=-0.220g |mag|=0.997g[0m
+[0;32mI (78744) CUBLI_MAIN: Accel: X=0.973g Y=-0.008g Z=-0.225g |mag|=0.999g[0m
+[0;32mI (78944) CUBLI_MAIN: Accel: X=0.984g Y=0.002g Z=-0.226g |mag|=1.010g[0m
+[0;32mI (79144) CUBLI_MAIN: Accel: X=0.987g Y=-0.000g Z=-0.223g |mag|=1.011g[0m
+[0;32mI (79344) CUBLI_MAIN: Accel: X=0.980g Y=-0.005g Z=-0.227g |mag|=1.006g[0m
+[0;32mI (79544) CUBLI_MAIN: Accel: X=0.985g Y=-0.004g Z=-0.221g |mag|=1.009g[0m
+[0;32mI (79744) CUBLI_MAIN: Accel: X=0.972g Y=0.009g Z=-0.229g |mag|=0.999g[0m
+[0;32mI (79944) CUBLI_MAIN: Accel: X=0.968g Y=-0.004g Z=-0.223g |mag|=0.993g[0m
+[0;32mI (80144) CUBLI_MAIN: Accel: X=0.976g Y=-0.003g Z=-0.206g |mag|=0.997g[0m
+[0;32mI (80344) CUBLI_MAIN: Accel: X=0.969g Y=-0.002g Z=-0.220g |mag|=0.994g[0m
+[0;32mI (80544) CUBLI_MAIN: Accel: X=0.983g Y=-0.014g Z=-0.229g |mag|=1.009g[0m
+[0;32mI (80744) CUBLI_MAIN: Accel: X=0.976g Y=-0.009g Z=-0.232g |mag|=1.003g[0m
+[0;32mI (80944) CUBLI_MAIN: Accel: X=0.977g Y=0.017g Z=-0.232g |mag|=1.004g[0m
+[0;32mI (81144) CUBLI_MAIN: Accel: X=0.975g Y=-0.009g Z=-0.229g |mag|=1.001g[0m
+[0;32mI (81344) CUBLI_MAIN: Accel: X=0.972g Y=-0.009g Z=-0.228g |mag|=0.999g[0m
+[0;32mI (81544) CUBLI_MAIN: Accel: X=0.969g Y=-0.005g Z=-0.206g |mag|=0.991g[0m
+[0;32mI (81744) CUBLI_MAIN: Accel: X=0.981g Y=-0.008g Z=-0.229g |mag|=1.007g[0m
+[0;32mI (81944) CUBLI_MAIN: Accel: X=0.976g Y=0.004g Z=-0.231g |mag|=1.003g[0m
+[0;32mI (82144) CUBLI_MAIN: Accel: X=0.973g Y=-0.003g Z=-0.231g |mag|=1.000g[0m
+[0;32mI (82344) CUBLI_MAIN: Accel: X=0.966g Y=-0.009g Z=-0.226g |mag|=0.992g[0m
+[0;32mI (82544) CUBLI_MAIN: Accel: X=0.975g Y=-0.006g Z=-0.218g |mag|=0.999g[0m
+[0;32mI (82744) CUBLI_MAIN: Accel: X=0.975g Y=-0.008g Z=-0.212g |mag|=0.998g[0m
+[0;32mI (82944) CUBLI_MAIN: Accel: X=0.976g Y=-0.001g Z=-0.224g |mag|=1.001g[0m
+[0;32mI (83144) CUBLI_MAIN: Accel: X=0.981g Y=-0.008g Z=-0.227g |mag|=1.007g[0m
+[0;32mI (83344) CUBLI_MAIN: Accel: X=0.985g Y=-0.000g Z=-0.218g |mag|=1.008g[0m
+[0;32mI (83544) CUBLI_MAIN: Accel: X=0.976g Y=-0.001g Z=-0.212g |mag|=0.999g[0m
+[0;32mI (83744) CUBLI_MAIN: Accel: X=0.979g Y=-0.025g Z=-0.229g |mag|=1.005g[0m
+[0;32mI (83944) CUBLI_MAIN: Accel: X=0.967g Y=-0.032g Z=-0.206g |mag|=0.989g[0m
+[0;32mI (84144) CUBLI_MAIN: Accel: X=0.978g Y=0.007g Z=-0.226g |mag|=1.004g[0m
+[0;32mI (84344) CUBLI_MAIN: Accel: X=0.983g Y=-0.005g Z=-0.221g |mag|=1.007g[0m
+[0;32mI (84544) CUBLI_MAIN: Accel: X=0.979g Y=-0.006g Z=-0.215g |mag|=1.003g[0m

@@ -1,0 +1,6 @@
+## Managed components (downloaded by the IDF component manager on build).
+dependencies:
+  idf: ">=5.0"
+  # mDNS responder so the app can reach the board as cubli.local
+  # instead of a DHCP-assigned IP (see wifi_manager.c).
+  espressif/mdns: "^1.2.0"

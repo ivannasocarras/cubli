@@ -1,0 +1,4 @@
+Updated Nidec24H_Servo_Motor from Mx to Mx1.
+Updated Nidec24H_Servo_Motor from My to My1.
+Updated Nidec24H_Servo_Motor from Mz to Mz1.
+Annotation complete.

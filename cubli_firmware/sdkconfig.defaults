@@ -1,0 +1,7 @@
+# WebSocket support in esp_http_server - required by ws_telemetry_server.c
+CONFIG_HTTPD_WS_SUPPORT=y
+
+# ESP32-S3-DevKitC-1 has 8MB flash; the WiFi stack pushes the app past
+# the default 1MB factory partition, so use the 1.5MB large layout.
+CONFIG_ESPTOOLPY_FLASHSIZE_8MB=y
+CONFIG_PARTITION_TABLE_SINGLE_APP_LARGE=y

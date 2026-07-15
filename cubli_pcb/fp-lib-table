@@ -1,0 +1,4 @@
+(fp_lib_table
+  (version 7)
+  (lib (name "cubli_pcb")(type "KiCad")(uri "${KIPRJMOD}/cubli_pcb.pretty")(options "")(descr "Cubli project footprints"))
+)
