@@ -15,6 +15,11 @@ const CONNECT_TIMEOUT_MS = 8000;
 
 export type CubeSocket = {
   host: string;
+  // Sends a text command to the firmware, e.g. 'MODE=IDLE' / 'MODE=BALANCE'
+  // (parsed by cube_mode_apply_command in the firmware). Returns false if the
+  // socket isn't open, so callers can tell a dropped command from a sent one
+  // rather than assuming the cube got it.
+  send: (command: string) => boolean;
   close: () => void;
 };
 
@@ -61,6 +66,17 @@ export function connectToCube(host: string, callbacks: ConnectCallbacks): Promis
       clearTimeout(connectTimeout);
       resolve({
         host: trimmedHost,
+        send: (command: string) => {
+          if (socket.readyState !== WebSocket.OPEN) {
+            return false;
+          }
+          try {
+            socket.send(command);
+            return true;
+          } catch {
+            return false;
+          }
+        },
         close: () => {
           closedByUser = true;
           socket.close();

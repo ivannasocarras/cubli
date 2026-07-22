@@ -15,6 +15,19 @@
 #define IMU_SPI_CLOCK_HZ            3000000     // ICM20948 max SPI clock
 
 
+// ****************** Battery voltage sense ************************
+// 4S pack voltage through a 47k (top) / 10k (bottom) divider into
+// GPIO1 = ADC1 channel 0. Full charge 16.8V -> ~2.95V at the pin,
+// just inside the 12dB-attenuation ADC range. Must stay on ADC1
+// (GPIO1-10): ADC2 doesn't work while WiFi is active.
+#define VBAT_ADC_UNIT               ADC_UNIT_1
+#define VBAT_ADC_CHANNEL            ADC_CHANNEL_0   // GPIO1
+// Nominal (47k + 10k) / 10k = 5.7, corrected against a bench supply:
+// firmware showed 17.7V at a true 16.7V, so 5.7 * 16.7/17.7 = 5.38.
+// Re-derive the same way (ratio * true/displayed) if resistors change.
+#define VBAT_DIVIDER_RATIO          5.38f
+
+
 // ****************** Reaction wheel motors ************************
 // One per axis (X, Y, Z) 
 

@@ -19,6 +19,21 @@ import { CubeSocket, DEFAULT_HOST, connectToCube } from '@/services/ws_client';
 // data, so "connected" isn't shown until a real packet proves it.
 const VERIFY_TELEMETRY_TIMEOUT_MS = 5000;
 
+// When the cube is switched off (or the battery dies), the transports
+// don't reliably notice: a powered-off peer sends no TCP FIN/RST, so
+// the WebSocket's onclose may never fire. Telemetry streams at ~30 Hz,
+// so this much silence on an established connection can only mean the
+// link is dead - force a disconnect so the UI reflects reality.
+const TELEMETRY_WATCHDOG_MS = 4000;
+
+// Telemetry arrives at ~30 Hz, and every setTelemetry re-renders every
+// card that consumes this context. During fast movement all displayed
+// values change on every packet, which floods the JS thread and makes
+// the UI freeze and then jump to catch up. Coalescing to ~15 Hz (always
+// showing only the newest packet) keeps rendering smooth without
+// touching the network rate.
+const TELEMETRY_UI_INTERVAL_MS = 66;
+
 // Expo Go ships without the ble-plx native module, and web has no BLE
 // at all - on those platforms only the WiFi transport can work.
 export const BLE_AVAILABLE =
@@ -38,6 +53,11 @@ type ConnectionContextValue = {
   setHost: (host: string) => void;
   connect: () => void;
   disconnect: () => void;
+  // Sends a command to the cube (e.g. 'MODE=IDLE'). Only the WiFi transport
+  // carries commands today - BLE telemetry is notify-only - so this returns
+  // false over BLE, letting callers surface that rather than silently
+  // believing the cube obeyed.
+  sendCommand: (command: string) => boolean;
 };
 
 const ConnectionContext = createContext<ConnectionContextValue | undefined>(undefined);
@@ -54,8 +74,36 @@ export function ConnectionProvider({ children }: { children: React.ReactNode }) 
   const socketRef = useRef<CubeSocket | null>(null);
   const telemetrySubRef = useRef<Subscription | null>(null);
   const disconnectSubRef = useRef<Subscription | null>(null);
+  const watchdogRef = useRef<ReturnType<typeof setTimeout> | null>(null);
+  const pendingTelemetryRef = useRef<Telemetry | null>(null);
+  const telemetryFlushRef = useRef<ReturnType<typeof setTimeout> | null>(null);
+
+  // Store the newest packet and flush it to React state at most once
+  // per TELEMETRY_UI_INTERVAL_MS. Packets between flushes are simply
+  // superseded - for a live readout only the latest value matters.
+  const publishTelemetry = useCallback((next: Telemetry) => {
+    pendingTelemetryRef.current = next;
+    if (telemetryFlushRef.current) return;
+    telemetryFlushRef.current = setTimeout(() => {
+      telemetryFlushRef.current = null;
+      if (pendingTelemetryRef.current) {
+        setTelemetry(pendingTelemetryRef.current);
+      }
+    }, TELEMETRY_UI_INTERVAL_MS);
+  }, []);
 
   const cleanupSubscriptions = useCallback(() => {
+    if (watchdogRef.current) {
+      clearTimeout(watchdogRef.current);
+      watchdogRef.current = null;
+    }
+    // Cancel any pending flush so a stale packet can't repopulate the
+    // UI after a disconnect already cleared it.
+    if (telemetryFlushRef.current) {
+      clearTimeout(telemetryFlushRef.current);
+      telemetryFlushRef.current = null;
+    }
+    pendingTelemetryRef.current = null;
     telemetrySubRef.current?.remove();
     telemetrySubRef.current = null;
     disconnectSubRef.current?.remove();
@@ -63,6 +111,30 @@ export function ConnectionProvider({ children }: { children: React.ReactNode }) 
     deviceRef.current = null;
     socketRef.current = null;
   }, []);
+
+  // Fires when an established connection goes silent: tear everything
+  // down and surface why, exactly as if the transport had reported the
+  // drop itself.
+  const handleTelemetryLost = useCallback(() => {
+    const device = deviceRef.current;
+    const socket = socketRef.current;
+    cleanupSubscriptions();
+    setStatus('disconnected');
+    setDeviceName(null);
+    setTelemetry(null);
+    setError('Lost contact with the cube - it may have been powered off.');
+    if (device) {
+      disconnectDevice(device).catch(() => {});
+    }
+    socket?.close();
+  }, [cleanupSubscriptions]);
+
+  // Called on every telemetry packet: push the deadline back. If no
+  // packet arrives for TELEMETRY_WATCHDOG_MS, the link is declared dead.
+  const armTelemetryWatchdog = useCallback(() => {
+    if (watchdogRef.current) clearTimeout(watchdogRef.current);
+    watchdogRef.current = setTimeout(handleTelemetryLost, TELEMETRY_WATCHDOG_MS);
+  }, [handleTelemetryLost]);
 
   const disconnect = useCallback(() => {
     const device = deviceRef.current;
@@ -102,7 +174,8 @@ export function ConnectionProvider({ children }: { children: React.ReactNode }) 
             clearTimeout(verifyTimeout);
             setStatus('connected');
           }
-          setTelemetry(nextTelemetry);
+          publishTelemetry(nextTelemetry);
+          armTelemetryWatchdog();
         });
 
         disconnectSubRef.current = onDeviceDisconnected(device, () => {
@@ -118,7 +191,7 @@ export function ConnectionProvider({ children }: { children: React.ReactNode }) 
         setStatus('disconnected');
         setError(err.message);
       });
-  }, [cleanupSubscriptions]);
+  }, [cleanupSubscriptions, armTelemetryWatchdog, publishTelemetry]);
 
   const connectWifi = useCallback(
     (targetHost: string) => {
@@ -132,7 +205,8 @@ export function ConnectionProvider({ children }: { children: React.ReactNode }) 
             if (verifyTimeout) clearTimeout(verifyTimeout);
             setStatus('connected');
           }
-          setTelemetry(nextTelemetry);
+          publishTelemetry(nextTelemetry);
+          armTelemetryWatchdog();
         },
         onDisconnect: () => {
           if (verifyTimeout) clearTimeout(verifyTimeout);
@@ -162,7 +236,7 @@ export function ConnectionProvider({ children }: { children: React.ReactNode }) 
           setError(err.message);
         });
     },
-    [cleanupSubscriptions]
+    [cleanupSubscriptions, armTelemetryWatchdog, publishTelemetry]
   );
 
   const connect = useCallback(() => {
@@ -178,6 +252,10 @@ export function ConnectionProvider({ children }: { children: React.ReactNode }) 
     }
   }, [status, transport, host, connectBle, connectWifi]);
 
+  const sendCommand = useCallback((command: string) => {
+    return socketRef.current?.send(command) ?? false;
+  }, []);
+
   return (
     <ConnectionContext.Provider
       value={{
@@ -191,6 +269,7 @@ export function ConnectionProvider({ children }: { children: React.ReactNode }) 
         setHost,
         connect,
         disconnect,
+        sendCommand,
       }}>
       {children}
     </ConnectionContext.Provider>

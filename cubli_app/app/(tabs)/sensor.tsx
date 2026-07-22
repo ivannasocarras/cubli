@@ -1,4 +1,5 @@
 import { ScreenContainer } from '@/components/screen-container';
+import { BatteryStatus } from '@/components/sensor/battery_status';
 import { CalibrationActions } from '@/components/sensor/calibration_actions';
 import { CubeVisualizer } from '@/components/sensor/cube_visualizer';
 import { HistoryChart } from '@/components/sensor/history_chart';
@@ -15,6 +16,7 @@ export default function SensorScreen() {
         <TelemetryGrid />
         <HistoryChart />
         <ReactionWheels />
+        <BatteryStatus />
         <CalibrationActions />
       </ScrollView>
     </ScreenContainer>

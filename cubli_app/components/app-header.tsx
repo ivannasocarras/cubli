@@ -1,14 +1,15 @@
 import { Ionicons } from '@expo/vector-icons';
-import { Pressable, StyleSheet, Text, TextInput, View } from 'react-native';
+import { useEffect, useRef } from 'react';
+import { Animated, Pressable, StyleSheet, Text, TextInput, View } from 'react-native';
 
 import { Colors, FontSizes, Radii, Spacing } from '@/constants/globals';
 import { BLE_AVAILABLE, Transport, useConnection } from '@/hooks/use-connection';
-
-const STATUS_LABEL: Record<string, string> = {
-  connected: 'CONNECTED',
-  connecting: 'CONNECTING',
-  disconnected: 'DISCONNECTED',
-};
+import {
+  BATTERY_RECHARGE_V,
+  batteryFraction,
+  batteryIconName,
+  hasBatteryReading,
+} from '@/services/battery';
 
 const STATUS_COLOR: Record<string, string> = {
   connected: Colors.success,
@@ -21,15 +22,86 @@ const TRANSPORT_LABEL: Record<Transport, string> = {
   wifi: 'WIFI',
 };
 
-export function AppHeader() {
-  const { status, error, connect, disconnect, transport, setTransport, host, setHost } =
-    useConnection();
-  const statusColor = STATUS_COLOR[status];
+// Blinking connection indicator next to the CUBLI title: green when
+// connected, red when disconnected (orange during the brief connecting
+// window, matching the pill).
+function BlinkingDot({ color }: { color: string }) {
+  const opacity = useRef(new Animated.Value(1)).current;
+
+  useEffect(() => {
+    const loop = Animated.loop(
+      Animated.sequence([
+        Animated.timing(opacity, { toValue: 0.15, duration: 600, useNativeDriver: true }),
+        Animated.timing(opacity, { toValue: 1, duration: 600, useNativeDriver: true }),
+      ])
+    );
+    loop.start();
+    return () => loop.stop();
+  }, [opacity]);
+
+  return <Animated.View style={[styles.titleDot, { backgroundColor: color, opacity }]} />;
+}
+
+// The single header pill: shows DISCONNECTED / CONNECTING as before,
+// but once connected it becomes the battery readout (icon + volts + %).
+// Stays pressable either way - tap to connect or disconnect.
+function StatusPill() {
+  const { status, connect, disconnect, telemetry } = useConnection();
 
   const handlePress = () => {
     if (status === 'disconnected') connect();
     if (status === 'connected') disconnect();
   };
+
+  let color = STATUS_COLOR[status];
+  let content;
+
+  if (status === 'connected') {
+    const volts = telemetry?.batteryVoltage ?? 0;
+    if (hasBatteryReading(volts)) {
+      const fraction = batteryFraction(volts);
+      if (volts < BATTERY_RECHARGE_V) color = Colors.danger;
+      content = (
+        <>
+          <Ionicons name={batteryIconName(fraction)} size={14} color={color} />
+          <Text style={[styles.badgeText, { color }]}>
+            {volts.toFixed(1)}V · {Math.round(fraction * 100)}%
+          </Text>
+        </>
+      );
+    } else {
+      // Connected but no plausible voltage yet (first sample pending,
+      // or the sense divider isn't wired).
+      content = (
+        <>
+          <Ionicons name="battery-half" size={14} color={color} />
+          <Text style={[styles.badgeText, { color }]}>—</Text>
+        </>
+      );
+    }
+  } else {
+    content = (
+      <>
+        <View style={[styles.dot, { backgroundColor: color }]} />
+        <Text style={[styles.badgeText, { color }]}>
+          {status === 'connecting' ? 'CONNECTING' : 'DISCONNECTED'}
+        </Text>
+      </>
+    );
+  }
+
+  return (
+    <Pressable
+      onPress={handlePress}
+      disabled={status === 'connecting'}
+      style={[styles.badge, { backgroundColor: `${color}22`, borderColor: `${color}55` }]}>
+      {content}
+    </Pressable>
+  );
+}
+
+export function AppHeader() {
+  const { status, error, transport, setTransport, host, setHost } = useConnection();
 
   return (
     <View style={styles.container}>
@@ -39,18 +111,15 @@ export function AppHeader() {
             <Ionicons name="triangle" size={18} color={Colors.primary} />
           </View>
           <View>
-            <Text style={styles.title}>CUBLI</Text>
+            <View style={styles.titleRow}>
+              <Text style={styles.title}>CUBLI</Text>
+              <BlinkingDot color={STATUS_COLOR[status]} />
+            </View>
             <Text style={styles.subtitle}>BY IVANNA AND GUNNAR</Text>
           </View>
         </View>
 
-        <Pressable
-          onPress={handlePress}
-          disabled={status === 'connecting'}
-          style={[styles.badge, { backgroundColor: `${statusColor}22`, borderColor: `${statusColor}55` }]}>
-          <View style={[styles.dot, { backgroundColor: statusColor }]} />
-          <Text style={[styles.badgeText, { color: statusColor }]}>{STATUS_LABEL[status]}</Text>
-        </Pressable>
+        <StatusPill />
       </View>
 
       {status === 'disconnected' && (
@@ -104,7 +173,7 @@ export function AppHeader() {
 
 const styles = StyleSheet.create({
   container: {
-    gap: Spacing.xs,
+    gap: Spacing.sm,
     paddingHorizontal: Spacing.lg,
     paddingVertical: Spacing.md,
     backgroundColor: Colors.surface,
@@ -131,11 +200,21 @@ const styles = StyleSheet.create({
     justifyContent: 'center',
     backgroundColor: `${Colors.primary}11`,
   },
+  titleRow: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    gap: Spacing.xs,
+  },
   title: {
     color: Colors.textPrimary,
     fontSize: FontSizes.lg,
     fontWeight: '700',
     letterSpacing: 1,
+  },
+  titleDot: {
+    width: 8,
+    height: 8,
+    borderRadius: 4,
   },
   subtitle: {
     color: Colors.textSecondary,

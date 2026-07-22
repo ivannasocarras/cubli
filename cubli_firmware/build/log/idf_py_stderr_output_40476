@@ -1,2 +1,0 @@
-Command: ninja bui
-ninja: error: unknown target 'bui', did you mean 'all'?

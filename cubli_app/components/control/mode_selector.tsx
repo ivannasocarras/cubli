@@ -3,13 +3,29 @@ import { Pressable, StyleSheet, Text, View } from 'react-native';
 
 import { Colors, FontSizes, Radii, Spacing } from '@/constants/globals';
 
-export type BalanceMode = 'corner' | 'edge' | 'flat' | 'idle';
+export type BalanceMode = 'corner' | 'edge' | 'balance' | 'idle';
 
+// SELF-BALANCE and EDGE are NOT the same mode at different stages - they are
+// two different control problems, and only the first is a balancing problem:
+//
+//   SELF-BALANCE  assisted start. You hand-place the cube on its edge and the
+//                 LQR holds it there. Continuous small corrections; this is
+//                 what balance_task/balance_control implement today.
+//   EDGE          unassisted start ("jump-up"). The cube lies flat, spins a
+//                 wheel up to store angular momentum, then brakes it hard so
+//                 the reaction impulse rotates it onto its edge - and hands
+//                 over to the balance controller at the top. Momentum storage
+//                 plus a braking impulse, not linear control.
+//   CORNER        the same two problems again in 3 axes at once.
+//
+// Only SELF-BALANCE is wired to firmware (MODE=BALANCE). IDLE is not
+// cosmetic: it disarms the motor interlock so the wheels physically cannot
+// spin - see motor_set_armed() in the firmware.
 const MODES: { key: BalanceMode; label: string; subtitle: string; icon: keyof typeof Ionicons.glyphMap }[] = [
   { key: 'corner', label: 'CORNER', subtitle: 'Hope and Prayers', icon: 'triangle-outline' },
-  { key: 'edge', label: 'EDGE', subtitle: 'One day', icon: 'remove-outline' },
-  { key: 'flat', label: 'FLAT', subtitle: 'Technically this is the same as idle but it looked better w/ 4', icon: 'square-outline' },
-  { key: 'idle', label: 'IDLE', subtitle: 'Nothing to see here', icon: 'pause-circle-outline' },
+  { key: 'edge', label: 'EDGE', subtitle: 'Jump up onto an edge unaided — not built yet', icon: 'trending-up-outline' },
+  { key: 'balance', label: 'SELF-BALANCE', subtitle: 'Hand-place it on an edge and it holds', icon: 'git-compare-outline' },
+  { key: 'idle', label: 'IDLE', subtitle: 'Motors disarmed — cannot spin', icon: 'pause-circle-outline' },
 ];
 
 export function ModeSelector({

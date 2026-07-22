@@ -6,27 +6,44 @@ idf_component_register(
             "imu/imu_calibration_storage.c"
             "imu/imu_unit_conversion.c"
             "imu/orientation_task.c"
-
             # IMU ORIENTATION
                 "imu/orientation/imu_accelerometer.c"
                 "imu/orientation/imu_gyro.c"
                 "imu/orientation/complementary_filter.c"
                 "imu/orientation/madgwick.c"
-
-        "main.c"
-        "motor.c"
-        "reaction_wheel_task.c"
-        "ble_manager.c"
-        "ble_telemetry_service.c"
-        "wifi_manager.c"
-        "ws_telemetry_server.c"
+        # BATTERY MONITOR
+            "battery_monitor/battery_monitor.c"
+        # BLUETOOTH
+            "bluetooth/ble_manager.c"
+            "bluetooth/ble_telemetry_service.c"
+        # WIFI
+            "wifi/wifi_manager.c"
+            "wifi/ws_telemetry_server.c"
+        # MOTOR - driving the hardware and measuring what it does
+            "motor/motor.c"
+            "motor/motor_characterization.c"
+        # CONTROLS - deciding what the wheels should do
+            "controls/balance_control.c"
+            "controls/balance_task.c"
+            "controls/balance_storage.c"
+            "controls/cube_mode.c"
+            "controls/pil_harness.c"
+            "controls/reaction_wheel_task.c"
+        # MAIN FILE
+            "main.c"
     INCLUDE_DIRS
         "."
         "imu"
-        "imu/orientation"
+            "imu/orientation"
+        "battery_monitor"
+        "bluetooth"
+        "wifi"
+        "motor"
+        "controls"
     PRIV_REQUIRES
         "nvs_flash"
         "driver"
+        "esp_adc"
         "esp_timer"
         "bt"
         "esp_wifi"

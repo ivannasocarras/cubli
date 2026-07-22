@@ -41,8 +41,8 @@ function getManager(): BleManager {
   return manager;
 }
 
-// BLE notifications deliver the shared 40-byte telemetry packet
-// base64-encoded; see services/telemetry.ts for the wire format.
+// BLE notifications deliver the shared telemetry packet base64-encoded;
+// see services/telemetry.ts for the wire format and size.
 export function decodeTelemetry(base64Value: string): Telemetry {
   return decodeTelemetryPacket(base64js.toByteArray(base64Value));
 }

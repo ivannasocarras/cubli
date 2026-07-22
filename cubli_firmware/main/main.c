@@ -1,4 +1,4 @@
-#include <math.h>
+﻿#include <math.h>
 
 #include "esp_log.h"
 #include "esp_err.h"
@@ -8,6 +8,7 @@
 #include "freertos/task.h"
 
 #include "pin.h"
+#include "battery_monitor.h"
 #include "ble_manager.h"
 #include "wifi_manager.h"
 #include "ws_telemetry_server.h"
@@ -16,8 +17,32 @@
 #include "imu/imu_calibration_storage.h"
 #include "imu/orientation_task.h"
 #include "reaction_wheel_task.h"
+#include "motor_characterization.h"
+#include "balance_task.h"
+#include "pil_harness.h"
 
 static const char *TAG = "CUBLI_MAIN";
+
+// ------- Which controller owns the motors -------
+// Exactly one of these may run: they all call motor_init() on the same
+// LEDC channels and PCNT units, so starting two would configure the same
+// hardware twice.
+//
+//   CUBLI_MODE_BANG_BANG   original tilt-following demo (reaction_wheel_task)
+//   CUBLI_MODE_CHARACTERIZE duty-step sweep, prints CSV, then stops
+//                           (see motor_characterization.h - CLAMP THE CUBE)
+//   CUBLI_MODE_BALANCE      single-axis LQR edge balancing (balance_task)
+//   CUBLI_MODE_PIL          processor-in-the-loop: MATLAB simulates the cube
+//                           and this runs the real control law on it. Drives
+//                           no motors, so it is safe on a bare board.
+#define CUBLI_MODE_BANG_BANG     0
+#define CUBLI_MODE_CHARACTERIZE  1
+#define CUBLI_MODE_BALANCE       2
+#define CUBLI_MODE_PIL           3
+
+// Change this one line to pick a mode, then rebuild + flash.
+// Bring-up order is CHARACTERIZE -> (fit + regenerate gains) -> BALANCE.
+#define CUBLI_MODE               CUBLI_MODE_BALANCE
 
 static void init_nvs(void)
 {
@@ -96,7 +121,34 @@ void app_main(void)
     // control reads orientation_task's published state every cycle,
     // so it must start after orientation_task_start().
     ESP_ERROR_CHECK(orientation_task_start(imu, &accel_cal, &gyro_cal));
+
+#if CUBLI_MODE == CUBLI_MODE_BANG_BANG
+    ESP_LOGI(TAG, "Mode: BANG_BANG (tilt-following demo).");
     ESP_ERROR_CHECK(reaction_wheel_task_start());
+#elif CUBLI_MODE == CUBLI_MODE_CHARACTERIZE
+    ESP_LOGW(TAG, "Mode: CHARACTERIZE - the cube MUST be clamped down.");
+    ESP_ERROR_CHECK(motor_characterization_task_start());
+#elif CUBLI_MODE == CUBLI_MODE_BALANCE
+    ESP_LOGI(TAG, "Mode: BALANCE (single-axis LQR).");
+    ESP_ERROR_CHECK(balance_task_start());
+#elif CUBLI_MODE == CUBLI_MODE_PIL
+    // No motors are touched in this mode; the console belongs to the harness.
+    ESP_ERROR_CHECK(pil_harness_task_start());
+#else
+#error "CUBLI_MODE must be one of CUBLI_MODE_BANG_BANG / _CHARACTERIZE / _BALANCE / _PIL"
+#endif
+
+    // Battery monitoring is best-effort like the transports: an ADC
+    // failure costs the voltage readout, never balancing. Until the
+    // sense divider is actually soldered to GPIO1 the pin floats and
+    // the reported voltage is meaningless - wire it before trusting
+    // the app's battery display.
+    esp_err_t battery_ret = battery_monitor_start();
+    if (battery_ret != ESP_OK)
+    {
+        ESP_LOGW(TAG, "Battery monitor init failed (%s) - continuing without voltage telemetry.",
+                 esp_err_to_name(battery_ret));
+    }
 
     // BLE is brought up last and is best-effort: a radio/stack
     // failure here is logged, not ESP_ERROR_CHECK'd, so it can never
@@ -135,6 +187,12 @@ void app_main(void)
     // or to see what the IMU is actually reporting.
     while (1)
     {
+#if CUBLI_MODE == CUBLI_MODE_PIL
+        // Stay off the console: the harness owns it, and a periodic log line
+        // in the middle of a request/reply exchange is just noise the host has
+        // to filter out.
+        vTaskDelay(pdMS_TO_TICKS(1000));
+#else
         imu_telemetry_t telemetry;
         orientation_task_get_latest(&telemetry);
         ESP_LOGI(TAG, "Orientation (deg): roll=%.1f pitch=%.1f yaw=%.1f",
@@ -142,5 +200,6 @@ void app_main(void)
                  telemetry.euler.pitch * (180.0f / (float)M_PI),
                  telemetry.euler.yaw * (180.0f / (float)M_PI));
         vTaskDelay(pdMS_TO_TICKS(1000));
+#endif
     }
 }
