@@ -4,8 +4,14 @@
 %
 % Usage:
 %   1. Flash the firmware with motor_characterization_task_start() in main.c
-%   2. Capture the console:  idf.py monitor > motor_char.log
-%   3. fit_motor_characterization('motor_char.log')
+%   2. Capture the console:  idf.py monitor > <logfile>
+%   3. fit_motor_characterization()          <- uses DEFAULT_LOG below
+%      fit_motor_characterization('other.log')
+%
+% DEFAULT_LOG is the 2026-08-18 21:20 run: the newest capture, taken after the
+% Y motor was fixed, and the only one with all three axes sweeping correctly.
+% 20754 MCSV samples, axes 0/1/2 both directions, drive+release+brake.
+% Earlier logs in cubli_firmware/ are partial or pre-fix -- do not fit them.
 %
 % What it answers:
 %   - Is the wheel SPEED-controlled or TORQUE-controlled? If settled speed is
@@ -21,7 +27,12 @@
 
 function fit_motor_characterization(logfile, Iw)
 
-if nargin < 1 || isempty(logfile), logfile = 'motor_char.log'; end
+DEFAULT_LOG = fullfile(fileparts(mfilename('fullpath')), '..', ...
+    'cubli_firmware', 'log.cubli_firmware.20260818212042.txt');
+if nargin < 1 || isempty(logfile), logfile = DEFAULT_LOG; end
+if ~isfile(logfile)
+    error('Log not found: %s', logfile);
+end
 % Wheel inertia [kg m^2]. Replace with YOUR measured value -- every torque
 % number below scales linearly with it. The drag time constants do not.
 if nargin < 2 || isempty(Iw), Iw = 0.000189; end

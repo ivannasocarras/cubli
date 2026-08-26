@@ -21,20 +21,18 @@
 clear; clc;
 
 %% ================= PARAMETERS TO MEASURE =================
-% Everything in this block is a PLACEHOLDER. Replace each with your own
-% measurement before trusting any number this script prints.
 
-m   = 1.146;      % total mass [kg]                        <- scale
-l   = 0.100;      % pivot(edge) to centre of mass [m]      <- balance test
-I1  = 0.0200;     % body inertia about the pivot edge [kg m^2]  <- CAD / pendulum swing
-I2  = 0.000189;   % wheel spin inertia [kg m^2]            <- geometry / spin-down
+m   = 0.945;      % total mass [kg]                        <- scale
+l   = 0.1075;     % pivot(edge) to centre of mass [m]      <- s/sqrt(2), CoM at centre
+I1  = 0.014481;   % body inertia about the pivot edge [kg m^2] <- from fitted a21=68.4
+I2  = 8.593e-05;  % wheel spin inertia [kg m^2]            <- fitted k=I2/J=0.0059
 g   = 9.81;
 
 % --- from fit_motor_characterization.m ---
-T         = 0.30;   % wheel speed-loop time constant [s]   <- T_up / T_rel
-w_max     = 800;    % max wheel speed [rad/s]              <- highest w_ss
-spd_slope = 7.85;   % effort%% -> rad/s  (w_ss = slope*effort + icept)
-spd_icept = 0.0;
+T         = 0.572;  % wheel speed-loop time constant [s]   <- fitted, 58 steps
+w_max     = 316.5;  % max wheel speed [rad/s]              <- highest w_ss
+spd_slope = 3.3995; % effort%% -> rad/s  (R^2 = 0.9983)
+spd_icept = -0.572;
 
 fs = 200;           % control loop rate [Hz] (match orientation_task)
 Ts = 1/fs;

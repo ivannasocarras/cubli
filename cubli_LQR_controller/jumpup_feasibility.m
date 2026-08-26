@@ -25,7 +25,7 @@
 clear; clc;
 
 %% ================= PARAMETERS (match edge_balance_model.m) =================
-m   = 1.146;      % total mass [kg]
+m   = 0.945;      % total mass [kg]
 l   = 0.100;      % pivot edge to centre of mass [m]
 I1  = 0.0200;     % body inertia about the pivot edge [kg m^2]
 I2  = 0.000189;   % wheel spin inertia [kg m^2]
