@@ -15,6 +15,15 @@ Both steps are pure quaternion/vector algebra - no atan2 here.
 
 #include <math.h>
 
+// Starts at the acquisition gain so a cold boot converges in seconds rather
+// than minutes; orientation_task drops it to MADGWICK_BETA once settled.
+static float s_beta = MADGWICK_BETA_ACQUIRE;
+
+void madgwick_set_beta(float beta)
+{
+    s_beta = beta;
+}
+
 void madgwick_update(quaternion_t *q, vec3f_t gyro_rads, vec3f_t accel_g, float dt)
 {
     float q0 = q->w, q1 = q->x, q2 = q->y, q3 = q->z;
@@ -61,10 +70,10 @@ void madgwick_update(quaternion_t *q, vec3f_t gyro_rads, vec3f_t accel_g, float 
         // Normalize the step vector, then blend it into the gyro
         // prediction, scaled by the algorithm gain.
         recip_norm = 1.0f / sqrtf(s0 * s0 + s1 * s1 + s2 * s2 + s3 * s3);
-        qDot1 -= MADGWICK_BETA * (s0 * recip_norm);
-        qDot2 -= MADGWICK_BETA * (s1 * recip_norm);
-        qDot3 -= MADGWICK_BETA * (s2 * recip_norm);
-        qDot4 -= MADGWICK_BETA * (s3 * recip_norm);
+        qDot1 -= s_beta * (s0 * recip_norm);
+        qDot2 -= s_beta * (s1 * recip_norm);
+        qDot3 -= s_beta * (s2 * recip_norm);
+        qDot4 -= s_beta * (s3 * recip_norm);
     }
 
     // Integrate to get the new quaternion.

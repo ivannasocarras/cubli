@@ -20,10 +20,10 @@ extern const float LQR_K[3];    // [theta, theta_dot, wheel_omega]
 // ---------------- Actuator mapping ----------------
 // Effort -> speed line from fit_motor_characterization (w_ss = slope*effort +
 // intercept), inverted to turn a speed command into an effort percent.
-#define BALANCE_SPD_MAP_SLOPE       7.85f
-#define BALANCE_SPD_MAP_INTERCEPT   0.0f
+#define BALANCE_SPD_MAP_SLOPE       3.3995f  // MEASURED, R^2=0.9983
+#define BALANCE_SPD_MAP_INTERCEPT   -0.572f  // MEASURED
 
-#define BALANCE_WHEEL_OMEGA_MAX     800.0f  // rad/s, from the sweep
+#define BALANCE_WHEEL_OMEGA_MAX     317.0f  // rad/s, MEASURED (was 800)
 
 // Below this commanded speed just stop the wheel rather than chase a command
 // the driver cannot resolve. Unbiased scheme only.

@@ -31,14 +31,17 @@
 // ****************** Reaction wheel motors ************************
 // One per axis (X, Y, Z) 
 
-// Motor X
+// Motor X 
 #define MOTOR_X_PWM_PIN             4
 #define MOTOR_X_DIR_PIN             5
 #define MOTOR_X_START_PIN           6
 #define MOTOR_X_ENC_A_PIN           7
 #define MOTOR_X_ENC_B_PIN           15
 
-// Motor Y
+// Motor Y 
+// On the ESP32-S3-N16R8 GPIO 35/36/37 are considered octal-PSRAM these pins become contested 
+// Best option: Purchase the ESP32-S3-DevKitC-1-N8R2 which features QUAD PSRAM for the PCB board
+// Before purchasing use GPIO 16/17/18 for PWM/DIR/START
 #define MOTOR_Y_PWM_PIN             35
 #define MOTOR_Y_DIR_PIN             36
 #define MOTOR_Y_START_PIN           37

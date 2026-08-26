@@ -12,7 +12,14 @@ mirrors imu_calibration_storage.c for the accel calibration.
 static const char *TAG = "BALANCE_STORAGE";
 
 #define BALANCE_NVS_NAMESPACE   "balance"
-#define BALANCE_NVS_KEY_OFFSET  "offset_rad"
+// Key deliberately renamed from "offset_rad" (2026-08-23). That key holds a
+// balance point captured against euler.ROLL, ~1.53 rad. The tilt axis is now
+// euler.PITCH, whose balance point is ~0.80 rad, so applying the old value
+// would put theta ~42 deg off at the true balance point - the controller would
+// slam the wheel and trip the tilt cutoff instantly. Renaming makes the stale
+// value unreadable, so balance_offset_load() returns NVS_NOT_FOUND and the
+// CAPTURE state re-measures it against the correct axis.
+#define BALANCE_NVS_KEY_OFFSET  "offset_pitch"
 
 esp_err_t balance_offset_save(float offset_rad)
 {

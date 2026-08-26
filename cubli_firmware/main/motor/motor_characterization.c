@@ -95,6 +95,13 @@ static const char *TAG = "MOTOR_CHAR";
 static const int s_effort_levels_pct[] = { 3, 5, 8, 12, 16, 20, 35, 50, 65, 80, 95 };
 #define MOTOR_CHAR_NUM_LEVELS  (sizeof(s_effort_levels_pct) / sizeof(s_effort_levels_pct[0]))
 
+// Bring-up axis selector: 0=X, 1=Y, 2=Z sweeps that motor alone; -1 sweeps all
+// three in sequence. Restricting to the single wired axis during bring-up keeps
+// an unconnected motor from padding the log with zero rows and a phantom brake
+// test that looks like a failure.
+#define MOTOR_CHAR_AXIS      (-1)
+#define MOTOR_CHAR_NUM_AXES  (MOTOR_CHAR_AXIS >= 0 ? 1 : 3)
+
 // Mirrors the pin/channel assignment in reaction_wheel_task.c. Reusing
 // the same LEDC channels is intended: only one of the two tasks ever
 // runs, so they never contend.
@@ -151,9 +158,11 @@ static void motor_characterization_run_phase(motor_t *motor,
                                              bool     driving,
                                              uint32_t duration_ms)
 {
+    // Direction is NOT set here: the Nidec driver only latches DIR from a full
+    // stop, so it is latched once per direction block in the task loop (with the
+    // wheel braked) rather than mid-spin. clockwise is still passed for logging.
     if (driving)
     {
-        motor_set_direction(motor, clockwise);
         motor_set_speed(motor, duty_from_effort_pct(effort_pct));
     }
     else
@@ -288,8 +297,8 @@ static void motor_characterization_brake_test(motor_t *motor, int axis, bool har
 static void motor_characterization_task_fn(void *arg)
 {
     ESP_LOGI(TAG, "Starting sweep: %d axes x 2 directions x %d levels, ~%d s total.",
-             3, (int)MOTOR_CHAR_NUM_LEVELS,
-             (int)((3 * 2 * MOTOR_CHAR_NUM_LEVELS *
+             MOTOR_CHAR_NUM_AXES, (int)MOTOR_CHAR_NUM_LEVELS,
+             (int)((MOTOR_CHAR_NUM_AXES * 2 * MOTOR_CHAR_NUM_LEVELS *
                     (MOTOR_CHAR_DRIVE_MS + MOTOR_CHAR_RELEASE_MS)) / 1000));
     ESP_LOGI(TAG, "Keep clear of the wheels.");
 
@@ -299,13 +308,21 @@ static void motor_characterization_task_fn(void *arg)
 
     for (int axis = 0; axis < 3; axis++)
     {
-        // Release only the wheel under test; the other two stay braked
-        // (START low) so nothing else spins up during the sweep.
-        motor_start(&s_motors[axis]);
+        if (MOTOR_CHAR_AXIS >= 0 && axis != MOTOR_CHAR_AXIS) continue;
 
         for (int dir = 0; dir < 2; dir++)
         {
             const bool clockwise = (dir == 0);
+
+            // Latch direction from a full stop. The Nidec driver ignores a DIR
+            // change while running, so DIR must be set with the wheel braked and
+            // START then re-raised - otherwise the wheel never reverses and the
+            // CCW block just repeats the CW data. Only this wheel is released;
+            // the other two stay braked so nothing else spins up.
+            motor_stop(&s_motors[axis]);            // hard brake, START low
+            vTaskDelay(pdMS_TO_TICKS(800));         // let it come to rest
+            motor_set_direction(&s_motors[axis], clockwise);
+            motor_start(&s_motors[axis]);           // release with DIR latched
 
             for (int i = 0; i < (int)MOTOR_CHAR_NUM_LEVELS; i++)
             {
@@ -341,6 +358,7 @@ esp_err_t motor_characterization_task_start(void)
 {
     for (int axis = 0; axis < 3; axis++)
     {
+        if (MOTOR_CHAR_AXIS >= 0 && axis != MOTOR_CHAR_AXIS) continue;
         motor_init(&s_motors[axis], &s_motor_pins[axis]);
     }
 
@@ -359,3 +377,17 @@ esp_err_t motor_characterization_task_start(void)
 
     return ESP_OK;
 }
+
+
+
+
+
+
+
+
+
+
+
+
+// & $py "$env:IDF_PATH\tools\idf.py" -p COM4 flash
+// & $py "$env:IDF_PATH\tools\idf.py" -p COM4 monitor | Tee-Object -FilePath motor_char.log

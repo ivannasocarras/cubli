@@ -22,6 +22,8 @@ idf_component_register(
         # MOTOR - driving the hardware and measuring what it does
             "motor/motor.c"
             "motor/motor_characterization.c"
+            "motor/encoder_probe.c"
+            "motor/swing_step.c"
         # CONTROLS - deciding what the wheels should do
             "controls/balance_control.c"
             "controls/balance_task.c"

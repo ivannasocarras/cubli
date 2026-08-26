@@ -18,6 +18,8 @@
 #include "imu/orientation_task.h"
 #include "reaction_wheel_task.h"
 #include "motor_characterization.h"
+#include "encoder_probe.h"
+#include "swing_step.h"
 #include "balance_task.h"
 #include "pil_harness.h"
 
@@ -30,6 +32,8 @@ static const char *TAG = "CUBLI_MAIN";
 //
 //   CUBLI_MODE_BANG_BANG   original tilt-following demo (reaction_wheel_task)
 //   CUBLI_MODE_CHARACTERIZE duty-step sweep, prints CSV, then stops
+//   CUBLI_MODE_SWING_STEP  one wheel speed step on the HANGING cube,
+//                          to measure k = I2/J without disassembly
 //                           (see motor_characterization.h - CLAMP THE CUBE)
 //   CUBLI_MODE_BALANCE      single-axis LQR edge balancing (balance_task)
 //   CUBLI_MODE_PIL          processor-in-the-loop: MATLAB simulates the cube
@@ -39,6 +43,8 @@ static const char *TAG = "CUBLI_MAIN";
 #define CUBLI_MODE_CHARACTERIZE  1
 #define CUBLI_MODE_BALANCE       2
 #define CUBLI_MODE_PIL           3
+#define CUBLI_MODE_ENCODER_PROBE 4   // raw encoder counts, spin wheels by hand
+#define CUBLI_MODE_SWING_STEP    5   // hanging-cube step response -> k = I2/J
 
 // Change this one line to pick a mode, then rebuild + flash.
 // Bring-up order is CHARACTERIZE -> (fit + regenerate gains) -> BALANCE.
@@ -134,8 +140,14 @@ void app_main(void)
 #elif CUBLI_MODE == CUBLI_MODE_PIL
     // No motors are touched in this mode; the console belongs to the harness.
     ESP_ERROR_CHECK(pil_harness_task_start());
+#elif CUBLI_MODE == CUBLI_MODE_ENCODER_PROBE
+    ESP_LOGW(TAG, "Mode: ENCODER_PROBE - spin each wheel by hand, watch counts.");
+    ESP_ERROR_CHECK(encoder_probe_task_start());
+#elif CUBLI_MODE == CUBLI_MODE_SWING_STEP
+    ESP_LOGW(TAG, "Mode: SWING_STEP - the cube must HANG from the pivot edge.");
+    ESP_ERROR_CHECK(swing_step_task_start());
 #else
-#error "CUBLI_MODE must be one of CUBLI_MODE_BANG_BANG / _CHARACTERIZE / _BALANCE / _PIL"
+#error "CUBLI_MODE must be one of CUBLI_MODE_BANG_BANG / _CHARACTERIZE / _BALANCE / _PIL / _ENCODER_PROBE / _SWING_STEP"
 #endif
 
     // Battery monitoring is best-effort like the transports: an ADC

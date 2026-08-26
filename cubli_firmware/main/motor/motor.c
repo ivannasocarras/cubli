@@ -85,17 +85,34 @@ void motor_init(motor_t *motor, const motor_pins_t *pins) {
     ledc_channel_config(&ledc_channel);
 
     // 3. Configure Hardware Pulse Counter (PCNT) for Quadrature Encoder
+    // Return values are checked here because a silent PCNT init failure looks
+    // exactly like a dead encoder: every read comes back 0.
     pcnt_unit_config_t unit_config = {
         .high_limit = 32767,
         .low_limit = -32768,
     };
-    pcnt_new_unit(&unit_config, &motor->pcnt_unit);
+    ESP_ERROR_CHECK(pcnt_new_unit(&unit_config, &motor->pcnt_unit));
+
+    // Reject glitches shorter than a few hundred ns of the APB clock. Cheap
+    // insurance against ringing on the encoder line producing miscounts; also a
+    // no-op if the line is clean.
+    pcnt_glitch_filter_config_t filter = { .max_glitch_ns = 1000 };
+    ESP_ERROR_CHECK(pcnt_unit_set_glitch_filter(motor->pcnt_unit, &filter));
 
     pcnt_chan_config_t chan_a_config = {
         .edge_gpio_num = motor->pins.enc_a_pin,
         .level_gpio_num = motor->pins.enc_b_pin,
     };
-    pcnt_new_channel(motor->pcnt_unit, &chan_a_config, &motor->pcnt_chan_a);
+    ESP_ERROR_CHECK(pcnt_new_channel(motor->pcnt_unit, &chan_a_config, &motor->pcnt_chan_a));
+
+    // The Nidec encoder/FG outputs are open-collector: without a pull-up the
+    // line floats and PCNT never sees a clean edge, so every wheel reads 0 rad/s
+    // even while spinning. PCNT routing doesn't set the pull, so do it here.
+    // NOTE: the internal pull-up is weak (~45 kohm); at speed the pulse train is
+    // tens of kHz and the RC edge may be too slow to count reliably. If counts
+    // appear but read low/erratic, add external ~4.7-10 kohm pull-ups on the PCB.
+    gpio_set_pull_mode(motor->pins.enc_a_pin, GPIO_PULLUP_ONLY);
+    gpio_set_pull_mode(motor->pins.enc_b_pin, GPIO_PULLUP_ONLY);
 
     // Decode Quadrature behavior (Accounts for Transistor Inversion implicitly)
     pcnt_channel_set_edge_action(motor->pcnt_chan_a, PCNT_CHANNEL_EDGE_ACTION_DECREASE, PCNT_CHANNEL_EDGE_ACTION_INCREASE);

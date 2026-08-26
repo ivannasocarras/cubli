@@ -9,7 +9,14 @@ code runs under the real 200 Hz task and under the PIL harness.
 
 // PLACEHOLDERS - regenerate with edge_balance_model.m once the cube has been
 // measured and the motors characterized.
-const float LQR_K[3] = { -5214.805877f, -698.832259f, -2.05447566f };
+// Discrete LQR at 200 Hz for the MEASURED plant (2026-08-23):
+//   a21 = 68.4 (release-and-fall fit), k = I2/J = 0.0059, T = 0.572 s
+// Q = diag([500, 10, 0.02]), R = 0.1 - same weights as the previous gain, so
+// the 3x increase is the plant being weaker, not a retune.
+//
+// The previous gain { -5214.8, -698.8, -2.054 } was designed against the
+// placeholder plant (a21 ~ 49.6, T = 0.30, w_max = 800) and is too soft here.
+const float LQR_K[3] = { -15996.605f, -1934.199f, -2.05063f };
 
 balance_command_t balance_map_speed(float omega_cmd, bool prev_dir_cw)
 {

@@ -5,3 +5,9 @@ CONFIG_HTTPD_WS_SUPPORT=y
 # the default 1MB factory partition, so use the 1.5MB large layout.
 CONFIG_ESPTOOLPY_FLASHSIZE_8MB=y
 CONFIG_PARTITION_TABLE_SINGLE_APP_LARGE=y
+
+# 1 kHz scheduler tick. The control and orientation tasks run at 200 Hz
+# (5 ms), which the default 100 Hz tick (10 ms) cannot schedule:
+# pdMS_TO_TICKS(5) truncates to 0 ticks, so vTaskDelay(0) never blocks and
+# the task free-spins. At 1 kHz a tick is 1 ms and 5 ms schedules exactly.
+CONFIG_FREERTOS_HZ=1000
