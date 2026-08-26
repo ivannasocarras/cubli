@@ -1,0 +1,299 @@
+[0;32mI (5585) IMU_CAL: Gyroscope calibration complete.[0m
+[0;32mI (5585) IMU_CAL: Gyro bias counts: X=35.680 Y=6.140 Z=14.490[0m
+[0;33mW (5585) CUBLI_MAIN: Mode: SWING_STEP - the cube must HANG from the pivot edge.[0m
+[0;33mW (5592) MOTOR: Motors ARMED.[0m
+[0;33mW (5593) SWING_STEP: STAND the cube on its balance edge, hold it near upright.[0m
+[0;33mW (5600) SWING_STEP: Let go when ready - the wheel steps the instant you do.[0m
+[0;33mW (5607) SWING_STEP: Something soft underneath, and catch it if you can.[0m
+[0;32mI (5615) BLE_INIT: BT controller compile version [2edb0b0][0m
+[0;32mI (5619) BLE_INIT: Using main XTAL as clock source[0m
+[0;32mI (5623) BLE_INIT: Feature Config, ADV:1, BLE_50:1, DTM:1, SCAN:1, CCA:0, SMP:1, CONNECT:1[0m
+[0;32mI (5632) BLE_INIT: Bluetooth MAC: 3c:dc:75:6b:b2:92[0m
+[0;32mI (5637) phy_init: phy_version 701,f4f1da3a,Mar  3 2025,15:50:10[0m
+[0;32mI (5684) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (5686) NimBLE: Failed to restore IRKs from store; status=8[0m
+
+[0;32mI (5686) BLE_MANAGER: NimBLE synced, advertising as "cubli".[0m
+[0;32mI (5691) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (5695) NimBLE: disc_mode=2[0m
+[0;32mI (5697) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=0 adv_itvl_max=0[0m
+[0;32mI (5706) NimBLE: [0m
+
+[0;32mI (5712) pp: pp rom version: e7ae62f[0m
+[0;32mI (5713) net80211: net80211 rom version: e7ae62f[0m
+[0;32mI (5717) wifi:wifi driver task: 3fcc40c8, prio:23, stack:6656, core=0[0m
+[0;32mI (5733) wifi:wifi firmware version: 14da9b7[0m
+[0;32mI (5734) wifi:wifi certification version: v7.0[0m
+[0;32mI (5734) wifi:config NVS flash: enabled[0m
+[0;32mI (5734) wifi:config nano formatting: disabled[0m
+[0;32mI (5739) wifi:Init data frame dynamic rx buffer num: 32[0m
+[0;32mI (5744) wifi:Init static rx mgmt buffer num: 5[0m
+[0;32mI (5748) wifi:Init management short buffer num: 32[0m
+[0;32mI (5752) wifi:Init dynamic tx buffer num: 32[0m
+[0;32mI (5756) wifi:Init static tx FG buffer num: 2[0m
+[0;32mI (5760) wifi:Init static rx buffer size: 1600[0m
+[0;32mI (5765) wifi:Init static rx buffer num: 10[0m
+[0;32mI (5768) wifi:Init dynamic rx buffer num: 32[0m
+[0;32mI (5774) wifi_init: rx ba win: 6[0m
+[0;32mI (5775) wifi_init: accept mbox: 6[0m
+[0;32mI (5778) wifi_init: tcpip mbox: 32[0m
+[0;32mI (5782) wifi_init: udp mbox: 6[0m
+[0;32mI (5784) wifi_init: tcp mbox: 6[0m
+[0;32mI (5787) wifi_init: tcp tx win: 5760[0m
+[0;32mI (5791) wifi_init: tcp rx win: 5760[0m
+[0;32mI (5794) wifi_init: tcp mss: 1440[0m
+[0;32mI (5797) wifi_init: WiFi IRAM OP enabled[0m
+[0;32mI (5801) wifi_init: WiFi RX IRAM OP enabled[0m
+[0;32mI (5807) wifi:mode : sta (3c:dc:75:6b:b2:90)[0m
+[0;32mI (5809) wifi:enable tsf[0m
+[0;32mI (5815) mdns_mem: mDNS task will be created from internal RAM[0m
+[0;32mI (5822) wifi:new:<6,0>, old:<1,0>, ap:<255,255>, sta:<6,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (5824) wifi:state: init -> auth (0xb0)[0m
+[0;32mI (5831) WS_TELEMETRY: WebSocket telemetry available at /ws (port 80).[0m
+[0;32mI (5834) CUBLI_MAIN: Orientation (deg): roll=2.0 pitch=1.9 yaw=-0.2[0m
+[0;32mI (5845) wifi:state: auth -> assoc (0x0)[0m
+[0;32mI (5852) wifi:state: assoc -> run (0x10)[0m
+[0;32mI (5860) wifi:state: run -> init (0x2c0)[0m
+[0;32mI (5863) wifi:Coexist: Wi-Fi connect fail, apply reconnect coex policy[0m
+
+[0;32mI (5864) wifi:new:<6,0>, old:<6,0>, ap:<255,255>, sta:<6,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;33mW (5867) WIFI_MANAGER: Disconnected from "7206" - retrying.[0m
+[0;33mW (6153) wifi:tx null, bss is null[0m
+[0;32mI (6840) CUBLI_MAIN: Orientation (deg): roll=10.0 pitch=9.7 yaw=0.1[0m
+[0;32mI (7840) CUBLI_MAIN: Orientation (deg): roll=18.0 pitch=17.2 yaw=1.4[0m
+[0;32mI (8840) CUBLI_MAIN: Orientation (deg): roll=26.4 pitch=24.0 yaw=3.6[0m
+[0;32mI (9840) CUBLI_MAIN: Orientation (deg): roll=35.4 pitch=30.4 yaw=6.9[0m
+[0;32mI (10691) wifi:Coexist: Wi-Fi connect fail, apply reconnect coex policy[0m
+
+[0;33mW (10693) WIFI_MANAGER: Disconnected from "7206" - retrying.[0m
+[0;32mI (10699) wifi:new:<6,0>, old:<6,0>, ap:<255,255>, sta:<6,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (10700) wifi:state: init -> auth (0xb0)[0m
+[0;32mI (10714) wifi:state: auth -> assoc (0x0)[0m
+[0;32mI (10722) wifi:state: assoc -> run (0x10)[0m
+[0;32mI (10758) wifi:connected with 7206, aid = 14, channel 6, BW20, bssid = f6:c1:14:6b:31:35[0m
+[0;32mI (10759) wifi:security: WPA2-PSK, phy: bgn, rssi: -36[0m
+[0;32mI (10763) wifi:pm start, type: 1[0m
+
+[0;32mI (10764) wifi:dp: 1, bi: 102400, li: 3, scale listen interval from 307200 us to 307200 us[0m
+[0;32mI (10772) wifi:set rx beacon pti, rx_bcn_pti: 14, bcn_timeout: 25000, mt_pti: 14, mt_time: 10000[0m
+[0;32mI (10790) wifi:<ba-add>idx:0 (ifx:0, f6:c1:14:6b:31:35), tid:7, ssn:3, winSize:64[0m
+[0;32mI (10840) CUBLI_MAIN: Orientation (deg): roll=44.7 pitch=35.6 yaw=11.3[0m
+[0;32mI (10886) wifi:AP's beacon interval = 102400 us, DTIM period = 1[0m
+[0;32mI (11818) esp_netif_handlers: sta ip: 10.0.0.98, mask: 255.255.255.0, gw: 10.0.0.1[0m
+[0;32mI (11819) WIFI_MANAGER: Connected to "7206" - reachable at ws://10.0.0.98/ws (or ws://cubli.local/ws).[0m
+[0;32mI (11840) CUBLI_MAIN: Orientation (deg): roll=54.8 pitch=39.9 yaw=16.6[0m
+[0;32mI (12840) CUBLI_MAIN: Orientation (deg): roll=65.9 pitch=42.9 yaw=23.6[0m
+[0;32mI (13841) CUBLI_MAIN: Orientation (deg): roll=77.1 pitch=44.1 yaw=30.6[0m
+[0;32mI (14841) CUBLI_MAIN: Orientation (deg): roll=88.1 pitch=42.9 yaw=38.4[0m
+[0;32mI (15588) SWING_STEP:   waiting for release (holding at 1.550 rad)[0m
+[0;32mI (15841) CUBLI_MAIN: Orientation (deg): roll=88.6 pitch=42.3 yaw=38.6[0m
+[0;32mI (16112) wifi:<ba-add>idx:1 (ifx:0, f6:c1:14:6b:31:35), tid:0, ssn:1, winSize:64[0m
+[0;32mI (16842) CUBLI_MAIN: Orientation (deg): roll=88.9 pitch=42.5 yaw=38.7[0m
+[0;32mI (17843) CUBLI_MAIN: Orientation (deg): roll=89.1 pitch=33.9 yaw=38.5[0m
+[0;32mI (18843) CUBLI_MAIN: Orientation (deg): roll=89.3 pitch=34.8 yaw=35.8[0m
+[0;32mI (19843) CUBLI_MAIN: Orientation (deg): roll=88.8 pitch=43.2 yaw=34.9[0m
+[0;32mI (20843) CUBLI_MAIN: Orientation (deg): roll=88.8 pitch=42.0 yaw=34.7[0m
+[0;32mI (21843) CUBLI_MAIN: Orientation (deg): roll=89.5 pitch=33.0 yaw=33.6[0m
+[0;32mI (22844) CUBLI_MAIN: Orientation (deg): roll=88.7 pitch=43.2 yaw=33.0[0m
+[0;32mI (23844) CUBLI_MAIN: Orientation (deg): roll=88.8 pitch=44.2 yaw=32.8[0m
+[0;32mI (24844) CUBLI_MAIN: Orientation (deg): roll=88.9 pitch=38.3 yaw=32.8[0m
+[0;32mI (25588) SWING_STEP:   waiting for release (holding at 1.547 rad)[0m
+[0;32mI (25844) CUBLI_MAIN: Orientation (deg): roll=88.2 pitch=54.2 yaw=32.9[0m
+[0;32mI (26845) CUBLI_MAIN: Orientation (deg): roll=88.4 pitch=49.1 yaw=33.2[0m
+[0;32mI (27845) CUBLI_MAIN: Orientation (deg): roll=88.8 pitch=46.6 yaw=33.2[0m
+[0;32mI (28845) CUBLI_MAIN: Orientation (deg): roll=88.9 pitch=38.0 yaw=33.8[0m
+[0;32mI (29845) CUBLI_MAIN: Orientation (deg): roll=89.5 pitch=15.3 yaw=32.5[0m
+[0;32mI (30846) CUBLI_MAIN: Orientation (deg): roll=87.8 pitch=59.4 yaw=31.2[0m
+[0;32mI (30968) SWING_STEP: released at 1.5311 rad - stepping to 60%, dir CW[0m
+SCSV,t_s,phase,theta,theta_gyro,theta_dot,omega,effort
+SCSV,0.0000,step,-0.00145,-0.00000,-0.3338,-2356.19,60
+SCSV,0.0049,step,-0.00130,-0.00140,-0.2838,-1649.34,60
+SCSV,0.0100,step,-0.00026,-0.00276,-0.2668,-1156.38,60
+SCSV,0.0150,step,-0.00026,-0.00409,-0.2668,-809.47,60
+SCSV,0.0199,step,-0.00336,-0.00606,-0.4009,-568.54,60
+SCSV,0.0249,step,-0.00177,-0.00779,-0.3466,-399.86,60
+SCSV,0.0299,step,-0.00072,-0.00898,-0.2380,-283.67,60
+SCSV,0.0349,step,-0.00157,-0.01052,-0.3083,-202.34,60
+SCSV,0.0399,step,-0.00194,-0.01203,-0.3019,-145.41,60
+SCSV,0.0450,step,-0.00367,-0.01350,-0.2913,-105.52,60
+SCSV,0.0500,step,-0.00367,-0.01497,-0.2913,-79.47,60
+SCSV,0.0549,step,-0.00130,-0.01582,-0.1731,-61.39,60
+SCSV,0.0599,step,-0.00006,-0.01712,-0.2604,-48.63,60
+SCSV,0.0649,step,-0.00123,-0.01892,-0.3594,-39.69,60
+SCSV,0.0699,step,-0.00256,-0.01975,-0.1667,-35.33,60
+SCSV,0.0749,step,-0.00073,-0.02057,-0.1636,-32.27,60
+SCSV,0.0799,step,-0.00194,-0.02127,-0.1391,-30.12,60
+SCSV,0.0849,step,-0.00149,-0.02264,-0.2742,-30.52,60
+SCSV,0.0899,step,-0.00200,-0.02369,-0.2104,-30.78,60
+SCSV,0.0949,step,-0.00334,-0.02473,-0.2082,-30.97,60
+SCSV,0.0999,step,-0.00164,-0.02520,-0.0933,-31.11,60
+SCSV,0.1049,step,-0.00346,-0.02574,-0.1082,-33.09,60
+SCSV,0.1099,step,-0.00395,-0.02602,-0.0561,-34.46,60
+SCSV,0.1149,step,-0.00558,-0.02626,-0.0475,-35.44,60
+SCSV,0.1199,step,-0.00559,-0.02587,0.0770,-36.12,60
+SCSV,0.1249,step,-0.00452,-0.02567,0.0408,-36.60,60
+SCSV,0.1299,step,-0.00457,-0.02569,-0.0039,-38.81,60
+SCSV,0.1349,step,-0.00365,-0.02532,0.0738,-40.36,60
+SCSV,0.1399,step,-0.00425,-0.02542,-0.0199,-41.45,60
+SCSV,0.1449,step,-0.00416,-0.02529,0.0259,-42.20,60
+SCSV,0.1499,step,-0.00284,-0.02530,-0.0029,-44.62,60
+SCSV,0.1549,step,-0.00362,-0.02498,0.0642,-46.31,60
+SCSV,0.1599,step,-0.00489,-0.02500,-0.0029,-47.50,60
+SCSV,0.1649,step,-0.00341,-0.02447,0.1057,-48.33,60
+SCSV,0.1699,step,-0.00478,-0.02463,-0.0327,-50.80,60
+SCSV,0.1749,step,-0.00397,-0.02471,-0.0156,-52.52,60
+SCSV,0.1799,step,-0.00446,-0.02400,0.1419,-51.84,60
+SCSV,0.1849,step,-0.00541,-0.02420,-0.0401,-53.27,60
+SCSV,0.1899,step,-0.00322,-0.02363,0.1142,-54.24,60
+SCSV,0.1949,step,-0.00278,-0.02360,0.0067,-56.80,60
+SCSV,0.1999,step,-0.00363,-0.02166,0.3877,-58.63,60
+SCSV,0.2049,step,-0.00130,-0.02027,0.2770,-57.99,60
+SCSV,0.2099,step,-0.00231,-0.01882,0.2909,-61.32,60
+SCSV,0.2149,step,-0.00293,-0.01660,0.4441,-61.79,60
+SCSV,0.2199,step,-0.00302,-0.01419,0.4814,-64.00,60
+SCSV,0.2249,step,-0.00393,-0.01150,0.5388,-65.54,60
+SCSV,0.2299,step,-0.00212,-0.00854,0.5910,-66.61,60
+SCSV,0.2349,step,0.00016,-0.00519,0.6708,-67.36,60
+SCSV,0.2399,step,0.00242,-0.00172,0.6932,-67.89,60
+SCSV,0.2449,step,0.00406,0.00199,0.7421,-70.11,60
+SCSV,0.2499,step,0.00433,0.00582,0.7655,-71.71,60
+SCSV,0.2549,step,0.00318,0.00939,0.7155,-72.82,60
+SCSV,0.2599,step,0.00503,0.01245,0.6123,-73.59,60
+SCSV,0.2649,step,0.00384,0.01570,0.6485,-74.13,60
+SCSV,0.2699,step,0.00505,0.01917,0.6953,-74.51,60
+SCSV,0.2749,step,0.00571,0.02328,0.8219,-74.78,60
+SCSV,0.2799,step,0.00633,0.02669,0.6814,-76.84,60
+SCSV,0.2849,step,0.00667,0.02970,0.6016,-78.32,60
+SCSV,0.2899,step,0.00725,0.03219,0.4995,-79.33,60
+SCSV,0.2949,step,0.00704,0.03465,0.4909,-81.90,60
+SCSV,0.2999,step,0.00738,0.03600,0.2696,-81.84,60
+SCSV,0.3049,step,0.00839,0.03719,0.2387,-83.69,60
+SCSV,0.3099,step,0.00825,0.03817,0.1951,-84.93,60
+SCSV,0.3149,step,0.00902,0.03877,0.1206,-85.87,60
+SCSV,0.3199,step,0.01013,0.03942,0.1291,-86.51,60
+SCSV,0.3249,step,0.01000,0.03974,0.0653,-86.95,60
+SCSV,0.3299,step,0.01008,0.03990,0.0323,-87.25,60
+SCSV,0.3349,step,0.00969,0.03975,-0.0305,-89.35,60
+SCSV,0.3399,step,0.01085,0.03977,0.0035,-90.81,60
+SCSV,0.3449,step,0.01076,0.03979,0.0035,-91.81,60
+SCSV,0.3499,step,0.00988,0.03992,0.0259,-92.57,60
+SCSV,0.3549,step,0.00948,0.04007,0.0312,-93.07,60
+SCSV,0.3599,step,0.01056,0.04027,0.0397,-93.42,60
+SCSV,0.3649,step,0.01094,0.04059,0.0631,-95.56,60
+SCSV,0.3699,step,0.01045,0.04049,-0.0188,-95.16,60
+SCSV,0.3749,step,0.01154,0.04072,0.0450,-96.77,60
+SCSV,0.3799,step,0.01203,0.04074,0.0046,-97.89,60
+SCSV,0.3849,step,0.01314,0.04069,-0.0092,-98.71,60
+SCSV,0.3899,step,0.01451,0.04059,-0.0209,-99.26,60
+SCSV,0.3949,step,0.01435,0.04051,-0.0167,-101.51,60
+SCSV,0.3999,step,0.01487,0.04027,-0.0465,-101.23,60
+SCSV,0.4049,step,0.01458,0.04033,0.0120,-102.91,60
+SCSV,0.4099,step,0.01495,0.04031,-0.0050,-104.03,60
+SCSV,0.4149,step,0.01477,0.04053,0.0450,-103.01,60
+SCSV,0.4199,step,0.01339,0.04047,-0.0135,-104.17,60
+SCSV,0.4249,step,0.01378,0.04060,0.0259,-106.85,60
+SCSV,0.4299,step,0.01283,0.04051,-0.0178,-106.84,60
+SCSV,0.4349,step,0.01385,0.04047,-0.0071,-106.83,60
+SCSV,0.4400,step,0.01364,0.04048,0.0014,-108.47,60
+SCSV,0.4449,step,0.01446,0.04061,0.0259,-110.05,60
+SCSV,0.4499,step,0.01314,0.04060,-0.0007,-109.11,60
+SCSV,0.4549,step,0.01324,0.04075,0.0291,-110.30,60
+SCSV,0.4599,step,0.01207,0.04045,-0.0603,-111.14,60
+SCSV,0.4649,step,0.01301,0.04074,0.0578,-111.73,60
+SCSV,0.4699,step,0.01383,0.04072,-0.0039,-114.02,60
+SCSV,0.4749,step,0.01308,0.04068,-0.0071,-113.75,60
+SCSV,0.4799,step,0.01194,0.04078,0.0206,-115.42,60
+SCSV,0.4849,step,0.01264,0.04069,-0.0178,-114.75,60
+SCSV,0.4899,step,0.01285,0.04078,0.0174,-116.15,60
+SCSV,0.4949,step,0.01392,0.04079,0.0014,-117.12,60
+SCSV,0.4999,step,0.01256,0.04066,-0.0252,-117.77,60
+SCSV,0.5049,step,0.01268,0.04073,0.0142,-118.26,60
+SCSV,0.5099,step,0.01325,0.04087,0.0280,-118.57,60
+SCSV,0.5149,step,0.01410,0.04076,-0.0231,-118.84,60
+SCSV,0.5199,step,0.01298,0.04081,0.0110,-119.02,60
+SCSV,0.5249,step,0.01238,0.04072,-0.0178,-121.01,60
+SCSV,0.5299,step,0.01379,0.04103,0.0621,-120.52,60
+SCSV,0.5349,step,0.01472,0.04092,-0.0231,-122.07,60
+SCSV,0.5399,step,0.01361,0.04127,0.0706,-123.15,60
+SCSV,0.5449,step,0.01397,0.04124,-0.0060,-123.85,60
+SCSV,0.5499,step,0.01465,0.04141,0.0333,-124.42,60
+SCSV,0.5549,step,0.01577,0.04134,-0.0135,-124.80,60
+SCSV,0.5599,step,0.01541,0.04124,-0.0209,-126.94,60
+SCSV,0.5649,step,0.01479,0.04150,0.0536,-126.56,60
+SCSV,0.5699,step,0.01481,0.04143,-0.0156,-128.17,60
+SCSV,0.5749,step,0.01366,0.04124,-0.0380,-127.42,60
+SCSV,0.5799,step,0.01268,0.04124,0.0003,-128.76,60
+SCSV,0.5849,step,0.01355,0.04109,-0.0295,-129.76,60
+SCSV,0.5899,step,0.01277,0.04085,-0.0486,-130.41,60
+SCSV,0.5949,step,0.01297,0.04076,-0.0167,-130.87,60
+SCSV,0.5999,step,0.01282,0.04071,-0.0114,-131.17,60
+SCSV,0.6049,step,0.01324,0.04062,-0.0178,-131.37,60
+SCSV,0.6099,step,0.01261,0.04060,-0.0029,-133.43,60
+SCSV,0.6149,step,0.01175,0.04031,-0.0593,-133.02,60
+SCSV,0.6199,step,0.01148,0.04021,-0.0199,-132.72,60
+SCSV,0.6249,step,0.01084,0.04027,0.0131,-134.37,60
+SCSV,0.6299,step,0.01055,0.04024,-0.0060,-135.53,60
+SCSV,0.6349,step,0.01071,0.04021,-0.0071,-134.46,60
+SCSV,0.6399,step,0.01038,0.04000,-0.0422,-135.59,60
+SCSV,0.6449,step,0.01124,0.03979,-0.0412,-136.32,60
+SCSV,0.6499,step,0.01207,0.03969,-0.0209,-135.03,60
+SCSV,0.6549,step,0.01273,0.03952,-0.0327,-136.00,60
+SCSV,0.6599,step,0.01387,0.03952,-0.0007,-136.67,60
+SCSV,0.6649,step,0.01468,0.03942,-0.0209,-137.14,60
+SCSV,0.6699,step,0.01633,0.03957,0.0301,-137.47,60
+SCSV,0.6749,step,0.01725,0.03948,-0.0167,-139.57,60
+SCSV,0.6799,step,0.01802,0.03948,0.0003,-141.05,60
+SCSV,0.6849,step,0.01683,0.03945,-0.0071,-140.24,60
+SCSV,0.6899,step,0.01709,0.03904,-0.0827,-141.52,60
+SCSV,0.6949,step,0.01730,0.03888,-0.0316,-142.42,60
+SCSV,0.6999,step,0.01760,0.03857,-0.0624,-143.05,60
+SCSV,0.7060,step,0.01799,0.03899,0.0706,-143.62,60
+SCSV,0.7101,step,0.01886,0.03927,0.0674,-144.48,60
+SCSV,0.7149,step,0.01956,0.03942,0.0323,-143.78,60
+SCSV,0.7199,step,0.02050,0.03963,0.0418,-145.93,60
+SCSV,0.7249,step,0.02070,0.03962,-0.0029,-145.51,60
+SCSV,0.7299,step,0.02080,0.03975,0.0269,-145.21,60
+SCSV,0.7349,step,0.02098,0.04034,0.1174,-146.88,60
+SCSV,0.7399,step,0.02071,0.04083,0.0982,-148.06,60
+SCSV,0.7449,step,0.02149,0.04086,0.0057,-146.95,60
+SCSV,0.7499,step,0.02148,0.04088,0.0046,-148.15,60
+SCSV,0.7549,step,0.02175,0.04143,0.1100,-148.94,60
+SCSV,0.7599,step,0.02100,0.04166,0.0461,-149.50,60
+SCSV,0.7649,step,0.02129,0.04139,-0.0539,-149.89,60
+SCSV,0.7699,step,0.02198,0.04142,0.0046,-150.16,60
+SCSV,0.7749,step,0.02167,0.04193,0.1025,-150.34,60
+SCSV,0.7799,step,0.02191,0.04159,-0.0678,-150.44,60
+SCSV,0.7849,step,0.02172,0.04177,0.0365,-152.48,60
+SCSV,0.7899,step,0.02084,0.04178,0.0014,-151.98,60
+SCSV,0.7949,step,0.02108,0.04184,0.0120,-151.62,60
+SCSV,0.7999,step,0.02072,0.04235,0.1014,-153.26,60
+SCSV,0.8049,step,0.02071,0.04255,0.0397,-154.38,60
+SCSV,0.8099,step,0.02078,0.04257,0.0046,-153.27,60
+SCSV,0.8149,step,0.01985,0.04287,0.0599,-154.44,60
+SCSV,0.8199,step,0.02007,0.04273,-0.0284,-155.27,60
+SCSV,0.8249,step,0.01861,0.04282,0.0184,-153.93,60
+SCSV,0.8299,step,0.01907,0.04271,-0.0220,-154.87,60
+SCSV,0.8349,step,0.01807,0.04317,0.0919,-155.53,60
+SCSV,0.8399,step,0.01857,0.04289,-0.0550,-157.88,60
+SCSV,0.8449,step,0.01744,0.04309,0.0387,-157.60,60
+SCSV,0.8499,step,0.01813,0.04292,-0.0337,-157.49,60
+SCSV,0.8549,step,0.01763,0.04332,0.0802,-157.37,60
+SCSV,0.8599,step,0.01727,0.04319,-0.0252,-159.16,60
+SCSV,0.8649,step,0.01651,0.04326,0.0131,-158.54,60
+SCSV,0.8699,step,0.01594,0.04337,0.0216,-159.99,60
+SCSV,0.8749,step,0.01603,0.04335,-0.0029,-159.10,60
+[0;32mI (31847) CUBLI_MAIN: Orientation (deg): roll=88.6 pitch=48.4 yaw=29.8[0m
+SCSV,0.8799,step,0.01580,0.04354,0.0365,-160.34,60
+SCSV,0.8849,step,0.01569,0.04362,0.0163,-159.42,60
+SCSV,0.8899,step,0.01441,0.04374,0.0248,-160.59,60
+SCSV,0.8949,step,0.01432,0.04398,0.0472,-161.43,60
+[0;33mW (31869) MOTOR: Motors DISARMED (interlock engaged).[0m
+[0;32mI (31869) SWING_STEP: done. peak swing 1.26 deg, wheel settled at -161.4 rad/s[0m
+[0;32mI (31873) SWING_STEP: fit with:  fit_swing_step('<this log>')[0m
+[0;33mW (31879) SWING_STEP: run it again with SWING_DIR_CW flipped and average the two.[0m
+[0;32mI (32848) CUBLI_MAIN: Orientation (deg): roll=89.1 pitch=38.6 yaw=36.5[0m
+[0;32mI (33848) CUBLI_MAIN: Orientation (deg): roll=88.5 pitch=47.2 yaw=35.9[0m
+[0;32mI (34848) CUBLI_MAIN: Orientation (deg): roll=88.7 pitch=45.4 yaw=35.9[0m
+[0;32mI (35851) CUBLI_MAIN: Orientation (deg): roll=86.9 pitch=64.0 yaw=33.1[0m
+[0;32mI (36851) CUBLI_MAIN: Orientation (deg): roll=67.9 pitch=86.9 yaw=13.9[0m

@@ -1,0 +1,153 @@
+[0;32mI (5585) IMU_CAL: Gyroscope calibration complete.[0m
+[0;32mI (5585) IMU_CAL: Gyro bias counts: X=33.590 Y=7.790 Z=-5.710[0m
+[0;33mW (5585) CUBLI_MAIN: Mode: SWING_STEP - the cube must HANG from the pivot edge.[0m
+[0;33mW (5592) MOTOR: Motors ARMED.[0m
+[0;33mW (5593) SWING_STEP: STAND the cube on its balance edge, hold it near upright.[0m
+[0;33mW (5600) SWING_STEP: Let go when ready - the wheel steps the instant you do.[0m
+[0;33mW (5607) SWING_STEP: Something soft underneath, and catch it if you can.[0m
+[0;32mI (5615) BLE_INIT: BT controller compile version [2edb0b0][0m
+[0;32mI (5619) BLE_INIT: Using main XTAL as clock source[0m
+[0;32mI (5623) BLE_INIT: Feature Config, ADV:1, BLE_50:1, DTM:1, SCAN:1, CCA:0, SMP:1, CONNECT:1[0m
+[0;32mI (5632) BLE_INIT: Bluetooth MAC: 3c:dc:75:6b:b2:92[0m
+[0;32mI (5637) phy_init: phy_version 701,f4f1da3a,Mar  3 2025,15:50:10[0m
+[0;32mI (5694) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (5695) NimBLE: Failed to restore IRKs from store; status=8[0m
+
+[0;32mI (5696) BLE_MANAGER: NimBLE synced, advertising as "cubli".[0m
+[0;32mI (5700) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (5704) NimBLE: disc_mode=2[0m
+[0;32mI (5707) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=0 adv_itvl_max=0[0m
+[0;32mI (5716) NimBLE: [0m
+
+[0;32mI (5721) pp: pp rom version: e7ae62f[0m
+[0;32mI (5722) net80211: net80211 rom version: e7ae62f[0m
+[0;32mI (5727) wifi:wifi driver task: 3fcc40c8, prio:23, stack:6656, core=0[0m
+[0;32mI (5743) wifi:wifi firmware version: 14da9b7[0m
+[0;32mI (5743) wifi:wifi certification version: v7.0[0m
+[0;32mI (5743) wifi:config NVS flash: enabled[0m
+[0;32mI (5744) wifi:config nano formatting: disabled[0m
+[0;32mI (5748) wifi:Init data frame dynamic rx buffer num: 32[0m
+[0;32mI (5753) wifi:Init static rx mgmt buffer num: 5[0m
+[0;32mI (5757) wifi:Init management short buffer num: 32[0m
+[0;32mI (5762) wifi:Init dynamic tx buffer num: 32[0m
+[0;32mI (5766) wifi:Init static tx FG buffer num: 2[0m
+[0;32mI (5770) wifi:Init static rx buffer size: 1600[0m
+[0;32mI (5774) wifi:Init static rx buffer num: 10[0m
+[0;32mI (5778) wifi:Init dynamic rx buffer num: 32[0m
+[0;32mI (5783) wifi_init: rx ba win: 6[0m
+[0;32mI (5785) wifi_init: accept mbox: 6[0m
+[0;32mI (5788) wifi_init: tcpip mbox: 32[0m
+[0;32mI (5791) wifi_init: udp mbox: 6[0m
+[0;32mI (5794) wifi_init: tcp mbox: 6[0m
+[0;32mI (5797) wifi_init: tcp tx win: 5760[0m
+[0;32mI (5800) wifi_init: tcp rx win: 5760[0m
+[0;32mI (5803) wifi_init: tcp mss: 1440[0m
+[0;32mI (5806) wifi_init: WiFi IRAM OP enabled[0m
+[0;32mI (5810) wifi_init: WiFi RX IRAM OP enabled[0m
+[0;32mI (5817) wifi:mode : sta (3c:dc:75:6b:b2:90)[0m
+[0;32mI (5818) wifi:enable tsf[0m
+[0;32mI (5825) mdns_mem: mDNS task will be created from internal RAM[0m
+[0;32mI (5829) wifi:new:<6,0>, old:<1,0>, ap:<255,255>, sta:<6,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (5834) wifi:state: init -> auth (0xb0)[0m
+[0;32mI (5843) WS_TELEMETRY: WebSocket telemetry available at /ws (port 80).[0m
+[0;32mI (5844) CUBLI_MAIN: Orientation (deg): roll=2.0 pitch=2.2 yaw=-0.0[0m
+[0;32mI (5856) wifi:state: auth -> assoc (0x0)[0m
+[0;32mI (5863) wifi:state: assoc -> run (0x10)[0m
+[0;32mI (5873) wifi:state: run -> init (0x2c0)[0m
+[0;32mI (5876) wifi:Coexist: Wi-Fi connect fail, apply reconnect coex policy[0m
+
+[0;32mI (5878) wifi:new:<6,0>, old:<6,0>, ap:<255,255>, sta:<6,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;33mW (5880) WIFI_MANAGER: Disconnected from "7206" - retrying.[0m
+[0;33mW (6164) wifi:tx null, bss is null[0m
+[0;32mI (6849) CUBLI_MAIN: Orientation (deg): roll=10.3 pitch=10.0 yaw=0.8[0m
+[0;32mI (7850) CUBLI_MAIN: Orientation (deg): roll=18.6 pitch=17.1 yaw=2.7[0m
+[0;32mI (8852) CUBLI_MAIN: Orientation (deg): roll=27.4 pitch=23.7 yaw=5.6[0m
+[0;32mI (9853) CUBLI_MAIN: Orientation (deg): roll=36.4 pitch=29.6 yaw=9.8[0m
+[0;32mI (10704) wifi:Coexist: Wi-Fi connect fail, apply reconnect coex policy[0m
+
+[0;33mW (10705) WIFI_MANAGER: Disconnected from "7206" - retrying.[0m
+[0;32mI (10712) wifi:new:<6,0>, old:<6,0>, ap:<255,255>, sta:<6,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (10713) wifi:state: init -> auth (0xb0)[0m
+[0;32mI (10727) wifi:state: auth -> assoc (0x0)[0m
+[0;32mI (10737) wifi:state: assoc -> run (0x10)[0m
+[0;32mI (10764) wifi:connected with 7206, aid = 8, channel 6, BW20, bssid = f6:c1:14:6b:31:35[0m
+[0;32mI (10765) wifi:security: WPA2-PSK, phy: bgn, rssi: -38[0m
+[0;32mI (10769) wifi:pm start, type: 1[0m
+
+[0;32mI (10770) wifi:dp: 1, bi: 102400, li: 3, scale listen interval from 307200 us to 307200 us[0m
+[0;32mI (10777) wifi:set rx beacon pti, rx_bcn_pti: 14, bcn_timeout: 25000, mt_pti: 14, mt_time: 10000[0m
+[0;32mI (10786) wifi:AP's beacon interval = 102400 us, DTIM period = 1[0m
+[0;32mI (10802) wifi:<ba-add>idx:0 (ifx:0, f6:c1:14:6b:31:35), tid:7, ssn:3, winSize:64[0m
+[0;32mI (10853) CUBLI_MAIN: Orientation (deg): roll=45.7 pitch=34.5 yaw=14.5[0m
+[0;32mI (11853) CUBLI_MAIN: Orientation (deg): roll=55.9 pitch=38.3 yaw=20.4[0m
+[0;32mI (11876) esp_netif_handlers: sta ip: 10.0.0.98, mask: 255.255.255.0, gw: 10.0.0.1[0m
+[0;32mI (11877) WIFI_MANAGER: Connected to "7206" - reachable at ws://10.0.0.98/ws (or ws://cubli.local/ws).[0m
+[0;32mI (12853) CUBLI_MAIN: Orientation (deg): roll=66.6 pitch=41.2 yaw=27.2[0m
+[0;32mI (13855) CUBLI_MAIN: Orientation (deg): roll=77.8 pitch=43.3 yaw=34.7[0m
+[0;32mI (14856) CUBLI_MAIN: Orientation (deg): roll=88.6 pitch=44.6 yaw=42.2[0m
+[0;32mI (15588) SWING_STEP:   waiting for release (holding at 1.553 rad)[0m
+[0;32mI (15857) CUBLI_MAIN: Orientation (deg): roll=88.7 pitch=44.6 yaw=42.1[0m
+[0;32mI (16308) wifi:<ba-add>idx:1 (ifx:0, f6:c1:14:6b:31:35), tid:0, ssn:1, winSize:64[0m
+[0;32mI (16858) CUBLI_MAIN: Orientation (deg): roll=88.8 pitch=44.6 yaw=41.8[0m
+[0;32mI (17859) CUBLI_MAIN: Orientation (deg): roll=88.8 pitch=44.5 yaw=42.0[0m
+[0;32mI (18859) CUBLI_MAIN: Orientation (deg): roll=88.6 pitch=44.4 yaw=41.6[0m
+[0;32mI (19860) CUBLI_MAIN: Orientation (deg): roll=88.9 pitch=44.6 yaw=41.7[0m
+[0;32mI (20860) CUBLI_MAIN: Orientation (deg): roll=88.7 pitch=44.5 yaw=41.2[0m
+[0;32mI (21860) CUBLI_MAIN: Orientation (deg): roll=88.7 pitch=44.5 yaw=41.2[0m
+[0;32mI (22861) CUBLI_MAIN: Orientation (deg): roll=88.5 pitch=44.4 yaw=40.8[0m
+[0;32mI (23861) CUBLI_MAIN: Orientation (deg): roll=88.5 pitch=44.5 yaw=40.7[0m
+[0;32mI (24862) CUBLI_MAIN: Orientation (deg): roll=89.0 pitch=44.4 yaw=40.9[0m
+[0;32mI (25588) SWING_STEP:   waiting for release (holding at 1.546 rad)[0m
+[0;32mI (25862) CUBLI_MAIN: Orientation (deg): roll=88.5 pitch=44.6 yaw=40.1[0m
+[0;32mI (26862) CUBLI_MAIN: Orientation (deg): roll=88.8 pitch=44.4 yaw=39.9[0m
+[0;32mI (27862) CUBLI_MAIN: Orientation (deg): roll=88.5 pitch=44.4 yaw=39.5[0m
+[0;32mI (28863) CUBLI_MAIN: Orientation (deg): roll=88.7 pitch=44.6 yaw=39.4[0m
+[0;32mI (29864) CUBLI_MAIN: Orientation (deg): roll=88.5 pitch=44.6 yaw=38.8[0m
+[0;32mI (30865) CUBLI_MAIN: Orientation (deg): roll=88.4 pitch=44.5 yaw=38.4[0m
+[0;32mI (31865) CUBLI_MAIN: Orientation (deg): roll=88.6 pitch=44.6 yaw=38.5[0m
+[0;32mI (32866) CUBLI_MAIN: Orientation (deg): roll=88.7 pitch=44.5 yaw=38.5[0m
+[0;32mI (33866) CUBLI_MAIN: Orientation (deg): roll=88.5 pitch=44.6 yaw=38.2[0m
+[0;32mI (34867) CUBLI_MAIN: Orientation (deg): roll=88.8 pitch=44.6 yaw=38.0[0m
+[0;32mI (35588) SWING_STEP:   waiting for release (holding at 1.546 rad)[0m
+[0;32mI (35867) CUBLI_MAIN: Orientation (deg): roll=88.8 pitch=44.6 yaw=37.7[0m
+[0;32mI (36868) CUBLI_MAIN: Orientation (deg): roll=88.8 pitch=44.7 yaw=37.5[0m
+[0;32mI (37869) CUBLI_MAIN: Orientation (deg): roll=88.7 pitch=44.7 yaw=37.4[0m
+[0;32mI (38869) CUBLI_MAIN: Orientation (deg): roll=88.7 pitch=44.5 yaw=37.1[0m
+[0;32mI (39869) CUBLI_MAIN: Orientation (deg): roll=88.7 pitch=44.6 yaw=36.9[0m
+[0;32mI (40869) CUBLI_MAIN: Orientation (deg): roll=88.6 pitch=44.5 yaw=36.5[0m
+[0;32mI (41869) CUBLI_MAIN: Orientation (deg): roll=88.6 pitch=44.6 yaw=36.2[0m
+[0;32mI (42870) CUBLI_MAIN: Orientation (deg): roll=88.6 pitch=44.4 yaw=36.2[0m
+[0;32mI (43871) CUBLI_MAIN: Orientation (deg): roll=88.8 pitch=44.5 yaw=36.3[0m
+[0;32mI (44871) CUBLI_MAIN: Orientation (deg): roll=88.6 pitch=44.5 yaw=36.1[0m
+[0;32mI (45588) SWING_STEP:   waiting for release (holding at 1.546 rad)[0m
+[0;32mI (45872) CUBLI_MAIN: Orientation (deg): roll=88.7 pitch=44.7 yaw=35.8[0m
+[0;32mI (46872) CUBLI_MAIN: Orientation (deg): roll=88.8 pitch=44.6 yaw=35.5[0m
+[0;32mI (47872) CUBLI_MAIN: Orientation (deg): roll=88.5 pitch=44.4 yaw=35.1[0m
+[0;32mI (48872) CUBLI_MAIN: Orientation (deg): roll=88.8 pitch=44.6 yaw=35.0[0m
+[0;32mI (49872) CUBLI_MAIN: Orientation (deg): roll=88.6 pitch=44.3 yaw=34.8[0m
+[0;32mI (50872) CUBLI_MAIN: Orientation (deg): roll=88.7 pitch=44.5 yaw=34.5[0m
+[0;32mI (51872) CUBLI_MAIN: Orientation (deg): roll=88.6 pitch=44.4 yaw=34.4[0m
+[0;32mI (52872) CUBLI_MAIN: Orientation (deg): roll=88.7 pitch=44.6 yaw=34.2[0m
+[0;32mI (53872) CUBLI_MAIN: Orientation (deg): roll=88.7 pitch=44.6 yaw=34.0[0m
+[0;32mI (54872) CUBLI_MAIN: Orientation (deg): roll=88.8 pitch=44.6 yaw=33.9[0m
+[0;32mI (55588) SWING_STEP:   waiting for release (holding at 1.549 rad)[0m
+[0;32mI (55872) CUBLI_MAIN: Orientation (deg): roll=88.4 pitch=44.8 yaw=33.4[0m
+[0;32mI (56872) CUBLI_MAIN: Orientation (deg): roll=88.8 pitch=44.6 yaw=33.6[0m
+[0;32mI (57872) CUBLI_MAIN: Orientation (deg): roll=88.6 pitch=44.7 yaw=33.3[0m
+[0;32mI (58872) CUBLI_MAIN: Orientation (deg): roll=88.6 pitch=44.6 yaw=33.0[0m
+[0;32mI (59872) CUBLI_MAIN: Orientation (deg): roll=88.8 pitch=44.5 yaw=32.9[0m
+[0;32mI (60873) CUBLI_MAIN: Orientation (deg): roll=88.7 pitch=44.6 yaw=32.8[0m
+[0;32mI (61874) CUBLI_MAIN: Orientation (deg): roll=88.8 pitch=44.6 yaw=32.5[0m
+[0;32mI (62874) CUBLI_MAIN: Orientation (deg): roll=88.7 pitch=44.8 yaw=32.1[0m
+[0;32mI (63875) CUBLI_MAIN: Orientation (deg): roll=88.7 pitch=44.6 yaw=32.0[0m
+[0;32mI (64875) CUBLI_MAIN: Orientation (deg): roll=88.6 pitch=44.4 yaw=31.7[0m
+[0;32mI (65588) SWING_STEP:   waiting for release (holding at 1.546 rad)[0m
+[1;31mE (65593) SWING_STEP: no release detected - aborting.[0m
+[0;33mW (65593) MOTOR: Motors DISARMED (interlock engaged).[0m
+[0;32mI (65877) CUBLI_MAIN: Orientation (deg): roll=88.6 pitch=44.3 yaw=31.3[0m
+[0;32mI (66877) CUBLI_MAIN: Orientation (deg): roll=88.7 pitch=44.6 yaw=31.4[0m
+[0;32mI (67878) CUBLI_MAIN: Orientation (deg): roll=88.6 pitch=44.6 yaw=31.0[0m
+[0;32mI (68878) CUBLI_MAIN: Orientation (deg): roll=88.8 pitch=44.7 yaw=31.0[0m
+[0;32mI (69879) CUBLI_MAIN: Orientation (deg): roll=88.7 pitch=44.6 yaw=30.8[0m
+[0;32mI (70879) CUBLI_MAIN: Orientation (deg): roll=88.5 pitch=44.6 yaw=30.3[0m

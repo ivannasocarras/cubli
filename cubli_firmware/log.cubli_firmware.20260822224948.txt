@@ -1,0 +1,168 @@
+[0;32mI (5585) IMU_CAL: Gyroscope calibration complete.[0m
+[0;32mI (5585) IMU_CAL: Gyro bias counts: X=35.500 Y=2.010 Z=0.710[0m
+[0;33mW (5585) CUBLI_MAIN: Mode: SWING_STEP - the cube must HANG from the pivot edge.[0m
+[0;32mI (5592) SWING_STEP: waiting for the cube to hang still...[0m
+[0;32mI (5598) BLE_INIT: BT controller compile version [2edb0b0][0m
+[0;32mI (5601) BLE_INIT: Using main XTAL as clock source[0m
+[0;32mI (5606) BLE_INIT: Feature Config, ADV:1, BLE_50:1, DTM:1, SCAN:1, CCA:0, SMP:1, CONNECT:1[0m
+[0;32mI (5614) BLE_INIT: Bluetooth MAC: 3c:dc:75:6b:b2:92[0m
+[0;32mI (5619) phy_init: phy_version 701,f4f1da3a,Mar  3 2025,15:50:10[0m
+[0;32mI (5668) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (5670) NimBLE: Failed to restore IRKs from store; status=8[0m
+
+[0;32mI (5670) BLE_MANAGER: NimBLE synced, advertising as "cubli".[0m
+[0;32mI (5675) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (5679) NimBLE: disc_mode=2[0m
+[0;32mI (5682) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=0 adv_itvl_max=0[0m
+[0;32mI (5691) NimBLE: [0m
+
+[0;32mI (5696) pp: pp rom version: e7ae62f[0m
+[0;32mI (5697) net80211: net80211 rom version: e7ae62f[0m
+[0;32mI (5701) wifi:wifi driver task: 3fcc403c, prio:23, stack:6656, core=0[0m
+[0;32mI (5717) wifi:wifi firmware version: 14da9b7[0m
+[0;32mI (5718) wifi:wifi certification version: v7.0[0m
+[0;32mI (5718) wifi:config NVS flash: enabled[0m
+[0;32mI (5718) wifi:config nano formatting: disabled[0m
+[0;32mI (5723) wifi:Init data frame dynamic rx buffer num: 32[0m
+[0;32mI (5728) wifi:Init static rx mgmt buffer num: 5[0m
+[0;32mI (5732) wifi:Init management short buffer num: 32[0m
+[0;32mI (5736) wifi:Init dynamic tx buffer num: 32[0m
+[0;32mI (5740) wifi:Init static tx FG buffer num: 2[0m
+[0;32mI (5744) wifi:Init static rx buffer size: 1600[0m
+[0;32mI (5749) wifi:Init static rx buffer num: 10[0m
+[0;32mI (5752) wifi:Init dynamic rx buffer num: 32[0m
+[0;32mI (5758) wifi_init: rx ba win: 6[0m
+[0;32mI (5759) wifi_init: accept mbox: 6[0m
+[0;32mI (5762) wifi_init: tcpip mbox: 32[0m
+[0;32mI (5766) wifi_init: udp mbox: 6[0m
+[0;32mI (5768) wifi_init: tcp mbox: 6[0m
+[0;32mI (5771) wifi_init: tcp tx win: 5760[0m
+[0;32mI (5775) wifi_init: tcp rx win: 5760[0m
+[0;32mI (5778) wifi_init: tcp mss: 1440[0m
+[0;32mI (5781) wifi_init: WiFi IRAM OP enabled[0m
+[0;32mI (5785) wifi_init: WiFi RX IRAM OP enabled[0m
+[0;32mI (5791) wifi:mode : sta (3c:dc:75:6b:b2:90)[0m
+[0;32mI (5793) wifi:enable tsf[0m
+[0;32mI (5799) mdns_mem: mDNS task will be created from internal RAM[0m
+[0;32mI (5803) wifi:new:<6,0>, old:<1,0>, ap:<255,255>, sta:<6,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (5808) wifi:state: init -> auth (0xb0)[0m
+[0;32mI (5818) WS_TELEMETRY: WebSocket telemetry available at /ws (port 80).[0m
+[0;32mI (5819) CUBLI_MAIN: Orientation (deg): roll=1.8 pitch=1.8 yaw=0.1[0m
+[0;32mI (6813) wifi:state: auth -> init (0x200)[0m
+[0;32mI (6816) wifi:Coexist: Wi-Fi connect fail, apply reconnect coex policy[0m
+
+[0;32mI (6817) wifi:new:<6,0>, old:<6,0>, ap:<255,255>, sta:<6,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;33mW (6821) WIFI_MANAGER: Disconnected from "7206" - retrying.[0m
+[0;32mI (6827) CUBLI_MAIN: Orientation (deg): roll=9.7 pitch=9.9 yaw=0.8[0m
+[0;32mI (7832) CUBLI_MAIN: Orientation (deg): roll=17.7 pitch=17.7 yaw=2.7[0m
+[0;32mI (8833) CUBLI_MAIN: Orientation (deg): roll=26.0 pitch=24.8 yaw=5.6[0m
+[0;32mI (9833) CUBLI_MAIN: Orientation (deg): roll=34.9 pitch=31.2 yaw=9.7[0m
+[0;32mI (10587) SWING_STEP:   still 10/1000 ms, worst swing-axis rate 0.0750 rad/s (gate 0.050)[0m
+[0;32mI (10833) CUBLI_MAIN: Orientation (deg): roll=44.4 pitch=36.5 yaw=14.7[0m
+[0;32mI (11644) wifi:Coexist: Wi-Fi connect fail, apply reconnect coex policy[0m
+
+[0;33mW (11645) WIFI_MANAGER: Disconnected from "7206" - retrying.[0m
+[0;32mI (11652) wifi:new:<6,0>, old:<6,0>, ap:<255,255>, sta:<6,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (11653) wifi:state: init -> auth (0xb0)[0m
+[0;32mI (11673) wifi:state: auth -> assoc (0x0)[0m
+[0;32mI (11680) wifi:state: assoc -> run (0x10)[0m
+[0;32mI (11708) wifi:state: run -> init (0x2c0)[0m
+[0;32mI (11750) wifi:Coexist: Wi-Fi connect fail, apply reconnect coex policy[0m
+
+[0;32mI (11751) wifi:new:<6,0>, old:<6,0>, ap:<255,255>, sta:<6,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;33mW (11754) WIFI_MANAGER: Disconnected from "7206" - retrying.[0m
+[0;32mI (11834) CUBLI_MAIN: Orientation (deg): roll=54.7 pitch=40.9 yaw=21.4[0m
+[0;33mW (11981) wifi:tx null, bss is null[0m
+[0;32mI (12834) CUBLI_MAIN: Orientation (deg): roll=66.0 pitch=44.3 yaw=29.1[0m
+[0;32mI (13834) CUBLI_MAIN: Orientation (deg): roll=77.8 pitch=46.0 yaw=37.6[0m
+[0;32mI (14834) CUBLI_MAIN: Orientation (deg): roll=88.5 pitch=46.2 yaw=45.5[0m
+[0;32mI (15587) SWING_STEP:   still 190/1000 ms, worst swing-axis rate 0.1123 rad/s (gate 0.050)[0m
+[0;32mI (15835) CUBLI_MAIN: Orientation (deg): roll=88.8 pitch=45.9 yaw=46.1[0m
+[0;32mI (16577) wifi:Coexist: Wi-Fi connect fail, apply reconnect coex policy[0m
+
+[0;33mW (16579) WIFI_MANAGER: Disconnected from "7206" - retrying.[0m
+[0;32mI (16583) wifi:new:<6,0>, old:<6,0>, ap:<255,255>, sta:<6,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (16586) wifi:state: init -> auth (0xb0)[0m
+[0;32mI (16599) wifi:state: auth -> assoc (0x0)[0m
+[0;32mI (16606) wifi:state: assoc -> run (0x10)[0m
+[0;32mI (16642) wifi:connected with 7206, aid = 22, channel 6, BW20, bssid = f6:c1:14:6b:31:35[0m
+[0;32mI (16643) wifi:security: WPA2-PSK, phy: bgn, rssi: -41[0m
+[0;32mI (16647) wifi:pm start, type: 1[0m
+
+[0;32mI (16648) wifi:dp: 1, bi: 102400, li: 3, scale listen interval from 307200 us to 307200 us[0m
+[0;32mI (16656) wifi:set rx beacon pti, rx_bcn_pti: 14, bcn_timeout: 25000, mt_pti: 14, mt_time: 10000[0m
+[0;32mI (16674) wifi:<ba-add>idx:0 (ifx:0, f6:c1:14:6b:31:35), tid:7, ssn:3, winSize:64[0m
+[0;32mI (16683) wifi:AP's beacon interval = 102400 us, DTIM period = 1[0m
+[0;32mI (16836) CUBLI_MAIN: Orientation (deg): roll=88.7 pitch=46.2 yaw=46.1[0m
+[0;32mI (17697) esp_netif_handlers: sta ip: 10.0.0.98, mask: 255.255.255.0, gw: 10.0.0.1[0m
+[0;32mI (17698) WIFI_MANAGER: Connected to "7206" - reachable at ws://10.0.0.98/ws (or ws://cubli.local/ws).[0m
+[0;32mI (17836) CUBLI_MAIN: Orientation (deg): roll=88.6 pitch=46.2 yaw=46.0[0m
+[0;32mI (18836) CUBLI_MAIN: Orientation (deg): roll=88.6 pitch=46.1 yaw=46.0[0m
+[0;32mI (19837) CUBLI_MAIN: Orientation (deg): roll=88.5 pitch=46.2 yaw=45.9[0m
+[0;32mI (20587) SWING_STEP:   still 225/1000 ms, worst swing-axis rate 0.0942 rad/s (gate 0.050)[0m
+[0;32mI (20838) CUBLI_MAIN: Orientation (deg): roll=88.6 pitch=45.9 yaw=46.1[0m
+[0;32mI (21839) CUBLI_MAIN: Orientation (deg): roll=88.8 pitch=46.1 yaw=46.3[0m
+[0;32mI (22322) wifi:<ba-add>idx:1 (ifx:0, f6:c1:14:6b:31:35), tid:0, ssn:1, winSize:64[0m
+[0;32mI (22839) CUBLI_MAIN: Orientation (deg): roll=88.6 pitch=46.2 yaw=46.5[0m
+[0;32mI (23840) CUBLI_MAIN: Orientation (deg): roll=88.7 pitch=46.2 yaw=46.7[0m
+[0;32mI (24841) CUBLI_MAIN: Orientation (deg): roll=88.7 pitch=46.2 yaw=46.9[0m
+[0;32mI (25587) SWING_STEP:   still 120/1000 ms, worst swing-axis rate 0.0750 rad/s (gate 0.050)[0m
+[0;32mI (25841) CUBLI_MAIN: Orientation (deg): roll=88.4 pitch=46.1 yaw=46.9[0m
+[0;32mI (26842) CUBLI_MAIN: Orientation (deg): roll=88.7 pitch=46.1 yaw=47.0[0m
+[0;32mI (27842) CUBLI_MAIN: Orientation (deg): roll=88.6 pitch=46.4 yaw=47.3[0m
+[0;32mI (28843) CUBLI_MAIN: Orientation (deg): roll=88.6 pitch=46.3 yaw=47.5[0m
+[0;32mI (29843) CUBLI_MAIN: Orientation (deg): roll=88.4 pitch=46.2 yaw=47.4[0m
+[0;32mI (30587) SWING_STEP:   still 505/1000 ms, worst swing-axis rate 0.0793 rad/s (gate 0.050)[0m
+[0;32mI (30844) CUBLI_MAIN: Orientation (deg): roll=88.6 pitch=46.1 yaw=47.6[0m
+[0;32mI (31844) CUBLI_MAIN: Orientation (deg): roll=88.3 pitch=46.3 yaw=47.4[0m
+[0;32mI (32844) CUBLI_MAIN: Orientation (deg): roll=88.5 pitch=46.2 yaw=47.7[0m
+[0;32mI (33844) CUBLI_MAIN: Orientation (deg): roll=88.8 pitch=46.2 yaw=48.1[0m
+[0;32mI (34844) CUBLI_MAIN: Orientation (deg): roll=88.4 pitch=46.0 yaw=48.1[0m
+[0;32mI (35587) SWING_STEP:   still 25/1000 ms, worst swing-axis rate 0.0793 rad/s (gate 0.050)[0m
+[0;32mI (35846) CUBLI_MAIN: Orientation (deg): roll=88.7 pitch=46.3 yaw=48.2[0m
+[0;32mI (36846) CUBLI_MAIN: Orientation (deg): roll=88.6 pitch=46.2 yaw=48.4[0m
+[0;32mI (37847) CUBLI_MAIN: Orientation (deg): roll=88.7 pitch=46.1 yaw=48.7[0m
+[0;32mI (38848) CUBLI_MAIN: Orientation (deg): roll=88.7 pitch=46.1 yaw=48.9[0m
+[0;32mI (39848) CUBLI_MAIN: Orientation (deg): roll=88.6 pitch=46.2 yaw=48.9[0m
+[0;32mI (40587) SWING_STEP:   still 725/1000 ms, worst swing-axis rate 0.0793 rad/s (gate 0.050)[0m
+[0;32mI (40849) CUBLI_MAIN: Orientation (deg): roll=88.6 pitch=46.0 yaw=49.1[0m
+[0;32mI (41849) CUBLI_MAIN: Orientation (deg): roll=88.6 pitch=46.4 yaw=49.3[0m
+[0;32mI (42850) CUBLI_MAIN: Orientation (deg): roll=88.6 pitch=46.1 yaw=49.6[0m
+[0;32mI (43850) CUBLI_MAIN: Orientation (deg): roll=88.6 pitch=46.2 yaw=49.9[0m
+[0;32mI (44850) CUBLI_MAIN: Orientation (deg): roll=88.6 pitch=46.0 yaw=49.9[0m
+[0;32mI (45587) SWING_STEP:   still 85/1000 ms, worst swing-axis rate 0.0782 rad/s (gate 0.050)[0m
+[0;32mI (45850) CUBLI_MAIN: Orientation (deg): roll=88.8 pitch=46.2 yaw=50.1[0m
+[0;32mI (46850) CUBLI_MAIN: Orientation (deg): roll=88.7 pitch=46.2 yaw=50.2[0m
+[0;32mI (47850) CUBLI_MAIN: Orientation (deg): roll=88.5 pitch=46.2 yaw=50.2[0m
+[0;32mI (48851) CUBLI_MAIN: Orientation (deg): roll=88.6 pitch=46.1 yaw=50.4[0m
+[0;32mI (49852) CUBLI_MAIN: Orientation (deg): roll=88.7 pitch=46.0 yaw=50.6[0m
+[0;32mI (50587) SWING_STEP:   still 230/1000 ms, worst swing-axis rate 0.0772 rad/s (gate 0.050)[0m
+[0;32mI (50852) CUBLI_MAIN: Orientation (deg): roll=88.8 pitch=46.1 yaw=50.9[0m
+[0;32mI (51853) CUBLI_MAIN: Orientation (deg): roll=88.6 pitch=46.1 yaw=50.9[0m
+[0;32mI (52853) CUBLI_MAIN: Orientation (deg): roll=88.6 pitch=46.0 yaw=51.0[0m
+[0;32mI (53853) CUBLI_MAIN: Orientation (deg): roll=88.4 pitch=46.1 yaw=51.2[0m
+[0;32mI (54853) CUBLI_MAIN: Orientation (deg): roll=88.5 pitch=46.0 yaw=51.5[0m
+[0;32mI (55587) SWING_STEP:   still 275/1000 ms, worst swing-axis rate 0.0910 rad/s (gate 0.050)[0m
+[0;32mI (55853) CUBLI_MAIN: Orientation (deg): roll=88.8 pitch=46.1 yaw=51.7[0m
+[0;32mI (56853) CUBLI_MAIN: Orientation (deg): roll=88.4 pitch=46.2 yaw=51.6[0m
+[0;32mI (57853) CUBLI_MAIN: Orientation (deg): roll=88.5 pitch=46.2 yaw=51.8[0m
+[0;32mI (58853) CUBLI_MAIN: Orientation (deg): roll=88.7 pitch=46.2 yaw=52.2[0m
+[0;32mI (59853) CUBLI_MAIN: Orientation (deg): roll=88.6 pitch=46.1 yaw=52.4[0m
+[0;32mI (60587) SWING_STEP:   still 80/1000 ms, worst swing-axis rate 0.0686 rad/s (gate 0.050)[0m
+[0;32mI (60853) CUBLI_MAIN: Orientation (deg): roll=88.6 pitch=46.3 yaw=52.6[0m
+[0;32mI (61854) CUBLI_MAIN: Orientation (deg): roll=88.6 pitch=46.3 yaw=52.9[0m
+[0;32mI (62855) CUBLI_MAIN: Orientation (deg): roll=88.8 pitch=46.1 yaw=53.2[0m
+[0;32mI (63855) CUBLI_MAIN: Orientation (deg): roll=88.6 pitch=45.9 yaw=53.2[0m
+[0;32mI (64856) CUBLI_MAIN: Orientation (deg): roll=88.6 pitch=46.3 yaw=53.5[0m
+[0;32mI (65587) SWING_STEP:   still 50/1000 ms, worst swing-axis rate 0.0846 rad/s (gate 0.050)[0m
+[1;31mE (65592) SWING_STEP: cube never settled. If it looks still, the gate is too tight:[0m
+[1;31mE (65592) SWING_STEP:   raise SWING_STILL_RAD_S (currently 0.050 rad/s).[0m
+[0;32mI (65856) CUBLI_MAIN: Orientation (deg): roll=88.7 pitch=46.2 yaw=53.6[0m
+[0;32mI (66856) CUBLI_MAIN: Orientation (deg): roll=88.5 pitch=46.2 yaw=53.7[0m
+[0;32mI (67857) CUBLI_MAIN: Orientation (deg): roll=88.8 pitch=46.1 yaw=54.3[0m
+[0;32mI (68857) CUBLI_MAIN: Orientation (deg): roll=88.9 pitch=46.2 yaw=54.8[0m
+[0;32mI (69857) CUBLI_MAIN: Orientation (deg): roll=88.5 pitch=46.1 yaw=54.6[0m
+[0;32mI (70857) CUBLI_MAIN: Orientation (deg): roll=88.5 pitch=46.3 yaw=55.0[0m
+[0;32mI (71857) CUBLI_MAIN: Orientation (deg): roll=88.8 pitch=46.1 yaw=55.6[0m
+[0;32mI (72857) CUBLI_MAIN: Orientation (deg): roll=88.5 pitch=46.1 yaw=55.4[0m

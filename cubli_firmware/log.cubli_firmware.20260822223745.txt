@@ -1,0 +1,318 @@
+[0;32mI (5584) IMU_CAL: Gyroscope calibration complete.[0m
+[0;32mI (5584) IMU_CAL: Gyro bias counts: X=37.450 Y=9.350 Z=27.810[0m
+[0;33mW (5584) CUBLI_MAIN: Mode: SWING_STEP - the cube must HANG from the pivot edge.[0m
+[0;32mI (5591) SWING_STEP: waiting for the cube to hang still...[0m
+[0;32mI (5597) BLE_INIT: BT controller compile version [2edb0b0][0m
+[0;32mI (5600) BLE_INIT: Using main XTAL as clock source[0m
+[0;32mI (5605) BLE_INIT: Feature Config, ADV:1, BLE_50:1, DTM:1, SCAN:1, CCA:0, SMP:1, CONNECT:1[0m
+[0;32mI (5613) BLE_INIT: Bluetooth MAC: 3c:dc:75:6b:b2:92[0m
+[0;32mI (5619) phy_init: phy_version 701,f4f1da3a,Mar  3 2025,15:50:10[0m
+[0;32mI (5667) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (5669) NimBLE: Failed to restore IRKs from store; status=8[0m
+
+[0;32mI (5669) BLE_MANAGER: NimBLE synced, advertising as "cubli".[0m
+[0;32mI (5674) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (5678) NimBLE: disc_mode=2[0m
+[0;32mI (5680) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=0 adv_itvl_max=0[0m
+[0;32mI (5689) NimBLE: [0m
+
+[0;32mI (5694) pp: pp rom version: e7ae62f[0m
+[0;32mI (5695) net80211: net80211 rom version: e7ae62f[0m
+[0;32mI (5700) wifi:wifi driver task: 3fcc3ef4, prio:23, stack:6656, core=0[0m
+[0;32mI (5716) wifi:wifi firmware version: 14da9b7[0m
+[0;32mI (5716) wifi:wifi certification version: v7.0[0m
+[0;32mI (5717) wifi:config NVS flash: enabled[0m
+[0;32mI (5717) wifi:config nano formatting: disabled[0m
+[0;32mI (5721) wifi:Init data frame dynamic rx buffer num: 32[0m
+[0;32mI (5726) wifi:Init static rx mgmt buffer num: 5[0m
+[0;32mI (5730) wifi:Init management short buffer num: 32[0m
+[0;32mI (5735) wifi:Init dynamic tx buffer num: 32[0m
+[0;32mI (5739) wifi:Init static tx FG buffer num: 2[0m
+[0;32mI (5743) wifi:Init static rx buffer size: 1600[0m
+[0;32mI (5747) wifi:Init static rx buffer num: 10[0m
+[0;32mI (5751) wifi:Init dynamic rx buffer num: 32[0m
+[0;32mI (5756) wifi_init: rx ba win: 6[0m
+[0;32mI (5758) wifi_init: accept mbox: 6[0m
+[0;32mI (5761) wifi_init: tcpip mbox: 32[0m
+[0;32mI (5764) wifi_init: udp mbox: 6[0m
+[0;32mI (5767) wifi_init: tcp mbox: 6[0m
+[0;32mI (5770) wifi_init: tcp tx win: 5760[0m
+[0;32mI (5773) wifi_init: tcp rx win: 5760[0m
+[0;32mI (5777) wifi_init: tcp mss: 1440[0m
+[0;32mI (5780) wifi_init: WiFi IRAM OP enabled[0m
+[0;32mI (5783) wifi_init: WiFi RX IRAM OP enabled[0m
+[0;32mI (5790) wifi:mode : sta (3c:dc:75:6b:b2:90)[0m
+[0;32mI (5791) wifi:enable tsf[0m
+[0;32mI (5798) mdns_mem: mDNS task will be created from internal RAM[0m
+[0;32mI (5802) wifi:new:<6,0>, old:<1,0>, ap:<255,255>, sta:<6,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (5807) wifi:state: init -> auth (0xb0)[0m
+[0;32mI (5816) WS_TELEMETRY: WebSocket telemetry available at /ws (port 80).[0m
+[0;32mI (5818) CUBLI_MAIN: Orientation (deg): roll=13.5 pitch=-1.8 yaw=-9.8[0m
+[0;32mI (5827) wifi:state: auth -> assoc (0x0)[0m
+[0;32mI (5834) wifi:state: assoc -> run (0x10)[0m
+[0;32mI (5843) wifi:state: run -> init (0x2c0)[0m
+[0;32mI (5847) wifi:Coexist: Wi-Fi connect fail, apply reconnect coex policy[0m
+
+[0;32mI (5848) wifi:new:<6,0>, old:<6,0>, ap:<255,255>, sta:<6,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;33mW (5851) WIFI_MANAGER: Disconnected from "7206" - retrying.[0m
+[0;33mW (6135) wifi:tx null, bss is null[0m
+[0;32mI (6822) CUBLI_MAIN: Orientation (deg): roll=47.3 pitch=6.0 yaw=-61.8[0m
+[0;32mI (7823) CUBLI_MAIN: Orientation (deg): roll=46.0 pitch=13.5 yaw=-88.2[0m
+[0;32mI (8824) CUBLI_MAIN: Orientation (deg): roll=47.1 pitch=7.7 yaw=-85.5[0m
+[0;32mI (9826) CUBLI_MAIN: Orientation (deg): roll=44.5 pitch=-1.0 yaw=-56.0[0m
+[0;32mI (10675) wifi:Coexist: Wi-Fi connect fail, apply reconnect coex policy[0m
+
+[0;33mW (10676) WIFI_MANAGER: Disconnected from "7206" - retrying.[0m
+[0;32mI (10684) wifi:new:<6,0>, old:<6,0>, ap:<255,255>, sta:<6,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (10684) wifi:state: init -> auth (0xb0)[0m
+[0;32mI (10701) wifi:state: auth -> assoc (0x0)[0m
+[0;32mI (10708) wifi:state: assoc -> run (0x10)[0m
+[0;32mI (10744) wifi:connected with 7206, aid = 17, channel 6, BW20, bssid = f6:c1:14:6b:31:35[0m
+[0;32mI (10744) wifi:security: WPA2-PSK, phy: bgn, rssi: -44[0m
+[0;32mI (10749) wifi:pm start, type: 1[0m
+
+[0;32mI (10749) wifi:dp: 1, bi: 102400, li: 3, scale listen interval from 307200 us to 307200 us[0m
+[0;32mI (10757) wifi:set rx beacon pti, rx_bcn_pti: 14, bcn_timeout: 25000, mt_pti: 14, mt_time: 10000[0m
+[0;32mI (10775) wifi:<ba-add>idx:0 (ifx:0, f6:c1:14:6b:31:35), tid:7, ssn:3, winSize:64[0m
+[0;32mI (10826) CUBLI_MAIN: Orientation (deg): roll=43.3 pitch=-1.0 yaw=-31.0[0m
+[0;32mI (10836) wifi:AP's beacon interval = 102400 us, DTIM period = 1[0m
+[0;32mI (11826) CUBLI_MAIN: Orientation (deg): roll=44.9 pitch=-1.2 yaw=-32.2[0m
+[0;32mI (11834) esp_netif_handlers: sta ip: 10.0.0.98, mask: 255.255.255.0, gw: 10.0.0.1[0m
+[0;32mI (11835) WIFI_MANAGER: Connected to "7206" - reachable at ws://10.0.0.98/ws (or ws://cubli.local/ws).[0m
+[0;32mI (12826) CUBLI_MAIN: Orientation (deg): roll=47.7 pitch=-1.1 yaw=-33.8[0m
+[0;32mI (13827) CUBLI_MAIN: Orientation (deg): roll=46.0 pitch=-1.0 yaw=-35.0[0m
+[0;32mI (14828) CUBLI_MAIN: Orientation (deg): roll=45.5 pitch=-1.2 yaw=-36.5[0m
+[0;32mI (15829) CUBLI_MAIN: Orientation (deg): roll=48.4 pitch=-1.3 yaw=-38.0[0m
+[0;32mI (15960) wifi:<ba-add>idx:1 (ifx:0, f6:c1:14:6b:31:35), tid:0, ssn:1, winSize:64[0m
+[0;32mI (16829) CUBLI_MAIN: Orientation (deg): roll=46.2 pitch=-1.2 yaw=-39.6[0m
+[0;32mI (17829) CUBLI_MAIN: Orientation (deg): roll=46.0 pitch=-1.4 yaw=-41.2[0m
+[0;32mI (18829) CUBLI_MAIN: Orientation (deg): roll=46.7 pitch=-1.3 yaw=-42.7[0m
+[0;32mI (19830) CUBLI_MAIN: Orientation (deg): roll=45.9 pitch=-1.3 yaw=-44.3[0m
+[0;32mI (20830) CUBLI_MAIN: Orientation (deg): roll=45.8 pitch=-1.1 yaw=-45.7[0m
+[0;32mI (21830) CUBLI_MAIN: Orientation (deg): roll=44.7 pitch=-1.4 yaw=-47.4[0m
+[0;32mI (22830) CUBLI_MAIN: Orientation (deg): roll=45.2 pitch=-1.3 yaw=-49.0[0m
+[0;32mI (23831) CUBLI_MAIN: Orientation (deg): roll=45.5 pitch=-1.1 yaw=-50.3[0m
+[0;32mI (24831) CUBLI_MAIN: Orientation (deg): roll=46.3 pitch=-1.2 yaw=-51.7[0m
+[0;32mI (25831) CUBLI_MAIN: Orientation (deg): roll=46.5 pitch=-1.3 yaw=-53.0[0m
+[0;32mI (26831) CUBLI_MAIN: Orientation (deg): roll=48.1 pitch=-1.2 yaw=-54.5[0m
+[0;32mI (27831) CUBLI_MAIN: Orientation (deg): roll=46.3 pitch=-1.1 yaw=-56.1[0m
+[0;32mI (28831) CUBLI_MAIN: Orientation (deg): roll=46.7 pitch=-1.2 yaw=-57.5[0m
+[0;32mI (29831) CUBLI_MAIN: Orientation (deg): roll=46.3 pitch=-1.3 yaw=-59.1[0m
+[0;32mI (30832) CUBLI_MAIN: Orientation (deg): roll=46.9 pitch=-1.2 yaw=-60.9[0m
+[0;32mI (31832) CUBLI_MAIN: Orientation (deg): roll=46.4 pitch=-1.1 yaw=-62.4[0m
+[0;32mI (32833) CUBLI_MAIN: Orientation (deg): roll=46.0 pitch=-1.3 yaw=-64.2[0m
+[0;32mI (33833) CUBLI_MAIN: Orientation (deg): roll=45.7 pitch=-0.9 yaw=-65.8[0m
+[0;32mI (34833) CUBLI_MAIN: Orientation (deg): roll=41.4 pitch=-1.2 yaw=-67.0[0m
+[0;32mI (35833) CUBLI_MAIN: Orientation (deg): roll=45.2 pitch=-1.3 yaw=-68.8[0m
+[0;32mI (36833) CUBLI_MAIN: Orientation (deg): roll=41.4 pitch=-1.3 yaw=-70.3[0m
+[0;32mI (37835) CUBLI_MAIN: Orientation (deg): roll=47.9 pitch=-1.1 yaw=-71.7[0m
+[0;32mI (38836) CUBLI_MAIN: Orientation (deg): roll=48.1 pitch=-1.3 yaw=-72.9[0m
+[0;32mI (39837) CUBLI_MAIN: Orientation (deg): roll=47.4 pitch=-1.1 yaw=-74.2[0m
+[0;32mI (40839) CUBLI_MAIN: Orientation (deg): roll=45.9 pitch=-1.3 yaw=-75.6[0m
+[0;32mI (41840) CUBLI_MAIN: Orientation (deg): roll=48.1 pitch=-0.9 yaw=-77.2[0m
+[0;32mI (42841) CUBLI_MAIN: Orientation (deg): roll=46.8 pitch=-1.3 yaw=-79.0[0m
+[0;32mI (43841) CUBLI_MAIN: Orientation (deg): roll=45.8 pitch=-1.3 yaw=-80.4[0m
+[0;32mI (44842) CUBLI_MAIN: Orientation (deg): roll=47.1 pitch=-1.3 yaw=-81.8[0m
+[0;32mI (45843) CUBLI_MAIN: Orientation (deg): roll=48.0 pitch=-1.3 yaw=-83.3[0m
+[0;32mI (46843) CUBLI_MAIN: Orientation (deg): roll=46.0 pitch=-1.0 yaw=-84.6[0m
+[0;32mI (47843) CUBLI_MAIN: Orientation (deg): roll=46.6 pitch=-1.4 yaw=-86.1[0m
+[0;32mI (48843) CUBLI_MAIN: Orientation (deg): roll=46.5 pitch=-1.2 yaw=-87.3[0m
+[0;32mI (49843) CUBLI_MAIN: Orientation (deg): roll=47.0 pitch=-1.1 yaw=-88.8[0m
+[0;32mI (50843) CUBLI_MAIN: Orientation (deg): roll=46.4 pitch=-1.2 yaw=-90.3[0m
+[0;32mI (51843) CUBLI_MAIN: Orientation (deg): roll=46.4 pitch=-1.2 yaw=-91.6[0m
+[0;32mI (52843) CUBLI_MAIN: Orientation (deg): roll=47.2 pitch=-1.3 yaw=-93.1[0m
+[0;32mI (53843) CUBLI_MAIN: Orientation (deg): roll=46.1 pitch=-1.2 yaw=-94.4[0m
+[0;32mI (54843) CUBLI_MAIN: Orientation (deg): roll=46.9 pitch=-1.2 yaw=-95.9[0m
+[0;32mI (55844) CUBLI_MAIN: Orientation (deg): roll=31.2 pitch=-1.7 yaw=-106.1[0m
+[0;32mI (56844) CUBLI_MAIN: Orientation (deg): roll=17.9 pitch=-1.5 yaw=-111.6[0m
+[0;32mI (57845) CUBLI_MAIN: Orientation (deg): roll=3.2 pitch=-2.0 yaw=-122.3[0m
+[0;32mI (58845) CUBLI_MAIN: Orientation (deg): roll=2.8 pitch=-1.9 yaw=-124.3[0m
+[0;32mI (59845) CUBLI_MAIN: Orientation (deg): roll=2.8 pitch=-1.8 yaw=-126.0[0m
+[0;32mI (60845) CUBLI_MAIN: Orientation (deg): roll=3.1 pitch=-1.9 yaw=-127.8[0m
+[0;32mI (61846) CUBLI_MAIN: Orientation (deg): roll=3.0 pitch=-1.9 yaw=-129.6[0m
+[0;32mI (62846) CUBLI_MAIN: Orientation (deg): roll=3.0 pitch=-1.9 yaw=-131.6[0m
+[0;32mI (63847) CUBLI_MAIN: Orientation (deg): roll=2.9 pitch=-2.0 yaw=-133.6[0m
+[0;32mI (64848) CUBLI_MAIN: Orientation (deg): roll=2.9 pitch=-1.7 yaw=-135.6[0m
+[1;31mE (65591) SWING_STEP: cube never settled - is it swinging, or the gyro noisy?[0m
+[0;32mI (65848) CUBLI_MAIN: Orientation (deg): roll=2.9 pitch=-1.8 yaw=-137.5[0m
+[0;32mI (66849) CUBLI_MAIN: Orientation (deg): roll=2.7 pitch=-1.8 yaw=-139.5[0m
+[0;32mI (67849) CUBLI_MAIN: Orientation (deg): roll=16.3 pitch=-2.0 yaw=-135.1[0m
+[0;32mI (68849) CUBLI_MAIN: Orientation (deg): roll=65.3 pitch=-0.5 yaw=-109.7[0m
+[0;32mI (69850) CUBLI_MAIN: Orientation (deg): roll=15.5 pitch=-3.6 yaw=-136.6[0m
+[0;32mI (70850) CUBLI_MAIN: Orientation (deg): roll=-37.5 pitch=12.4 yaw=-145.8[0m
+[0;32mI (71850) CUBLI_MAIN: Orientation (deg): roll=-97.6 pitch=46.7 yaw=126.8[0m
+[0;32mI (72850) CUBLI_MAIN: Orientation (deg): roll=41.3 pitch=2.4 yaw=-124.8[0m
+[0;32mI (73850) CUBLI_MAIN: Orientation (deg): roll=48.0 pitch=-1.0 yaw=-118.0[0m
+[0;32mI (74851) CUBLI_MAIN: Orientation (deg): roll=53.6 pitch=-1.0 yaw=-119.4[0m
+[0;32mI (75852) CUBLI_MAIN: Orientation (deg): roll=48.5 pitch=-1.3 yaw=-120.5[0m
+[0;32mI (76852) CUBLI_MAIN: Orientation (deg): roll=50.1 pitch=-1.3 yaw=-121.6[0m
+[0;32mI (77852) CUBLI_MAIN: Orientation (deg): roll=56.7 pitch=-0.1 yaw=-131.2[0m
+[0;32mI (78852) CUBLI_MAIN: Orientation (deg): roll=34.4 pitch=-23.1 yaw=-148.4[0m
+[0;32mI (79853) CUBLI_MAIN: Orientation (deg): roll=44.5 pitch=-5.3 yaw=165.9[0m
+[0;32mI (80853) CUBLI_MAIN: Orientation (deg): roll=49.8 pitch=-2.1 yaw=147.2[0m
+[0;32mI (81854) CUBLI_MAIN: Orientation (deg): roll=46.5 pitch=-2.4 yaw=145.7[0m
+[0;32mI (82854) CUBLI_MAIN: Orientation (deg): roll=46.5 pitch=-2.5 yaw=144.1[0m
+[0;32mI (83854) CUBLI_MAIN: Orientation (deg): roll=47.8 pitch=-0.4 yaw=137.6[0m
+[0;32mI (84855) CUBLI_MAIN: Orientation (deg): roll=53.6 pitch=0.6 yaw=60.6[0m
+[0;32mI (85855) CUBLI_MAIN: Orientation (deg): roll=42.5 pitch=-0.0 yaw=43.8[0m
+[0;32mI (86855) CUBLI_MAIN: Orientation (deg): roll=43.3 pitch=-0.6 yaw=39.9[0m
+[0;32mI (87856) CUBLI_MAIN: Orientation (deg): roll=52.9 pitch=0.6 yaw=26.1[0m
+[0;32mI (88857) CUBLI_MAIN: Orientation (deg): roll=35.0 pitch=-1.0 yaw=43.7[0m
+[0;32mI (89857) CUBLI_MAIN: Orientation (deg): roll=17.8 pitch=-1.3 yaw=32.1[0m
+[0;32mI (90858) CUBLI_MAIN: Orientation (deg): roll=42.8 pitch=-0.2 yaw=40.6[0m
+[0;32mI (91858) CUBLI_MAIN: Orientation (deg): roll=48.0 pitch=-0.2 yaw=40.1[0m
+[0;32mI (92858) CUBLI_MAIN: Orientation (deg): roll=47.1 pitch=-0.0 yaw=37.6[0m
+[0;32mI (93858) CUBLI_MAIN: Orientation (deg): roll=43.6 pitch=0.1 yaw=26.7[0m
+[0;32mI (94859) CUBLI_MAIN: Orientation (deg): roll=47.7 pitch=0.3 yaw=17.1[0m
+[0;32mI (95859) CUBLI_MAIN: Orientation (deg): roll=38.1 pitch=-0.3 yaw=42.3[0m
+[0;32mI (96860) CUBLI_MAIN: Orientation (deg): roll=37.4 pitch=-0.5 yaw=40.3[0m
+[0;32mI (97861) CUBLI_MAIN: Orientation (deg): roll=44.0 pitch=-0.6 yaw=38.8[0m
+[0;32mI (98862) CUBLI_MAIN: Orientation (deg): roll=45.7 pitch=-0.5 yaw=37.4[0m
+[0;32mI (99862) CUBLI_MAIN: Orientation (deg): roll=49.4 pitch=-0.3 yaw=35.8[0m
+[0;32mI (100864) CUBLI_MAIN: Orientation (deg): roll=38.9 pitch=-0.4 yaw=34.2[0m
+[0;32mI (101864) CUBLI_MAIN: Orientation (deg): roll=47.3 pitch=-0.3 yaw=32.6[0m
+[0;32mI (102864) CUBLI_MAIN: Orientation (deg): roll=42.0 pitch=-0.4 yaw=31.3[0m
+[0;32mI (103864) CUBLI_MAIN: Orientation (deg): roll=45.7 pitch=0.3 yaw=22.4[0m
+[0;32mI (104864) CUBLI_MAIN: Orientation (deg): roll=39.9 pitch=-0.1 yaw=20.6[0m
+[0;32mI (105864) CUBLI_MAIN: Orientation (deg): roll=33.6 pitch=-52.9 yaw=24.4[0m
+[0;32mI (106865) CUBLI_MAIN: Orientation (deg): roll=6.6 pitch=-1.0 yaw=29.9[0m
+[0;32mI (107867) CUBLI_MAIN: Orientation (deg): roll=5.0 pitch=-0.9 yaw=23.6[0m
+[0;32mI (108867) CUBLI_MAIN: Orientation (deg): roll=4.7 pitch=-0.7 yaw=20.9[0m
+[0;32mI (109867) CUBLI_MAIN: Orientation (deg): roll=19.4 pitch=-1.0 yaw=20.3[0m
+[0;32mI (110868) CUBLI_MAIN: Orientation (deg): roll=4.8 pitch=-1.2 yaw=19.8[0m
+[0;32mI (111868) CUBLI_MAIN: Orientation (deg): roll=2.8 pitch=-1.8 yaw=22.2[0m
+[0;32mI (112868) CUBLI_MAIN: Orientation (deg): roll=4.4 pitch=-0.9 yaw=20.4[0m
+[0;32mI (113869) CUBLI_MAIN: Orientation (deg): roll=4.3 pitch=-0.8 yaw=18.4[0m
+[0;32mI (114870) CUBLI_MAIN: Orientation (deg): roll=4.4 pitch=-1.0 yaw=16.5[0m
+[0;32mI (115870) CUBLI_MAIN: Orientation (deg): roll=4.3 pitch=-0.9 yaw=14.3[0m
+[0;32mI (116870) CUBLI_MAIN: Orientation (deg): roll=4.4 pitch=-0.9 yaw=12.4[0m
+[0;32mI (117870) CUBLI_MAIN: Orientation (deg): roll=4.4 pitch=-1.0 yaw=10.6[0m
+[0;32mI (118871) CUBLI_MAIN: Orientation (deg): roll=4.2 pitch=-0.8 yaw=8.8[0m
+[0;32mI (119871) CUBLI_MAIN: Orientation (deg): roll=4.3 pitch=-0.8 yaw=6.6[0m
+[0;32mI (120871) CUBLI_MAIN: Orientation (deg): roll=4.3 pitch=-0.9 yaw=4.7[0m
+[0;32mI (121871) CUBLI_MAIN: Orientation (deg): roll=4.1 pitch=-0.8 yaw=2.8[0m
+[0;32mI (122871) CUBLI_MAIN: Orientation (deg): roll=4.4 pitch=-0.9 yaw=0.9[0m
+[0;32mI (123871) CUBLI_MAIN: Orientation (deg): roll=4.3 pitch=-0.9 yaw=-0.9[0m
+[0;32mI (124871) CUBLI_MAIN: Orientation (deg): roll=4.1 pitch=-0.8 yaw=-2.9[0m
+[0;32mI (125871) CUBLI_MAIN: Orientation (deg): roll=4.2 pitch=-0.7 yaw=-5.0[0m
+[0;32mI (126871) CUBLI_MAIN: Orientation (deg): roll=4.4 pitch=-1.0 yaw=-7.1[0m
+[0;32mI (127871) CUBLI_MAIN: Orientation (deg): roll=4.4 pitch=-0.8 yaw=-9.2[0m
+[0;32mI (128871) CUBLI_MAIN: Orientation (deg): roll=4.3 pitch=-1.1 yaw=-11.4[0m
+[0;32mI (129871) CUBLI_MAIN: Orientation (deg): roll=53.1 pitch=0.6 yaw=-33.4[0m
+[0;32mI (130871) CUBLI_MAIN: Orientation (deg): roll=46.1 pitch=1.0 yaw=-54.7[0m
+[0;32mI (131871) CUBLI_MAIN: Orientation (deg): roll=48.1 pitch=0.3 yaw=-55.7[0m
+[0;32mI (132872) CUBLI_MAIN: Orientation (deg): roll=47.6 pitch=0.3 yaw=-57.2[0m
+[0;32mI (133872) CUBLI_MAIN: Orientation (deg): roll=47.3 pitch=0.1 yaw=-58.6[0m
+[0;32mI (134872) CUBLI_MAIN: Orientation (deg): roll=49.0 pitch=0.4 yaw=-60.1[0m
+[0;32mI (135874) CUBLI_MAIN: Orientation (deg): roll=48.7 pitch=0.3 yaw=-61.7[0m
+[0;32mI (136876) CUBLI_MAIN: Orientation (deg): roll=47.5 pitch=0.4 yaw=-63.0[0m
+[0;32mI (137879) CUBLI_MAIN: Orientation (deg): roll=47.5 pitch=0.3 yaw=-64.4[0m
+[0;32mI (138881) CUBLI_MAIN: Orientation (deg): roll=49.2 pitch=0.2 yaw=-65.9[0m
+[0;32mI (139883) CUBLI_MAIN: Orientation (deg): roll=48.1 pitch=0.3 yaw=-67.2[0m
+[0;32mI (140885) CUBLI_MAIN: Orientation (deg): roll=48.1 pitch=0.2 yaw=-69.2[0m
+[0;32mI (141887) CUBLI_MAIN: Orientation (deg): roll=49.8 pitch=0.4 yaw=-77.2[0m
+[0;32mI (142889) CUBLI_MAIN: Orientation (deg): roll=47.1 pitch=0.3 yaw=-78.7[0m
+[0;32mI (143890) CUBLI_MAIN: Orientation (deg): roll=46.9 pitch=0.4 yaw=-80.5[0m
+[0;32mI (144890) CUBLI_MAIN: Orientation (deg): roll=45.5 pitch=0.5 yaw=-82.0[0m
+[0;32mI (145890) CUBLI_MAIN: Orientation (deg): roll=44.8 pitch=0.8 yaw=-83.4[0m
+[0;32mI (146890) CUBLI_MAIN: Orientation (deg): roll=44.7 pitch=0.2 yaw=-84.9[0m
+[0;32mI (147892) CUBLI_MAIN: Orientation (deg): roll=43.8 pitch=0.4 yaw=-86.5[0m
+[0;32mI (148893) CUBLI_MAIN: Orientation (deg): roll=45.1 pitch=0.6 yaw=-87.9[0m
+[0;32mI (149893) CUBLI_MAIN: Orientation (deg): roll=45.0 pitch=0.2 yaw=-89.3[0m
+[0;32mI (150893) CUBLI_MAIN: Orientation (deg): roll=47.0 pitch=0.3 yaw=-91.0[0m
+[0;32mI (151893) CUBLI_MAIN: Orientation (deg): roll=48.6 pitch=0.6 yaw=-92.5[0m
+[0;32mI (152893) CUBLI_MAIN: Orientation (deg): roll=46.9 pitch=0.4 yaw=-97.4[0m
+[0;32mI (153893) CUBLI_MAIN: Orientation (deg): roll=47.3 pitch=0.3 yaw=-97.2[0m
+[0;32mI (154893) CUBLI_MAIN: Orientation (deg): roll=45.6 pitch=0.6 yaw=-96.7[0m
+[0;32mI (155893) CUBLI_MAIN: Orientation (deg): roll=46.9 pitch=0.5 yaw=-98.2[0m
+[0;32mI (156893) CUBLI_MAIN: Orientation (deg): roll=46.8 pitch=0.5 yaw=-99.5[0m
+[0;32mI (157894) CUBLI_MAIN: Orientation (deg): roll=43.7 pitch=0.4 yaw=-98.8[0m
+[0;32mI (158894) CUBLI_MAIN: Orientation (deg): roll=45.9 pitch=0.4 yaw=-103.0[0m
+[0;32mI (159895) CUBLI_MAIN: Orientation (deg): roll=46.3 pitch=0.2 yaw=-104.6[0m
+[0;32mI (160896) CUBLI_MAIN: Orientation (deg): roll=47.3 pitch=0.3 yaw=-106.3[0m
+[0;32mI (161896) CUBLI_MAIN: Orientation (deg): roll=45.5 pitch=0.3 yaw=-107.7[0m
+[0;32mI (162896) CUBLI_MAIN: Orientation (deg): roll=50.5 pitch=0.5 yaw=-109.4[0m
+[0;32mI (163896) CUBLI_MAIN: Orientation (deg): roll=48.9 pitch=0.4 yaw=-110.3[0m
+[0;32mI (164896) CUBLI_MAIN: Orientation (deg): roll=49.2 pitch=0.4 yaw=-111.3[0m
+[0;32mI (165896) CUBLI_MAIN: Orientation (deg): roll=52.7 pitch=0.8 yaw=-112.1[0m
+[0;32mI (166896) CUBLI_MAIN: Orientation (deg): roll=50.2 pitch=0.7 yaw=-113.5[0m
+[0;32mI (167897) CUBLI_MAIN: Orientation (deg): roll=62.6 pitch=1.1 yaw=-120.2[0m
+[0;32mI (168899) CUBLI_MAIN: Orientation (deg): roll=73.8 pitch=1.3 yaw=-130.1[0m
+[0;32mI (169899) CUBLI_MAIN: Orientation (deg): roll=89.6 pitch=1.0 yaw=-137.5[0m
+[0;32mI (170899) CUBLI_MAIN: Orientation (deg): roll=89.4 pitch=0.8 yaw=-137.8[0m
+[0;32mI (171899) CUBLI_MAIN: Orientation (deg): roll=89.5 pitch=1.1 yaw=-138.1[0m
+[0;32mI (172900) CUBLI_MAIN: Orientation (deg): roll=89.6 pitch=0.8 yaw=-138.1[0m
+[0;32mI (173900) CUBLI_MAIN: Orientation (deg): roll=89.4 pitch=0.9 yaw=-138.3[0m
+[0;32mI (174901) CUBLI_MAIN: Orientation (deg): roll=89.5 pitch=0.9 yaw=-138.9[0m
+[0;32mI (175901) CUBLI_MAIN: Orientation (deg): roll=89.5 pitch=0.8 yaw=-139.3[0m
+[0;32mI (176901) CUBLI_MAIN: Orientation (deg): roll=89.4 pitch=0.9 yaw=-139.7[0m
+[0;32mI (177901) CUBLI_MAIN: Orientation (deg): roll=89.5 pitch=0.9 yaw=-140.0[0m
+[0;32mI (178901) CUBLI_MAIN: Orientation (deg): roll=89.6 pitch=1.0 yaw=-140.2[0m
+[0;32mI (179901) CUBLI_MAIN: Orientation (deg): roll=89.6 pitch=0.8 yaw=-140.5[0m
+[0;32mI (180901) CUBLI_MAIN: Orientation (deg): roll=89.3 pitch=0.9 yaw=-140.8[0m
+[0;32mI (181901) CUBLI_MAIN: Orientation (deg): roll=89.5 pitch=0.6 yaw=-141.1[0m
+[0;32mI (182902) CUBLI_MAIN: Orientation (deg): roll=89.4 pitch=0.9 yaw=-141.3[0m
+[0;32mI (183902) CUBLI_MAIN: Orientation (deg): roll=89.4 pitch=1.0 yaw=-141.6[0m
+[0;32mI (184902) CUBLI_MAIN: Orientation (deg): roll=89.4 pitch=0.8 yaw=-141.8[0m
+[0;32mI (185902) CUBLI_MAIN: Orientation (deg): roll=89.3 pitch=0.7 yaw=-142.4[0m
+[0;32mI (186902) CUBLI_MAIN: Orientation (deg): roll=89.5 pitch=0.8 yaw=-142.6[0m
+[0;32mI (187902) CUBLI_MAIN: Orientation (deg): roll=89.5 pitch=1.1 yaw=-143.0[0m
+[0;32mI (188903) CUBLI_MAIN: Orientation (deg): roll=89.4 pitch=1.0 yaw=-143.3[0m
+[0;32mI (189903) CUBLI_MAIN: Orientation (deg): roll=89.5 pitch=0.8 yaw=-143.4[0m
+[0;32mI (190903) CUBLI_MAIN: Orientation (deg): roll=89.4 pitch=0.9 yaw=-143.7[0m
+[0;32mI (191903) CUBLI_MAIN: Orientation (deg): roll=89.5 pitch=0.8 yaw=-144.2[0m
+[0;32mI (192903) CUBLI_MAIN: Orientation (deg): roll=89.5 pitch=0.9 yaw=-144.5[0m
+[0;32mI (193904) CUBLI_MAIN: Orientation (deg): roll=89.6 pitch=0.8 yaw=-144.7[0m
+[0;32mI (194904) CUBLI_MAIN: Orientation (deg): roll=89.6 pitch=0.9 yaw=-145.1[0m
+[0;32mI (195905) CUBLI_MAIN: Orientation (deg): roll=89.5 pitch=0.8 yaw=-145.5[0m
+[0;32mI (196905) CUBLI_MAIN: Orientation (deg): roll=89.5 pitch=0.8 yaw=-145.7[0m
+[0;32mI (197906) CUBLI_MAIN: Orientation (deg): roll=89.4 pitch=1.0 yaw=-146.1[0m
+[0;32mI (198906) CUBLI_MAIN: Orientation (deg): roll=89.5 pitch=1.0 yaw=-146.2[0m
+[0;32mI (199907) CUBLI_MAIN: Orientation (deg): roll=89.4 pitch=0.9 yaw=-146.4[0m
+[0;32mI (200909) CUBLI_MAIN: Orientation (deg): roll=89.7 pitch=1.0 yaw=-146.7[0m
+[0;32mI (201909) CUBLI_MAIN: Orientation (deg): roll=89.5 pitch=0.7 yaw=-147.1[0m
+[0;32mI (202909) CUBLI_MAIN: Orientation (deg): roll=89.5 pitch=1.1 yaw=-147.7[0m
+[0;32mI (203909) CUBLI_MAIN: Orientation (deg): roll=89.3 pitch=1.0 yaw=-148.0[0m
+[0;32mI (204910) CUBLI_MAIN: Orientation (deg): roll=89.5 pitch=0.9 yaw=-148.4[0m
+[0;32mI (205911) CUBLI_MAIN: Orientation (deg): roll=89.5 pitch=0.9 yaw=-148.6[0m
+[0;32mI (206911) CUBLI_MAIN: Orientation (deg): roll=89.4 pitch=1.0 yaw=-148.8[0m
+[0;32mI (207912) CUBLI_MAIN: Orientation (deg): roll=89.5 pitch=0.9 yaw=-149.1[0m
+[0;32mI (208913) CUBLI_MAIN: Orientation (deg): roll=89.4 pitch=0.7 yaw=-149.5[0m
+[0;32mI (209913) CUBLI_MAIN: Orientation (deg): roll=89.5 pitch=0.8 yaw=-149.8[0m
+[0;32mI (210914) CUBLI_MAIN: Orientation (deg): roll=89.4 pitch=0.9 yaw=-150.3[0m
+[0;32mI (211914) CUBLI_MAIN: Orientation (deg): roll=89.4 pitch=0.8 yaw=-150.6[0m
+[0;32mI (212914) CUBLI_MAIN: Orientation (deg): roll=89.4 pitch=0.9 yaw=-151.2[0m
+[0;32mI (213914) CUBLI_MAIN: Orientation (deg): roll=89.5 pitch=0.9 yaw=-151.2[0m
+[0;32mI (214915) CUBLI_MAIN: Orientation (deg): roll=89.4 pitch=0.9 yaw=-151.4[0m
+[0;32mI (215915) CUBLI_MAIN: Orientation (deg): roll=89.3 pitch=0.9 yaw=-151.4[0m
+[0;32mI (216915) CUBLI_MAIN: Orientation (deg): roll=89.6 pitch=1.0 yaw=-151.8[0m
+[0;32mI (217915) CUBLI_MAIN: Orientation (deg): roll=89.4 pitch=0.7 yaw=-152.0[0m
+[0;32mI (218915) CUBLI_MAIN: Orientation (deg): roll=89.4 pitch=0.9 yaw=-152.5[0m
+[0;32mI (219915) CUBLI_MAIN: Orientation (deg): roll=89.5 pitch=1.0 yaw=-152.6[0m
+[0;32mI (220915) CUBLI_MAIN: Orientation (deg): roll=89.5 pitch=0.9 yaw=-153.1[0m
+[0;32mI (221917) CUBLI_MAIN: Orientation (deg): roll=89.4 pitch=1.0 yaw=-153.3[0m
+[0;32mI (222917) CUBLI_MAIN: Orientation (deg): roll=89.4 pitch=0.9 yaw=-153.5[0m
+[0;32mI (223917) CUBLI_MAIN: Orientation (deg): roll=89.6 pitch=0.9 yaw=-153.8[0m
+[0;32mI (224917) CUBLI_MAIN: Orientation (deg): roll=89.5 pitch=0.8 yaw=-153.8[0m
+[0;32mI (225917) CUBLI_MAIN: Orientation (deg): roll=89.4 pitch=1.0 yaw=-154.5[0m
+[0;32mI (226917) CUBLI_MAIN: Orientation (deg): roll=89.6 pitch=0.9 yaw=-154.7[0m
+[0;32mI (227918) CUBLI_MAIN: Orientation (deg): roll=89.5 pitch=0.8 yaw=-154.7[0m
+[0;32mI (228919) CUBLI_MAIN: Orientation (deg): roll=89.4 pitch=0.8 yaw=-155.1[0m
+[0;32mI (229920) CUBLI_MAIN: Orientation (deg): roll=89.4 pitch=0.8 yaw=-155.4[0m
+[0;32mI (230920) CUBLI_MAIN: Orientation (deg): roll=89.5 pitch=1.0 yaw=-155.7[0m
+[0;32mI (231921) CUBLI_MAIN: Orientation (deg): roll=89.6 pitch=0.9 yaw=-155.9[0m
+[0;32mI (232921) CUBLI_MAIN: Orientation (deg): roll=89.5 pitch=1.0 yaw=-156.3[0m
+[0;32mI (233921) CUBLI_MAIN: Orientation (deg): roll=89.6 pitch=0.9 yaw=-156.5[0m
+[0;32mI (234921) CUBLI_MAIN: Orientation (deg): roll=89.5 pitch=0.8 yaw=-156.6[0m
+[0;32mI (235922) CUBLI_MAIN: Orientation (deg): roll=89.5 pitch=0.9 yaw=-156.9[0m
+[0;32mI (236922) CUBLI_MAIN: Orientation (deg): roll=89.4 pitch=0.9 yaw=-157.2[0m
+[0;32mI (237922) CUBLI_MAIN: Orientation (deg): roll=89.5 pitch=0.8 yaw=-157.4[0m
+[0;32mI (238922) CUBLI_MAIN: Orientation (deg): roll=89.5 pitch=0.8 yaw=-157.8[0m
+[0;32mI (239923) CUBLI_MAIN: Orientation (deg): roll=89.6 pitch=0.7 yaw=-158.2[0m
+[0;32mI (240923) CUBLI_MAIN: Orientation (deg): roll=89.5 pitch=0.9 yaw=-158.5[0m
+[0;32mI (241924) CUBLI_MAIN: Orientation (deg): roll=89.6 pitch=0.9 yaw=-159.0[0m
+[0;32mI (242925) CUBLI_MAIN: Orientation (deg): roll=89.4 pitch=0.9 yaw=-159.4[0m
+[0;32mI (243925) CUBLI_MAIN: Orientation (deg): roll=89.3 pitch=1.0 yaw=-159.7[0m
+[0;32mI (244925) CUBLI_MAIN: Orientation (deg): roll=89.4 pitch=1.0 yaw=-160.0[0m
+[0;32mI (245926) CUBLI_MAIN: Orientation (deg): roll=89.2 pitch=0.9 yaw=-160.3[0m
