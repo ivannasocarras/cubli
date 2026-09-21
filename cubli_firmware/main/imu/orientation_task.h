@@ -37,3 +37,9 @@ typedef struct
 
 // Thread-safe copy of the most recently fused telemetry.
 void orientation_task_get_latest(imu_telemetry_t *out);
+
+// True once the acquire window has elapsed and the filter runs at the low
+// flight beta. Before that the quaternion is still converging from identity,
+// so the fused angles sweep through values they never truly held - anything
+// gating on "the cube is near X" must wait for this.
+bool orientation_task_is_acquired(void);

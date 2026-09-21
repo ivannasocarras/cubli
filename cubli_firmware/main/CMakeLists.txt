@@ -6,6 +6,7 @@ idf_component_register(
             "imu/imu_calibration_storage.c"
             "imu/imu_unit_conversion.c"
             "imu/orientation_task.c"
+            "imu/rock_test.c"
             # IMU ORIENTATION
                 "imu/orientation/imu_accelerometer.c"
                 "imu/orientation/imu_gyro.c"
@@ -24,6 +25,7 @@ idf_component_register(
             "motor/motor_characterization.c"
             "motor/encoder_probe.c"
             "motor/swing_step.c"
+            "motor/brake_kick.c"
         # CONTROLS - deciding what the wheels should do
             "controls/balance_control.c"
             "controls/balance_task.c"

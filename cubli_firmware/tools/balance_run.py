@@ -36,7 +36,7 @@ PORT = int(os.environ.get("CUBE_WS_PORT", "80"))
 # actually arms. So KEEP HOLDING after the send; wait for the ENGAGED cue.
 ENGAGE_DEG = 2.5
 ENGAGE_HITS = 6
-CAPTURE_S = 12.0
+CAPTURE_S = 30.0
 WAIT_TIMEOUT_S = 90.0
 
 

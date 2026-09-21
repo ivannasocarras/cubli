@@ -16,10 +16,12 @@
 #include "imu/imu_calibration.h"
 #include "imu/imu_calibration_storage.h"
 #include "imu/orientation_task.h"
+#include "imu/rock_test.h"
 #include "reaction_wheel_task.h"
 #include "motor_characterization.h"
 #include "encoder_probe.h"
 #include "swing_step.h"
+#include "brake_kick.h"
 #include "balance_task.h"
 #include "pil_harness.h"
 
@@ -45,6 +47,13 @@ static const char *TAG = "CUBLI_MAIN";
 #define CUBLI_MODE_PIL           3
 #define CUBLI_MODE_ENCODER_PROBE 4   // raw encoder counts, spin wheels by hand
 #define CUBLI_MODE_SWING_STEP    5   // hanging-cube step response -> k = I2/J
+#define CUBLI_MODE_ROCK_TEST     6   // euler + raw gyro CSV, rock cube by hand
+                                     // -> which gyro axis is the tilt rate
+                                     //    (see imu/rock_test.h; no motors)
+#define CUBLI_MODE_BRAKE_KICK    7   // spin wheel X to max, slam the brake,
+                                     // log the kick -> can this cube jump?
+                                     //    (see motor/brake_kick.h; CUBE ON
+                                     //     THE FLOOR, area clear)
 
 // Change this one line to pick a mode, then rebuild + flash.
 // Bring-up order is CHARACTERIZE -> (fit + regenerate gains) -> BALANCE.
@@ -146,8 +155,14 @@ void app_main(void)
 #elif CUBLI_MODE == CUBLI_MODE_SWING_STEP
     ESP_LOGW(TAG, "Mode: SWING_STEP - the cube must HANG from the pivot edge.");
     ESP_ERROR_CHECK(swing_step_task_start());
+#elif CUBLI_MODE == CUBLI_MODE_ROCK_TEST
+    ESP_LOGW(TAG, "Mode: ROCK_TEST - rock the cube about its balance edge by hand.");
+    ESP_ERROR_CHECK(rock_test_task_start());
+#elif CUBLI_MODE == CUBLI_MODE_BRAKE_KICK
+    ESP_LOGW(TAG, "Mode: BRAKE_KICK - cube on the FLOOR, clear the area.");
+    ESP_ERROR_CHECK(brake_kick_task_start());
 #else
-#error "CUBLI_MODE must be one of CUBLI_MODE_BANG_BANG / _CHARACTERIZE / _BALANCE / _PIL / _ENCODER_PROBE / _SWING_STEP"
+#error "CUBLI_MODE must be one of CUBLI_MODE_BANG_BANG / _CHARACTERIZE / _BALANCE / _PIL / _ENCODER_PROBE / _SWING_STEP / _ROCK_TEST / _BRAKE_KICK"
 #endif
 
     // Battery monitoring is best-effort like the transports: an ADC
@@ -207,10 +222,14 @@ void app_main(void)
 #else
         imu_telemetry_t telemetry;
         orientation_task_get_latest(&telemetry);
-        ESP_LOGI(TAG, "Orientation (deg): roll=%.1f pitch=%.1f yaw=%.1f",
+        // vbat 0.0 means the sense divider isn't wired (or reads nothing):
+        // motor strength tracks pack voltage, so a sagging pack shows up as
+        // a "weaker" cube long before anything else looks wrong.
+        ESP_LOGI(TAG, "Orientation (deg): roll=%.1f pitch=%.1f yaw=%.1f | vbat=%.2f V",
                  telemetry.euler.roll * (180.0f / (float)M_PI),
                  telemetry.euler.pitch * (180.0f / (float)M_PI),
-                 telemetry.euler.yaw * (180.0f / (float)M_PI));
+                 telemetry.euler.yaw * (180.0f / (float)M_PI),
+                 battery_monitor_get_voltage());
         vTaskDelay(pdMS_TO_TICKS(1000));
 #endif
     }

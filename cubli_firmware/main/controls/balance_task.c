@@ -8,7 +8,7 @@ State fed to the gain is x = [theta, theta_dot, wheel_omega]:
                 upright is a nonzero Euler reading, ~0.80 rad here,
                 captured on first boot and kept in NVS; see
                 balance_storage.h)
-    theta_dot   tilt rate, straight off the gyro as -gyro.z
+    theta_dot   tilt rate, straight off the gyro as +gyro.y
     wheel_omega measured wheel speed, from the encoder
 
 The controller output u = -K*x is a commanded wheel SPEED in rad/s, which
@@ -61,23 +61,29 @@ _Static_assert(pdMS_TO_TICKS(BALANCE_CONTROL_PERIOD_MS) >= 1,
 // perpendicular to the tilt axis. Change these together if you balance on a
 // different edge.
 //
-// The tilt axis is PITCH on this cube, and its rate is -gyro.z. That is
-// measured, not assumed: in the 2026-08-23 release-and-fall runs the cube
-// travelled 45.5 deg in pitch while roll moved 2.8 deg, and the correlations
-// were roll<->gx +0.887, pitch<->gz -0.881, yaw<->gy +0.906. So this IMU
-// mounting maps gx->roll, gy->yaw, gz->-pitch.
+// The tilt axis is PITCH on this cube, and its rate is +gyro.y. Measured by
+// the 2026-08-25 rock test (CUBLI_MODE_ROCK_TEST + fit_rock_test.py): gy vs
+// d(pitch)/dt has slope +1.027, correlation +0.980; the joint fit over all
+// three axes gives d(pitch)/dt = +0.01*gx +1.03*gy +0.21*gz, R^2 0.96.
 //
-// This file previously used roll and gyro.x, which on this hardware is the
-// channel that barely moves - the loop could not have worked at any gain.
+// This file previously used -gyro.z, chosen on 2026-08-23 because it
+// CORRELATED with the pitch fall at -0.881. Correlation is scale-blind: gz
+// is a ~10% cross-axis projection of the real rate (rock-test slope -10.5,
+// i.e. it must be scaled 10x to explain the motion). In the 2026-08-25
+// balance runs it carried 14% of the amplitude at correlation 0.17 - the
+// LQR's damping term was multiplying noise, and the loop flew with position
+// feedback only. Pick sensor axes by SLOPE, never by correlation alone.
 //
-// gz is also the cleanest of the three: measured residual bias is ~0.001 rad/s
-// against ~0.011 rad/s on gy, which is the axis that makes yaw drift.
+// gy carries the largest standing bias of the three (~0.006-0.011 rad/s),
+// but the per-boot gyro calibration and the online bias estimate remove it;
+// the residual costs |K[1]|*0.006 ~ 12 rad/s of command offset, noise-level
+// against w_max = 317.
 //
 // X is confirmed as the right wheel: driving it produced real torque about
-// pitch in those runs (fitted k = I2/J with R^2 = 0.93).
+// pitch in the 2026-08-23 runs (fitted k = I2/J with R^2 = 0.93).
 #define BALANCE_MOTOR_PINS          s_motor_x_pins
 #define BALANCE_ANGLE(euler)        ((euler).pitch)
-#define BALANCE_RATE(gyro)          (-(gyro).z)
+#define BALANCE_RATE(gyro)          ((gyro).y)
 
 // The control law itself, its gains, the actuator mapping and the biased-wheel
 // scheme all live in balance_control.h/.c so the PIL harness can run exactly
@@ -103,6 +109,25 @@ _Static_assert(pdMS_TO_TICKS(BALANCE_CONTROL_PERIOD_MS) >= 1,
 // target was displaced. Re-capture at beta = 0.01, then set this back to 0.
 #define BALANCE_FORCE_RECAPTURE     0
 
+// ---------------- Auto-arm ----------------
+// With this set, the cube asks for BALANCE mode by itself once the
+// orientation filter has acquired - no app or WebSocket command needed.
+// Power on, leave the cube still through the gyro calibration, stand it on
+// its edge, and the normal engage gate takes it from there: the wheel still
+// only spins after theta has been held inside the engage window for 200 ms.
+//
+// Gated on orientation_task_is_acquired() because during acquisition the
+// fused pitch SWEEPS from identity to the true attitude, passing straight
+// through the engage window with the cube already standing on its edge -
+// arming on that transient would capture a garbage run trim and drive the
+// wheel against an angle the cube never held.
+//
+// The request is made ONCE. The app can still command IDLE afterwards and
+// the cube stays disarmed - auto-arm never fights the operator - and a
+// FAULT still latches until reset like always. Set to 0 to restore
+// arm-by-command-only.
+#define BALANCE_AUTO_ARM            1
+
 // The wheels ramp rate during an active run reads the residual error 
 // theta_bias = k * omega_dot / a21
 // August 23, 2026 run: omega_dot = -82.3 rad/s^2 (R^2 0.78), k =  0.0059, a21 = 68.4
@@ -122,6 +147,60 @@ _Static_assert(pdMS_TO_TICKS(BALANCE_CONTROL_PERIOD_MS) >= 1,
 // Re-derive with fit_ramp.py once the drift line reads a few tenths of a
 // deg/s, and only then put a value back here.
 #define BALANCE_TRIM_RAD 0.0f
+
+// ---------------- Engage-time trim ----------------
+// A CONSTANT trim cannot fix the balance point on this cube: across the
+// 2026-08-24/25 logs the free-standing angle reads anywhere from +0.9 to
+// -3.0 deg against the stored point (median ~-1.4 deg), varying run to run
+// with how the edge seats. Meanwhile the contact patch is only +/-0.27 deg
+// wide, and 0.02 rad of reference error alone commands w_max (|K[0]|*0.02 =
+// 320 rad/s) - the wind-up that ended every logged run.
+//
+// But the cube itself reports the right answer every time it engages: to
+// pass the engage gate it must sit still near the stored point for ~200 ms,
+// and wherever it is actually resting IS over the contact patch. So the
+// reference for the run is taken from a low-passed average of theta over the
+// engage window, captured at the moment the loop arms. The stored NVS point
+// still decides WHERE the engage window is; this trim only re-centres the
+// regulation target inside it, so it is bounded by BALANCE_CAPTURE_RAD.
+#define BALANCE_ENGAGE_TRIM_ALPHA   0.05f   // ~0.1 s settle at 200 Hz
+
+// ---------------- Wheel unloading ----------------
+// The engage trim is only good to a few tenths of a degree, and an LQR has
+// no integrator: a residual reference error e parks the loop at a steady
+// wheel speed instead of zero. From the control law at equilibrium (wheel
+// speed settled, u = omega): omega_e = K0/(1-|K2|) * (-e) ~ -15200*e. The
+// first full 30 s balance (2026-08-25, run 220922) sat at omega = -130
+// rad/s from e ~ +0.49 deg - stable, but 40% of the recovery momentum in
+// one direction gone.
+//
+// So omega IS the reference-error sensor, ~15200 rad/s per rad. Leak it
+// back into the trim with a ~5 s time constant: 10x slower than the 0.5 s
+// closed-loop mode, so it cannot destabilize the fast loop, and slow enough
+// that the omega transient from a disturbance recovery barely moves it.
+// Steady state: omega -> 0, wheel centred, full +/-317 headroom both ways.
+//
+// DISABLED 2026-08-25, same evening it went in. With it enabled, three runs
+// in a row (221150/221417/221515) died the same new way: omega running away
+// exponentially at ~1.8/s doubling-rate while theta held near zero, ending
+// in saturation and a tilt fault inside 5-7 s. Without it, the immediately
+// preceding run 220922 balanced the full 30 s capture and took light
+// touches. The linearized model does NOT predict this - it puts the
+// unloader's destabilizing contribution at ~0.2/s against a 1.9/s stable
+// margin - which means the model is missing something real (leading
+// suspect: inside the rounded edge's contact patch the wheel-to-body
+// coupling that stabilizes the omega subsystem largely vanishes, and that
+// subsystem alone is unstable at exactly (|K2|-1)/T = 1.8/s). Do not
+// re-enable on a hunch: first reproduce the parked-wheel state, then step
+// the trim MANUALLY and watch omega respond, and only then close this loop,
+// slowly, with the mechanism understood.
+#define BALANCE_UNLOAD_ENABLE       0
+#define BALANCE_UNLOAD_E_PER_OM     6.6e-5f // rad of trim per rad/s of omega
+#define BALANCE_UNLOAD_TAU_S        5.0f
+// The unloader may walk the trim beyond the engage window - the true rest
+// point wanders +/-1.5 deg run to run - but never past the tilt the wheel
+// can actually hold (2.7 deg static).
+#define BALANCE_TRIM_MAX_RAD        0.035f
 
 // Capture completes once the cube has been held still for this many
 // consecutive cycles. The offset is the mean angle over that window.
@@ -211,6 +290,22 @@ static float s_theta_offset = 0.0f;         // loaded from NVS or captured
 #define BALANCE_ENC_COUNTS_PER_REV  200.0f
 #define BALANCE_OMEGA_FILTER_ALPHA  0.3f
 
+// The tilt rate is low-passed too, and for a different reason: the command
+// rails at |theta_dot| = w_max/|K[1]| = 0.166 rad/s - a hard constraint of
+// this actuator, since any stabilizing gain for a plant this weak is about
+// this large (the R-sweep moves K by <2%). Meanwhile the raw gy channel
+// carries +/-0.12-0.15 rad/s of motor-vibration hash (measured at engage in
+// the 2026-08-25 runs, wheel stopped), so unfiltered the loop is a relay
+// slamming rail to rail on noise alone - and its own torque reversals feed
+// the vibration it is reacting to.
+//
+// alpha = 0.2 at 200 Hz is fc ~ 7 Hz: white-noise std drops to sqrt(a/(2-a))
+// = 0.33x (the hash lands at ~0.04, inside the rail), and the closed-loop
+// spectral radius computed against the measured plant moves 0.9905 -> 0.9900.
+// The sample-to-sample sign alternation in the logs puts the hash near
+// Nyquist, where the EMA attenuates hardest.
+#define BALANCE_RATE_FILTER_ALPHA   0.2f
+
 static const motor_pins_t s_motor_x_pins = {
     .pwm_pin = MOTOR_X_PWM_PIN,
     .dir_pin = MOTOR_X_DIR_PIN,
@@ -224,13 +319,26 @@ static motor_t          s_motor;
 static balance_state_t  s_state = BALANCE_STATE_IDLE;
 static balance_fault_t  s_fault = BALANCE_FAULT_NONE;
 static float            s_omega_filtered;
+static float            s_rate_filtered;    // low-passed tilt rate for the gain
 static bool             s_dir_cw = true;
+static float            s_run_trim;         // engage-time trim, 0 while IDLE
 
 static SemaphoreHandle_t s_telemetry_mutex;
 static balance_telemetry_t s_telemetry;
 
 // Wheel speed from the counts accumulated since the last cycle. The count
 // is cleared every read so PCNT never approaches its +/-32767 wrap.
+//
+// NEGATED: the encoder counts opposite to the command convention (dir_cw=1,
+// i.e. a positive omega_cmd, produces negative counts - the old
+// characterization warning "commanded u must be signed to match or (u-w) is
+// nonsense", finally caught in closed loop). Every 2026-08-25 run shows
+// omega ramping AGAINST the command's sign. The tilt path survives it - the
+// direction and torque inversions cancel there, which is why the loop
+// balances at all - but the wheel-speed feedback enters the gain with the
+// wrong sign, and against the measured plant that flips the closed loop from
+// stable (max|z| = 0.9905) to slowly UNSTABLE (max|z| = 1.0115, ~0.5 s
+// doubling): the slow wandering oscillation that ended every run.
 static float balance_measure_omega(float dt_s)
 {
     int32_t delta = motor_get_pulses(&s_motor);
@@ -241,7 +349,7 @@ static float balance_measure_omega(float dt_s)
         return s_omega_filtered;
     }
 
-    float raw = ((float)delta / BALANCE_ENC_COUNTS_PER_REV) * 2.0f * (float)M_PI / dt_s;
+    float raw = -((float)delta / BALANCE_ENC_COUNTS_PER_REV) * 2.0f * (float)M_PI / dt_s;
     s_omega_filtered += BALANCE_OMEGA_FILTER_ALPHA * (raw - s_omega_filtered);
     return s_omega_filtered;
 }
@@ -289,6 +397,7 @@ static void balance_task_fn(void *arg)
     int     log_div = 0;
     float   capture_sum = 0.0f;
     float   still_rate  = 0.0f;    // low-passed |theta_dot|, see CAPTURE below
+    float   engage_ema  = 0.0f;    // low-passed theta over the engage window
     float   theta_gyro  = 0.0f;    // gyro-only reference angle, see below
     float   capture_min = 0.0f;
     float   capture_max = 0.0f;
@@ -317,9 +426,28 @@ static void balance_task_fn(void *arg)
     TickType_t next_wake = xTaskGetTickCount();
     const TickType_t period_ticks = pdMS_TO_TICKS(BALANCE_CONTROL_PERIOD_MS);
 
+#if BALANCE_AUTO_ARM
+    bool auto_arm_done = false;
+#endif
+
     while (1)
     {
         vTaskDelayUntil(&next_wake, period_ticks);
+
+#if BALANCE_AUTO_ARM
+        // One-shot: request BALANCE once the attitude is trustworthy. After
+        // this the operator owns the mode - an IDLE command stays IDLE.
+        if (!auto_arm_done && orientation_task_is_acquired())
+        {
+            auto_arm_done = true;
+            if (cube_mode_get() == CUBE_MODE_IDLE)
+            {
+                cube_mode_set(CUBE_MODE_BALANCE);
+                ESP_LOGW(TAG, "AUTO-ARM: BALANCE requested - stand the cube "
+                              "on its edge to engage.");
+            }
+        }
+#endif
 
         imu_telemetry_t imu;
         orientation_task_get_latest(&imu);
@@ -329,8 +457,12 @@ static void balance_task_fn(void *arg)
         last_us = now_us;
 
         const float theta_raw = BALANCE_ANGLE(imu.euler);
-        const float theta     = theta_raw - s_theta_offset - BALANCE_TRIM_RAD;
-        const float theta_dot = BALANCE_RATE(imu.angular_velocity_rads);
+        const float theta     = theta_raw - s_theta_offset - BALANCE_TRIM_RAD
+                              - s_run_trim;
+        const float theta_dot_raw = BALANCE_RATE(imu.angular_velocity_rads);
+        s_rate_filtered += BALANCE_RATE_FILTER_ALPHA *
+                           (theta_dot_raw - s_rate_filtered);
+        const float theta_dot = s_rate_filtered;
         const float omega     = balance_measure_omega(dt_s);
 
         // Independent orientation reference: integrate the gyro alone, zeroed
@@ -349,7 +481,9 @@ static void balance_task_fn(void *arg)
         // innocent and whatever ends the good runs is elsewhere.
         if (s_state == BALANCE_STATE_ACTIVE)
         {
-            theta_gyro += theta_dot * dt_s;
+            // The RAW rate on purpose: this reference exists to audit the
+            // fused angle, so it must not inherit the control-path filter.
+            theta_gyro += theta_dot_raw * dt_s;
         }
         else
         {
@@ -468,6 +602,14 @@ static void balance_task_fn(void *arg)
             // outnumber misses 4:1 - without letting a single sample veto it.
             if (fabsf(theta) < BALANCE_CAPTURE_RAD)
             {
+                // Track where the cube is actually resting while it earns the
+                // engage count - this becomes the run's regulation target.
+                // Seeded on the first hit so a stale value from a drained
+                // window never has to be averaged away.
+                engage_ema = (capture_count == 0)
+                             ? theta
+                             : engage_ema + BALANCE_ENGAGE_TRIM_ALPHA *
+                                            (theta - engage_ema);
                 capture_count++;
             }
             else
@@ -489,6 +631,17 @@ static void balance_task_fn(void *arg)
 
             if (capture_count >= BALANCE_CAPTURE_CYCLES)
             {
+                // From here on the loop regulates about where the cube was
+                // resting, not the stored point. Clamped to the engage window
+                // it was measured in, so a bad sample can never move the
+                // target further than the gate already allowed the cube to be.
+                s_run_trim = engage_ema;
+                if (s_run_trim >  BALANCE_CAPTURE_RAD) s_run_trim =  BALANCE_CAPTURE_RAD;
+                if (s_run_trim < -BALANCE_CAPTURE_RAD) s_run_trim = -BALANCE_CAPTURE_RAD;
+                ESP_LOGW(TAG, "Run trim %+.4f rad (%+.2f deg) from the engage window.",
+                         (double)s_run_trim,
+                         (double)(s_run_trim * 180.0f / (float)M_PI));
+
                 s_omega_filtered = 0.0f;
                 s_dir_cw = true;
                 capture_count = 0;
@@ -518,6 +671,7 @@ static void balance_task_fn(void *arg)
             {
                 balance_brake();
                 capture_count = 0;
+                s_run_trim = 0.0f;   // IDLE gates against the stored point
                 s_state = BALANCE_STATE_IDLE;
                 ESP_LOGW(TAG, "IDLE commanded - disarmed.");
                 break;
@@ -553,6 +707,7 @@ static void balance_task_fn(void *arg)
             {
                 balance_brake();
                 capture_count = 0;
+                s_run_trim = 0.0f;   // IDLE gates against the stored point
                 s_state = BALANCE_STATE_IDLE;
                 ESP_LOGW(TAG, "IDLE commanded - disarmed.");
                 break;
@@ -581,6 +736,15 @@ static void balance_task_fn(void *arg)
                     break;
                 }
             }
+
+#if BALANCE_UNLOAD_ENABLE
+            // Wheel unloading: a parked wheel speed is a read-out of the
+            // residual reference error (see BALANCE_UNLOAD_E_PER_OM above);
+            // bleed it into the trim so the wheel re-centres on zero.
+            s_run_trim -= omega * (BALANCE_UNLOAD_E_PER_OM / BALANCE_UNLOAD_TAU_S) * dt_s;
+            if (s_run_trim >  BALANCE_TRIM_MAX_RAD) s_run_trim =  BALANCE_TRIM_MAX_RAD;
+            if (s_run_trim < -BALANCE_TRIM_MAX_RAD) s_run_trim = -BALANCE_TRIM_MAX_RAD;
+#endif
 
             {
                 balance_command_t cmd =

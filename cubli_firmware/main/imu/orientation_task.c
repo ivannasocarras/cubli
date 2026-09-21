@@ -91,6 +91,9 @@ static SemaphoreHandle_t s_mutex;
 static quaternion_t      s_quaternion;    // Madgwick's running state
 static imu_telemetry_t   s_latest;        // published each loop
 
+// Single word written once by this task, read by anyone - no lock needed.
+static volatile bool     s_acquired;
+
 static void orientation_task_fn(void *arg)
 {
     int64_t last_us = esp_timer_get_time();
@@ -111,6 +114,7 @@ static void orientation_task_fn(void *arg)
         {
             madgwick_set_beta(MADGWICK_BETA);
             acquired = true;
+            s_acquired = true;
             ESP_LOGI(TAG, "Orientation acquired - beta %.3f -> %.3f (trusting the gyro).",
                      (double)MADGWICK_BETA_ACQUIRE, (double)MADGWICK_BETA);
         }
@@ -231,4 +235,9 @@ void orientation_task_get_latest(imu_telemetry_t *out)
     xSemaphoreTake(s_mutex, portMAX_DELAY);
     *out = s_latest;
     xSemaphoreGive(s_mutex);
+}
+
+bool orientation_task_is_acquired(void)
+{
+    return s_acquired;
 }

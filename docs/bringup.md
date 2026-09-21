@@ -348,8 +348,14 @@ drops to idle regardless of send success.
 |---|---|---|---|
 | `m` | Total mass | Kitchen scale | `edge_balance_model.m`, `jumpup_feasibility.m` |
 | `l` | Pivot edge → CoM | Balance on an edge; or `s/√2` for a symmetric cube | both |
+        perpendicular distance from the pivot edge to the centre of mass
 | `I₁` | Body inertia about the pivot edge | CAD, or pendulum swing period | both |
 | `I₂` | Wheel spin inertia | Geometry (`½mr²` for a disc), or spin-down | both + `fit_motor_characterization` |
+
+total mass
+perpendicular distance from the edge were going to balance to the centre of mass 
+body inertia same edge
+wheel spin inertia
 
 `I₂` is the one to get right: every torque number scales linearly with it, and
 `ω_needed` for the jump-up scales as `1/I₂`. Time constants do **not** depend
