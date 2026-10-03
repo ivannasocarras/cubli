@@ -82,11 +82,17 @@ a21_edge_fitted = 68.4;   % 1/s^2
 fs = 200;           % control loop rate [Hz] (match orientation_task)
 Ts = 1/fs;
 
-% Per-axis motor parameters: Y measured ~22% slower than X/Z and that is still
-% unresolved. Balancing on an EDGE used wheel X alone so it never mattered;
-% here all three wheels act through one gain matrix, so a mismatch shows up as
-% a persistent tilt the controller cannot explain. Set these once Y is either
-% fixed or separately characterized. 1.0 = identical to the fitted T/w_max.
+% Per-axis motor parameters. All three wheels act through one gain matrix, so
+% a mismatch would show up as a persistent tilt the controller cannot explain.
+% 3-axis characterization 2026-09-21 (cubli_firmware/motor_char_3axis.log):
+%   X: w = 3.421*effort - 2.1   w_max 314.2   T 0.550 s
+%   Y: w = 3.384*effort - 1.8   w_max 314.2   T 0.575 s
+%   Z: w = 3.400*effort - 1.7   w_max 314.2   T 0.580 s
+% Slopes within 1.1%, w_max identical, T within 1 sd of each other (sd ~0.036).
+% The original Y motor was intrinsically ~20% weak (the deficit followed the
+% motor across harnesses) and was replaced 2026-08-18; this run confirms the
+% replacement holds. So the wheels really are identical and 1.0 is measured,
+% not assumed.
 wheel_scale = [1.0, 1.0, 1.0];   % [X Y Z] relative speed capability
 
 %% ================= GEOMETRY =================

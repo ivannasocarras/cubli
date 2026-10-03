@@ -26,6 +26,7 @@ const char *cube_mode_name(cube_mode_t mode)
     {
     case CUBE_MODE_IDLE:    return "IDLE";
     case CUBE_MODE_BALANCE: return "BALANCE";
+    case CUBE_MODE_CORNER:  return "CORNER";
     }
     return "?";
 }
@@ -81,6 +82,11 @@ bool cube_mode_apply_command(const char *text, int len)
     if (strcmp(arg, "BALANCE") == 0)
     {
         cube_mode_set(CUBE_MODE_BALANCE);
+        return true;
+    }
+    if (strcmp(arg, "CORNER") == 0)
+    {
+        cube_mode_set(CUBE_MODE_CORNER);
         return true;
     }
 

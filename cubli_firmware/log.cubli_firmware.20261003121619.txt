@@ -1,0 +1,358 @@
+[0;32mI (5449) IMU_CAL: Gyroscope calibration complete.[0m
+[0;32mI (5449) IMU_CAL: Gyro bias counts: X=35.690 Y=7.820 Z=-4.730[0m
+[0;33mW (5449) CUBLI_MAIN: Mode: CORNER_BALANCE - vertex balancing on three wheels.[0m
+[0;32mI (5457) BALANCE_STORAGE: Corner reference loaded from flash (-0.5952, 0.6069, 0.5267).[0m
+[0;32mI (5462) CORNER: IDLE - hold the cube on its corner near balance to engage.[0m
+[0;32mI (5469) CORNER:   reference up = (-0.5952 +0.6069 +0.5267), wheel signs +1 +1 +1[0m
+QCSV,t_s,state,th1,th2,r1,r2,w1,w2,w3,u1,u2,u3,tilt,trim1,trim2
+[0;33mW (5484) CUBLI_MAIN: BLE and WiFi left off in this mode (rail headroom, clean console).[0m
+[0;32mI (7467) CORNER: IDLE (mode=IDLE, motors disarmed)  tilt=49.87 deg[0m
+[0;32mI (9472) CORNER: IDLE (mode=IDLE, motors disarmed)  tilt=49.70 deg[0m
+[0;32mI (11453) ORIENTATION_TASK: Orientation acquired - beta 0.500 -> 0.010 (trusting the gyro).[0m
+[0;33mW (11457) CUBE_MODE: Mode -> CORNER[0m
+[0;33mW (11457) CORNER: AUTO-ARM: CORNER requested - hold the cube on its corner near balance to engage.[0m
+[0;32mI (11462) CORNER: IDLE  tilt=49.40 deg (th1 +49.28, th2 -3.51)  engage 0/40 (window 1.20 deg)  pose=FACE (0.04 0.06 1.00)[0m
+[0;33mW (11473) CORNER:   not on a corner: each of those three should be ~0.58. On an edge one of them is ~0, on a face one is ~1. Stand it up on a single corner.[0m
+[0;32mI (11967) CORNER: IDLE  tilt=8.61 deg (th1 +8.53, th2 -1.18)  engage 0/40 (window 1.20 deg)  pose=between (0.52 0.47 0.71)[0m
+[0;33mW (11968) CORNER:   on a corner but 8.6 deg from the balance point - hold it closer to upright, or hold still for 1 s to re-measure the point here.[0m
+[0;32mI (12472) CORNER: IDLE  tilt=0.72 deg (th1 +0.70, th2 +0.16)  engage 21/40 (window 1.20 deg)  pose=CORNER (0.60 0.52 0.60)[0m
+[0;33mW (12567) CORNER: Engaging at the stored balance point; held +0.85 +0.10 deg from it.[0m
+[0;33mW (12567) MOTOR: Motors ARMED.[0m
+[0;33mW (12568) CORNER: ACTIVE - closed loop engaged on all three wheels.[0m
+QCSV,7.149,2,0.01411,0.00187,-0.0880,0.0569,10.24,-7.69,0.00,133.07,16.69,-150.01,0.01408,-0.00018,-0.00001
+QCSV,7.199,2,0.00893,0.00413,-0.1034,0.0300,20.15,-8.89,-12.97,46.67,108.07,-154.58,0.00937,-0.00046,-0.00020
+QCSV,7.249,2,0.00894,0.00393,-0.0241,-0.0112,28.09,-2.89,-23.78,158.84,-68.75,-90.22,0.00894,-0.00070,-0.00055
+QCSV,7.299,2,0.00650,0.00446,-0.0474,-0.0058,38.91,-3.15,-32.82,113.92,15.55,-129.74,0.00655,-0.00102,-0.00096
+QCSV,7.349,2,0.00426,0.00460,-0.0561,-0.0129,44.78,-0.97,-42.26,73.65,61.84,-135.63,0.00436,-0.00134,-0.00145
+QCSV,7.399,2,0.00294,0.00553,-0.0204,-0.0098,51.27,4.43,-52.17,142.09,36.50,-178.92,0.00383,-0.00160,-0.00202
+QCSV,7.449,2,0.00209,0.00508,-0.0195,-0.0364,59.95,10.51,-65.80,117.42,27.19,-145.06,0.00246,-0.00183,-0.00270
+QCSV,7.499,2,0.00304,0.00623,-0.0055,-0.0080,67.26,12.35,-75.96,210.45,32.11,-242.90,0.00304,-0.00208,-0.00343
+QCSV,7.549,2,0.00342,0.00632,-0.0059,-0.0160,80.15,10.68,-89.75,235.79,18.37,-254.26,0.00238,-0.00242,-0.00425
+QCSV,7.599,2,0.00315,0.00678,-0.0291,-0.0056,94.61,11.27,-102.06,232.54,77.58,-310.48,0.00175,-0.00283,-0.00515
+QCSV,7.649,2,0.00536,0.00756,0.0373,-0.0142,107.23,14.74,-118.51,314.00,-67.98,-314.00,0.00262,-0.00326,-0.00617
+QCSV,7.699,2,0.00643,0.00772,0.0106,-0.0101,119.84,10.74,-132.25,314.00,-33.81,-314.00,0.00274,-0.00381,-0.00725
+QCSV,7.749,2,0.00866,0.00806,0.0427,-0.0172,134.15,5.20,-145.22,314.00,-135.90,-314.00,0.00427,-0.00446,-0.00836
+QCSV,7.799,2,0.01121,0.00934,0.0484,-0.0056,148.02,-4.94,-155.87,314.00,-175.26,-314.00,0.00607,-0.00522,-0.00945
+QCSV,7.849,2,0.01283,0.00962,0.0101,-0.0226,158.05,-18.58,-167.16,314.00,-161.87,-314.00,0.00687,-0.00609,-0.01049
+QCSV,7.899,2,0.01399,0.01061,0.0115,-0.0040,168.30,-29.64,-176.74,314.00,-168.68,-314.00,0.00710,-0.00704,-0.01148
+QCSV,7.949,2,0.01887,0.00912,0.1107,-0.0556,179.46,-44.58,-186.64,314.00,-314.00,-314.00,0.01137,-0.00806,-0.01240
+QCSV,7.999,2,0.02151,0.01074,0.0029,0.0390,186.51,-63.09,-192.75,314.00,-259.24,-314.00,0.01264,-0.00921,-0.01318
+QCSV,8.049,2,0.02532,0.01458,0.0952,0.0023,196.10,-72.72,-200.25,314.00,-314.00,-314.00,0.01508,-0.01038,-0.01392
+QCSV,8.099,2,0.02655,0.02238,-0.0193,0.0886,202.13,-86.82,-207.74,314.00,-176.59,-314.00,0.01702,-0.01157,-0.01460
+QCSV,8.149,2,0.02475,0.02274,-0.0181,0.0234,211.05,-94.21,-213.35,314.00,-230.50,-314.00,0.01431,-0.01271,-0.01525
+QCSV,8.199,2,0.02684,0.02615,0.0145,0.0325,217.52,-105.58,-221.12,314.00,-295.58,-314.00,0.01671,-0.01384,-0.01585
+QCSV,8.249,2,0.02428,0.03884,-0.0948,0.2644,223.74,-114.10,-228.48,314.00,269.32,-314.00,0.02438,-0.01491,-0.01644
+QCSV,8.299,2,0.03517,0.05183,0.2546,0.2650,228.09,-103.52,-232.59,314.00,-314.00,-314.00,0.03989,-0.01574,-0.01710
+QCSV,8.349,2,0.04789,0.07168,0.2341,0.4019,234.85,-116.24,-240.05,314.00,-246.82,-314.00,0.06250,-0.01660,-0.01769
+QCSV,8.399,2,0.05824,0.09331,0.1797,0.5362,240.43,-129.51,-243.85,314.00,1.36,-314.00,0.08554,-0.01750,-0.01819
+QCSV,8.449,2,0.06095,0.12570,0.2717,0.7852,244.41,-117.13,-248.14,314.00,314.00,-314.00,0.11523,-0.01810,-0.01882
+QCSV,8.499,2,0.10078,0.16078,0.6828,0.6455,250.00,-108.85,-252.45,314.00,-314.00,-314.00,0.16357,-0.01847,-0.01952
+[0;33mW (13992) MOTOR: Motors DISARMED (interlock engaged).[0m
+[1;31mE (13992) CORNER: FAULT: tilt past cutoff - wheels braked, reset to clear.[0m
+[0;32mI (15453) ORIENTATION_TASK: gyro bias -0.0015 -0.0019 0.0011 rad/s (0.062 deg/s on z) | gate: gyro 1.1132/0.12 accel 1.196/1.00 still 0/100[0m
+[1;31mE (15477) CORNER: FAULT - put the cube down flat and still for 2 s to clear (or reset the board).[0m
+[1;31mE (18482) CORNER: FAULT - put the cube down flat and still for 2 s to clear (or reset the board).[0m
+[0;33mW (20347) CORNER: Fault cleared (cube put down) - stand it on the corner to try again. No reset needed.[0m
+[0;32mI (20352) CORNER: IDLE  tilt=49.15 deg (th1 +49.04, th2 -3.24)  engage 0/40 (window 1.20 deg)  pose=FACE (0.05 0.06 1.00)[0m
+[0;33mW (20356) CORNER:   not on a corner: each of those three should be ~0.58. On an edge one of them is ~0, on a face one is ~1. Stand it up on a single corner.[0m
+[0;32mI (20857) CORNER: IDLE  tilt=49.38 deg (th1 +49.28, th2 -3.19)  engage 0/40 (window 1.20 deg)  pose=FACE (0.04 0.06 1.00)[0m
+[0;33mW (20858) CORNER:   not on a corner: each of those three should be ~0.58. On an edge one of them is ~0, on a face one is ~1. Stand it up on a single corner.[0m
+[0;32mI (21362) CORNER: IDLE  tilt=49.68 deg (th1 +49.57, th2 -3.24)  engage 0/40 (window 1.20 deg)  pose=FACE (0.04 0.06 1.00)[0m
+[0;33mW (21363) CORNER:   not on a corner: each of those three should be ~0.58. On an edge one of them is ~0, on a face one is ~1. Stand it up on a single corner.[0m
+[0;32mI (21867) CORNER: IDLE  tilt=49.66 deg (th1 +49.55, th2 -3.29)  engage 0/40 (window 1.20 deg)  pose=FACE (0.04 0.06 1.00)[0m
+[0;33mW (21868) CORNER:   not on a corner: each of those three should be ~0.58. On an edge one of them is ~0, on a face one is ~1. Stand it up on a single corner.[0m
+[0;32mI (22372) CORNER: IDLE  tilt=40.43 deg (th1 +40.22, th2 -4.12)  engage 0/40 (window 1.20 deg)  pose=FACE (0.15 0.18 0.97)[0m
+[0;33mW (22373) CORNER:   not on a corner: each of those three should be ~0.58. On an edge one of them is ~0, on a face one is ~1. Stand it up on a single corner.[0m
+[0;32mI (22877) CORNER: IDLE  tilt=3.44 deg (th1 +2.47, th2 -2.39)  engage 0/40 (window 1.20 deg)  pose=CORNER (0.56 0.54 0.63)[0m
+[0;33mW (22878) CORNER:   on a corner but 3.4 deg from the balance point - hold it closer to upright, or hold still for 1 s to re-measure the point here.[0m
+[0;32mI (23382) CORNER: IDLE  tilt=1.92 deg (th1 +0.65, th2 -1.80)  engage 0/40 (window 1.20 deg)  pose=CORNER (0.58 0.54 0.60)[0m
+[0;32mI (23887) CORNER: IDLE  tilt=2.04 deg (th1 -1.53, th2 -1.35)  engage 0/40 (window 1.20 deg)  pose=CORNER (0.60 0.56 0.57)[0m
+[0;32mI (24392) CORNER: IDLE  tilt=2.08 deg (th1 -1.84, th2 -0.97)  engage 0/40 (window 1.20 deg)  pose=CORNER (0.61 0.55 0.57)[0m
+[0;32mI (24897) CORNER: IDLE  tilt=2.40 deg (th1 -2.31, th2 -0.66)  engage 0/40 (window 1.20 deg)  pose=CORNER (0.62 0.55 0.56)[0m
+[0;32mI (25402) CORNER: IDLE  tilt=2.28 deg (th1 -2.24, th2 -0.44)  engage 0/40 (window 1.20 deg)  pose=CORNER (0.62 0.55 0.56)[0m
+[0;32mI (25456) ORIENTATION_TASK: gyro bias -0.0012 -0.0032 0.0020 rad/s (0.113 deg/s on z) | gate: gyro 0.0820/0.12 accel 1.025/1.00 still 284/100[0m
+[0;32mI (25902) CORNER: IDLE  tilt=3.50 deg (th1 -3.50, th2 +0.02)  engage 0/40 (window 1.20 deg)  pose=CORNER (0.63 0.55 0.55)[0m
+[0;33mW (25903) CORNER:   on a corner but 3.5 deg from the balance point - hold it closer to upright, or hold still for 1 s to re-measure the point here.[0m
+[0;32mI (26407) CORNER: IDLE  tilt=3.44 deg (th1 -3.44, th2 +0.07)  engage 0/40 (window 1.20 deg)  pose=CORNER (0.63 0.55 0.55)[0m
+[0;33mW (26408) CORNER:   on a corner but 3.4 deg from the balance point - hold it closer to upright, or hold still for 1 s to re-measure the point here.[0m
+[0;32mI (26912) CORNER: IDLE  tilt=2.78 deg (th1 -2.78, th2 +0.01)  engage 0/40 (window 1.20 deg)  pose=CORNER (0.63 0.55 0.56)[0m
+[0;32mI (27417) CORNER: IDLE  tilt=1.27 deg (th1 -1.26, th2 -0.11)  engage 0/40 (window 1.20 deg)  pose=CORNER (0.61 0.54 0.58)[0m
+[0;32mI (27922) CORNER: IDLE  tilt=1.22 deg (th1 -1.20, th2 -0.21)  engage 0/40 (window 1.20 deg)  pose=CORNER (0.61 0.54 0.58)[0m
+[0;33mW (28132) CORNER: Engaging at the stored balance point; held -1.12 -0.26 deg from it.[0m
+[0;33mW (28132) MOTOR: Motors ARMED.[0m
+[0;33mW (28133) CORNER: ACTIVE - closed loop engaged on all three wheels.[0m
+QCSV,22.689,2,-0.02015,-0.00461,0.0032,0.0083,-1.32,1.88,1.88,-310.05,250.22,59.60,0.02064,0.00005,0.00001
+QCSV,22.739,2,-0.01553,-0.00423,0.1107,0.0057,-16.84,14.89,5.93,-84.78,18.38,66.02,0.01573,0.00040,0.00011
+QCSV,22.789,2,-0.01512,-0.00424,0.0130,0.0086,-29.15,21.05,12.62,-277.17,203.36,73.39,0.01486,0.00086,0.00028
+QCSV,22.839,2,-0.01584,-0.00443,0.0047,-0.0055,-46.21,35.30,17.99,-314.00,239.51,114.99,0.01489,0.00156,0.00051
+QCSV,22.889,2,-0.01563,-0.00317,-0.0100,0.0193,-64.80,52.28,23.95,-314.00,314.00,52.25,0.01345,0.00250,0.00078
+QCSV,22.939,2,-0.01239,-0.00144,-0.0196,0.0205,-71.51,58.20,23.13,-314.00,314.00,21.20,0.00908,0.00341,0.00098
+QCSV,22.989,2,-0.01112,-0.00281,0.0455,-0.0267,-85.18,71.67,25.61,-308.24,162.27,144.83,0.00699,0.00443,0.00119
+QCSV,23.039,2,-0.00929,-0.00364,0.0555,0.0244,-98.66,76.05,38.57,-248.82,171.21,76.10,0.00448,0.00545,0.00155
+QCSV,23.089,2,-0.00572,-0.00309,0.1030,0.0188,-111.20,80.37,44.07,-138.42,44.98,92.18,0.00134,0.00646,0.00197
+QCSV,23.139,2,-0.00316,-0.00446,0.1058,-0.0008,-117.82,81.19,53.03,-144.74,-27.75,170.93,0.00460,0.00735,0.00244
+QCSV,23.189,2,-0.00195,-0.00284,0.0503,0.0098,-125.02,81.51,59.20,-217.66,80.18,135.99,0.00612,0.00815,0.00293
+QCSV,23.239,2,0.00125,-0.00285,0.0741,0.0290,-130.89,81.75,65.35,-122.69,12.61,108.55,0.01003,0.00883,0.00343
+QCSV,23.289,2,0.00492,-0.00034,0.1031,0.0610,-129.92,77.70,66.25,37.96,-44.25,4.96,0.01464,0.00934,0.00389
+QCSV,23.339,2,0.00965,-0.00015,0.1002,0.0361,-124.84,68.60,68.43,86.51,-146.99,59.33,0.01959,0.00952,0.00427
+QCSV,23.389,2,0.01465,0.00365,0.1134,0.0627,-110.79,52.99,67.29,269.75,-212.76,-57.89,0.02537,0.00933,0.00454
+QCSV,23.439,2,0.01256,0.00350,-0.0422,-0.0314,-95.78,42.23,58.06,-103.66,-21.11,124.34,0.02291,0.00883,0.00460
+QCSV,23.489,2,0.01609,0.00814,0.0609,0.0855,-89.59,32.74,58.42,304.56,-114.32,-190.39,0.02752,0.00822,0.00462
+QCSV,23.539,2,0.01649,0.01036,0.0086,0.0062,-71.55,23.05,41.82,194.97,-104.42,-89.92,0.02813,0.00737,0.00434
+QCSV,23.589,2,0.01674,0.00804,-0.0104,-0.0449,-56.22,10.17,37.59,125.34,-170.72,46.17,0.02616,0.00636,0.00400
+QCSV,23.639,2,0.01581,0.01070,-0.0332,0.0104,-39.84,-3.49,33.85,184.50,-65.01,-118.59,0.02560,0.00525,0.00365
+QCSV,23.689,2,0.01610,0.01081,-0.0248,-0.0187,-22.06,-13.07,24.17,211.92,-132.21,-78.67,0.02465,0.00404,0.00318
+QCSV,23.739,2,0.01316,0.01196,-0.0408,-0.0043,-5.61,-19.33,12.88,200.63,-49.88,-149.60,0.02177,0.00284,0.00263
+QCSV,23.789,2,0.01391,0.01180,-0.0097,-0.0467,11.27,-26.13,-0.22,258.79,-173.40,-83.96,0.02090,0.00163,0.00197
+QCSV,23.839,2,0.01008,0.01165,-0.1342,-0.0650,29.18,-34.83,-13.09,0.62,68.43,-67.27,0.01672,0.00034,0.00124
+QCSV,23.889,2,0.01037,0.01368,-0.0067,0.0419,39.59,-36.27,-22.46,314.00,-39.88,-314.00,0.01720,-0.00084,0.00047
+QCSV,23.939,2,0.01456,0.01890,0.0928,0.0746,56.62,-38.47,-38.20,314.00,-205.23,-314.00,0.02243,-0.00203,-0.00048
+QCSV,23.989,2,0.02015,0.03095,0.1332,0.2619,73.88,-47.99,-56.96,314.00,-75.83,-314.00,0.03403,-0.00329,-0.00158
+QCSV,24.039,2,0.03053,0.04910,0.2079,0.2972,91.48,-53.86,-73.36,314.00,-180.83,-314.00,0.05327,-0.00456,-0.00279
+QCSV,24.089,2,0.03949,0.07298,0.2265,0.4384,107.88,-59.76,-89.96,314.00,-7.80,-314.00,0.07687,-0.00583,-0.00406
+QCSV,24.139,2,0.05362,0.10502,0.3195,0.6491,121.92,-60.31,-107.10,314.00,106.40,-314.00,0.11014,-0.00705,-0.00539
+QCSV,24.189,2,0.07646,0.15160,0.5025,0.9153,135.28,-52.99,-119.84,314.00,119.91,-314.00,0.16029,-0.00811,-0.00681
+[0;33mW (29667) MOTOR: Motors DISARMED (interlock engaged).[0m
+[1;31mE (29667) CORNER: FAULT: tilt past cutoff - wheels braked, reset to clear.[0m
+[1;31mE (30927) CORNER: FAULT - put the cube down flat and still for 2 s to clear (or reset the board).[0m
+[1;31mE (33932) CORNER: FAULT - put the cube down flat and still for 2 s to clear (or reset the board).[0m
+[0;32mI (35458) ORIENTATION_TASK: gyro bias -0.0018 -0.0024 -0.0002 rad/s (-0.011 deg/s on z) | gate: gyro 0.3238/0.12 accel 1.064/1.00 still 0/100[0m
+[1;31mE (36937) CORNER: FAULT - put the cube down flat and still for 2 s to clear (or reset the board).[0m
+[0;33mW (39522) CORNER: Fault cleared (cube put down) - stand it on the corner to try again. No reset needed.[0m
+[0;32mI (39527) CORNER: IDLE  tilt=50.74 deg (th1 +50.59, th2 -3.83)  engage 0/40 (window 1.20 deg)  pose=FACE (0.02 0.05 1.00)[0m
+[0;33mW (39531) CORNER:   not on a corner: each of those three should be ~0.58. On an edge one of them is ~0, on a face one is ~1. Stand it up on a single corner.[0m
+[0;32mI (40032) CORNER: IDLE  tilt=50.84 deg (th1 +50.71, th2 -3.62)  engage 0/40 (window 1.20 deg)  pose=FACE (0.02 0.05 1.00)[0m
+[0;33mW (40033) CORNER:   not on a corner: each of those three should be ~0.58. On an edge one of them is ~0, on a face one is ~1. Stand it up on a single corner.[0m
+[0;32mI (40537) CORNER: IDLE  tilt=50.72 deg (th1 +50.60, th2 -3.53)  engage 0/40 (window 1.20 deg)  pose=FACE (0.02 0.05 1.00)[0m
+[0;33mW (40538) CORNER:   not on a corner: each of those three should be ~0.58. On an edge one of them is ~0, on a face one is ~1. Stand it up on a single corner.[0m
+[0;32mI (41042) CORNER: IDLE  tilt=50.75 deg (th1 +50.63, th2 -3.41)  engage 0/40 (window 1.20 deg)  pose=FACE (0.02 0.05 1.00)[0m
+[0;33mW (41043) CORNER:   not on a corner: each of those three should be ~0.58. On an edge one of them is ~0, on a face one is ~1. Stand it up on a single corner.[0m
+[0;32mI (41547) CORNER: IDLE  tilt=50.73 deg (th1 +50.62, th2 -3.35)  engage 0/40 (window 1.20 deg)  pose=FACE (0.02 0.05 1.00)[0m
+[0;33mW (41548) CORNER:   not on a corner: each of those three should be ~0.58. On an edge one of them is ~0, on a face one is ~1. Stand it up on a single corner.[0m
+[0;32mI (42052) CORNER: IDLE  tilt=50.68 deg (th1 +50.59, th2 -3.13)  engage 0/40 (window 1.20 deg)  pose=FACE (0.03 0.04 1.00)[0m
+[0;33mW (42053) CORNER:   not on a corner: each of those three should be ~0.58. On an edge one of them is ~0, on a face one is ~1. Stand it up on a single corner.[0m
+[0;32mI (42557) CORNER: IDLE  tilt=51.17 deg (th1 +51.14, th2 -1.61)  engage 0/40 (window 1.20 deg)  pose=FACE (0.04 0.02 1.00)[0m
+[0;33mW (42558) CORNER:   not on a corner: each of those three should be ~0.58. On an edge one of them is ~0, on a face one is ~1. Stand it up on a single corner.[0m
+[0;32mI (43062) CORNER: IDLE  tilt=51.71 deg (th1 +51.70, th2 -0.88)  engage 0/40 (window 1.20 deg)  pose=FACE (0.04 0.01 1.00)[0m
+[0;33mW (43063) CORNER:   not on a corner: each of those three should be ~0.58. On an edge one of them is ~0, on a face one is ~1. Stand it up on a single corner.[0m
+[0;32mI (43567) CORNER: IDLE  tilt=51.43 deg (th1 +51.41, th2 -1.62)  engage 0/40 (window 1.20 deg)  pose=FACE (0.03 0.02 1.00)[0m
+[0;33mW (43568) CORNER:   not on a corner: each of those three should be ~0.58. On an edge one of them is ~0, on a face one is ~1. Stand it up on a single corner.[0m
+[0;32mI (44072) CORNER: IDLE  tilt=19.77 deg (th1 +19.14, th2 -4.98)  engage 0/40 (window 1.20 deg)  pose=between (0.38 0.42 0.83)[0m
+[0;33mW (44073) CORNER:   not on a corner: each of those three should be ~0.58. On an edge one of them is ~0, on a face one is ~1. Stand it up on a single corner.[0m
+[0;32mI (44572) CORNER: IDLE  tilt=6.15 deg (th1 +1.81, th2 -5.88)  engage 0/40 (window 1.20 deg)  pose=CORNER (0.52 0.59 0.62)[0m
+[0;33mW (44573) CORNER:   on a corner but 6.2 deg from the balance point - hold it closer to upright, or hold still for 1 s to re-measure the point here.[0m
+[0;32mI (45077) CORNER: IDLE  tilt=4.06 deg (th1 -2.34, th2 -3.31)  engage 0/40 (window 1.20 deg)  pose=CORNER (0.58 0.59 0.56)[0m
+[0;33mW (45078) CORNER:   on a corner but 4.1 deg from the balance point - hold it closer to upright, or hold still for 1 s to re-measure the point here.[0m
+[0;32mI (45461) ORIENTATION_TASK: gyro bias -0.0031 -0.0025 0.0011 rad/s (0.062 deg/s on z) | gate: gyro 0.2872/0.12 accel 1.035/1.00 still 0/100[0m
+[0;32mI (45582) CORNER: IDLE  tilt=4.51 deg (th1 -4.03, th2 -2.04)  engage 0/40 (window 1.20 deg)  pose=CORNER (0.61 0.58 0.54)[0m
+[0;33mW (45583) CORNER:   on a corner but 4.5 deg from the balance point - hold it closer to upright, or hold still for 1 s to re-measure the point here.[0m
+[0;32mI (46087) CORNER: IDLE  tilt=5.15 deg (th1 -4.80, th2 -1.85)  engage 0/40 (window 1.20 deg)  pose=CORNER (0.62 0.58 0.53)[0m
+[0;33mW (46088) CORNER:   on a corner but 5.1 deg from the balance point - hold it closer to upright, or hold still for 1 s to re-measure the point here.[0m
+[0;32mI (46592) CORNER: IDLE  tilt=6.00 deg (th1 -5.62, th2 -2.12)  engage 0/40 (window 1.20 deg)  pose=CORNER (0.62 0.59 0.51)[0m
+[0;33mW (46593) CORNER:   on a corner but 6.0 deg from the balance point - hold it closer to upright, or hold still for 1 s to re-measure the point here.[0m
+[0;32mI (47097) CORNER: IDLE  tilt=5.38 deg (th1 -5.10, th2 -1.71)  engage 0/40 (window 1.20 deg)  pose=CORNER (0.62 0.58 0.52)[0m
+[0;33mW (47098) CORNER:   on a corner but 5.4 deg from the balance point - hold it closer to upright, or hold still for 1 s to re-measure the point here.[0m
+[0;32mI (47602) CORNER: IDLE  tilt=2.37 deg (th1 -2.31, th2 +0.52)  engage 0/40 (window 1.20 deg)  pose=CORNER (0.63 0.54 0.56)[0m
+[0;32mI (48107) CORNER: IDLE  tilt=2.46 deg (th1 -2.00, th2 -1.44)  engage 0/40 (window 1.20 deg)  pose=CORNER (0.60 0.56 0.57)[0m
+[0;32mI (48612) CORNER: IDLE  tilt=2.01 deg (th1 -0.80, th2 -1.84)  engage 0/40 (window 1.20 deg)  pose=CORNER (0.59 0.56 0.58)[0m
+[0;32mI (49117) CORNER: IDLE  tilt=1.95 deg (th1 -0.09, th2 -1.95)  engage 0/40 (window 1.20 deg)  pose=CORNER (0.58 0.55 0.59)[0m
+[0;32mI (49622) CORNER: IDLE  tilt=1.64 deg (th1 +0.36, th2 -1.60)  engage 0/40 (window 1.20 deg)  pose=CORNER (0.59 0.54 0.60)[0m
+[0;32mI (50127) CORNER: IDLE  tilt=1.53 deg (th1 +0.84, th2 -1.28)  engage 0/40 (window 1.20 deg)  pose=CORNER (0.59 0.54 0.61)[0m
+[0;32mI (50632) CORNER: IDLE  tilt=2.28 deg (th1 +1.61, th2 -1.62)  engage 0/40 (window 1.20 deg)  pose=CORNER (0.58 0.54 0.62)[0m
+[0;32mI (51137) CORNER: IDLE  tilt=2.88 deg (th1 +1.99, th2 -2.07)  engage 0/40 (window 1.20 deg)  pose=CORNER (0.57 0.54 0.62)[0m
+[0;32mI (51642) CORNER: IDLE  tilt=3.19 deg (th1 +2.13, th2 -2.38)  engage 0/40 (window 1.20 deg)  pose=CORNER (0.56 0.54 0.63)[0m
+[0;33mW (51643) CORNER:   on a corner but 3.2 deg from the balance point - hold it closer to upright, or hold still for 1 s to re-measure the point here.[0m
+[0;32mI (52147) CORNER: IDLE  tilt=2.76 deg (th1 +2.10, th2 -1.80)  engage 0/40 (window 1.20 deg)  pose=CORNER (0.57 0.53 0.62)[0m
+[0;32mI (52652) CORNER: IDLE  tilt=3.04 deg (th1 +2.26, th2 -2.03)  engage 0/40 (window 1.20 deg)  pose=CORNER (0.57 0.54 0.63)[0m
+[0;33mW (52653) CORNER:   on a corner but 3.0 deg from the balance point - hold it closer to upright, or hold still for 1 s to re-measure the point here.[0m
+[0;32mI (53157) CORNER: IDLE  tilt=3.31 deg (th1 +2.79, th2 -1.78)  engage 0/40 (window 1.20 deg)  pose=CORNER (0.56 0.53 0.63)[0m
+[0;33mW (53158) CORNER:   on a corner but 3.3 deg from the balance point - hold it closer to upright, or hold still for 1 s to re-measure the point here.[0m
+[0;32mI (53662) CORNER: IDLE  tilt=3.49 deg (th1 +2.99, th2 -1.80)  engage 0/40 (window 1.20 deg)  pose=CORNER (0.56 0.53 0.64)[0m
+[0;33mW (53663) CORNER:   on a corner but 3.5 deg from the balance point - hold it closer to upright, or hold still for 1 s to re-measure the point here.[0m
+[0;32mI (54167) CORNER: IDLE  tilt=3.45 deg (th1 +2.92, th2 -1.84)  engage 0/40 (window 1.20 deg)  pose=CORNER (0.56 0.53 0.64)[0m
+[0;33mW (54168) CORNER:   on a corner but 3.5 deg from the balance point - hold it closer to upright, or hold still for 1 s to re-measure the point here.[0m
+[0;32mI (54672) CORNER: IDLE  tilt=2.08 deg (th1 +0.90, th2 -1.88)  engage 0/40 (window 1.20 deg)  pose=CORNER (0.58 0.54 0.61)[0m
+[0;32mI (55177) CORNER: IDLE  tilt=2.17 deg (th1 -0.20, th2 -2.16)  engage 0/40 (window 1.20 deg)  pose=CORNER (0.58 0.56 0.59)[0m
+[0;32mI (55466) ORIENTATION_TASK: gyro bias -0.0038 -0.0018 -0.0012 rad/s (-0.070 deg/s on z) | gate: gyro 0.0827/0.12 accel 1.029/1.00 still 105/100[0m
+[0;32mI (55677) CORNER: IDLE  tilt=1.30 deg (th1 -0.01, th2 -1.30)  engage 0/40 (window 1.20 deg)  pose=CORNER (0.59 0.54 0.60)[0m
+[0;33mW (55902) CORNER: Engaging at the stored balance point; held -0.03 -0.70 deg from it.[0m
+[0;33mW (55902) MOTOR: Motors ARMED.[0m
+[0;33mW (55902) CORNER: ACTIVE - closed loop engaged on all three wheels.[0m
+QCSV,50.474,2,-0.00135,-0.00706,-0.0010,0.0148,-3.66,0.00,3.19,-69.70,-20.74,90.48,0.00715,0.00002,0.00005
+QCSV,50.524,2,-0.00125,-0.00610,0.0037,0.0293,-8.49,-1.54,12.21,-48.95,-12.75,61.49,0.00603,0.00008,0.00021
+QCSV,50.574,2,-0.00149,-0.00658,-0.0122,-0.0024,-14.18,-3.64,19.24,-128.69,-21.46,150.01,0.00631,0.00014,0.00044
+QCSV,50.624,2,-0.00184,-0.00449,0.0079,0.0384,-20.61,-2.89,24.67,-51.12,8.30,42.72,0.00409,0.00027,0.00075
+QCSV,50.674,2,-0.00282,-0.00423,-0.0109,0.0174,-27.25,-0.08,30.29,-133.45,40.58,92.59,0.00400,0.00044,0.00106
+QCSV,50.724,2,-0.00283,-0.00395,0.0127,0.0024,-36.75,2.99,34.91,-122.58,-7.39,129.86,0.00337,0.00070,0.00141
+QCSV,50.774,2,-0.00295,-0.00368,-0.0055,0.0430,-44.77,2.83,43.68,-129.66,70.69,58.81,0.00276,0.00098,0.00183
+QCSV,50.824,2,-0.00195,-0.00235,-0.0012,0.0421,-52.00,1.48,49.10,-110.72,58.24,52.62,0.00073,0.00126,0.00225
+QCSV,50.874,2,-0.00053,-0.00148,0.0175,0.0222,-51.18,1.39,50.08,-70.12,-10.31,80.41,0.00145,0.00150,0.00261
+QCSV,50.924,2,0.00126,-0.00074,0.0333,0.0083,-51.76,-0.81,53.01,-26.63,-76.87,103.45,0.00362,0.00166,0.00293
+QCSV,50.974,2,0.00349,-0.00068,0.0629,0.0144,-51.53,-7.86,57.79,66.64,-167.50,101.01,0.00579,0.00171,0.00326
+QCSV,51.024,2,0.00286,0.00118,0.0001,0.0277,-46.64,-14.64,58.63,-15.27,-30.14,45.66,0.00652,0.00163,0.00357
+QCSV,51.074,2,0.00439,0.00170,0.0039,0.0194,-41.33,-19.94,58.87,19.41,-74.01,54.83,0.00803,0.00146,0.00380
+QCSV,51.124,2,0.00472,0.00248,-0.0080,0.0302,-35.99,-27.41,60.62,31.46,-54.77,23.57,0.00879,0.00121,0.00400
+QCSV,51.174,2,0.00632,0.00368,0.0280,0.0232,-29.81,-32.72,59.54,133.77,-150.11,16.63,0.01064,0.00087,0.00413
+QCSV,51.224,2,0.00958,0.00815,0.0915,0.0992,-14.62,-42.65,53.50,314.00,-214.80,-225.34,0.01584,0.00036,0.00413
+QCSV,51.274,2,0.00811,0.00668,0.0215,-0.0322,1.99,-46.07,42.85,177.99,-225.24,47.36,0.01323,-0.00027,0.00389
+QCSV,51.324,2,0.00727,0.00931,-0.0058,0.0443,15.71,-53.51,38.63,244.62,-80.61,-164.08,0.01444,-0.00097,0.00362
+QCSV,51.374,2,0.01085,0.01166,0.0421,0.0581,31.10,-60.59,26.39,314.00,-195.39,-252.99,0.01750,-0.00175,0.00318
+QCSV,51.424,2,0.00796,0.01126,-0.0505,-0.0222,48.87,-69.41,9.06,197.60,-86.99,-109.51,0.01490,-0.00270,0.00259
+QCSV,51.474,2,0.00622,0.01133,-0.0163,-0.0316,60.23,-72.35,-2.01,250.57,-137.27,-111.96,0.01360,-0.00361,0.00193
+QCSV,51.524,2,0.00133,0.00735,-0.1559,-0.0987,70.42,-72.57,-10.96,-150.50,79.00,72.73,0.00916,-0.00448,0.00122
+QCSV,51.574,2,0.00614,0.01620,0.1181,0.1251,73.36,-69.07,-18.49,314.00,-169.04,-314.00,0.01681,-0.00513,0.00049
+QCSV,51.624,2,0.00932,0.02730,0.0102,0.2286,89.93,-76.45,-35.34,314.00,167.80,-314.00,0.02718,-0.00590,-0.00045
+QCSV,51.674,2,0.01811,0.04079,0.1670,0.2624,104.82,-72.57,-53.13,314.00,-85.67,-314.00,0.04097,-0.00669,-0.00158
+QCSV,51.724,2,0.02626,0.06706,0.2711,0.4545,120.02,-66.89,-70.66,314.00,34.36,-314.00,0.06703,-0.00743,-0.00288
+QCSV,51.774,2,0.04501,0.09501,0.4209,0.5375,133.35,-63.59,-86.23,314.00,-179.34,-314.00,0.09809,-0.00811,-0.00430
+QCSV,51.824,2,0.06203,0.13623,0.4828,0.8473,145.94,-65.76,-102.37,314.00,125.55,-314.00,0.14108,-0.00883,-0.00574
+[0;33mW (57317) MOTOR: Motors DISARMED (interlock engaged).[0m
+[1;31mE (57317) CORNER: FAULT: tilt past cutoff - wheels braked, reset to clear.[0m
+[1;31mE (58682) CORNER: FAULT - put the cube down flat and still for 2 s to clear (or reset the board).[0m
+[0;33mW (60852) CORNER: Fault cleared (cube put down) - stand it on the corner to try again. No reset needed.[0m
+[0;32mI (60857) CORNER: IDLE  tilt=36.89 deg (th1 +36.89, th2 +0.23)  engage 0/40 (window 1.20 deg)  pose=EDGE (0.23 0.17 0.96)[0m
+[0;33mW (60861) CORNER:   not on a corner: each of those three should be ~0.58. On an edge one of them is ~0, on a face one is ~1. Stand it up on a single corner.[0m
+[0;32mI (61362) CORNER: IDLE  tilt=37.34 deg (th1 +37.34, th2 +0.10)  engage 0/40 (window 1.20 deg)  pose=EDGE (0.23 0.16 0.96)[0m
+[0;33mW (61363) CORNER:   not on a corner: each of those three should be ~0.58. On an edge one of them is ~0, on a face one is ~1. Stand it up on a single corner.[0m
+[0;32mI (61862) CORNER: IDLE  tilt=37.96 deg (th1 +37.96, th2 -0.10)  engage 0/40 (window 1.20 deg)  pose=EDGE (0.22 0.16 0.96)[0m
+[0;33mW (61863) CORNER:   not on a corner: each of those three should be ~0.58. On an edge one of them is ~0, on a face one is ~1. Stand it up on a single corner.[0m
+[0;32mI (62367) CORNER: IDLE  tilt=38.36 deg (th1 +38.36, th2 -0.21)  engage 0/40 (window 1.20 deg)  pose=EDGE (0.21 0.15 0.97)[0m
+[0;33mW (62368) CORNER:   not on a corner: each of those three should be ~0.58. On an edge one of them is ~0, on a face one is ~1. Stand it up on a single corner.[0m
+[0;32mI (62872) CORNER: IDLE  tilt=38.84 deg (th1 +38.83, th2 -0.40)  engage 0/40 (window 1.20 deg)  pose=EDGE (0.20 0.15 0.97)[0m
+[0;33mW (62873) CORNER:   not on a corner: each of those three should be ~0.58. On an edge one of them is ~0, on a face one is ~1. Stand it up on a single corner.[0m
+[0;32mI (63377) CORNER: IDLE  tilt=39.33 deg (th1 +39.32, th2 -0.64)  engage 0/40 (window 1.20 deg)  pose=FACE (0.20 0.15 0.97)[0m
+[0;33mW (63378) CORNER:   not on a corner: each of those three should be ~0.58. On an edge one of them is ~0, on a face one is ~1. Stand it up on a single corner.[0m
+[0;32mI (63882) CORNER: IDLE  tilt=39.63 deg (th1 +39.61, th2 -1.23)  engage 0/40 (window 1.20 deg)  pose=FACE (0.19 0.15 0.97)[0m
+[0;33mW (63883) CORNER:   not on a corner: each of those three should be ~0.58. On an edge one of them is ~0, on a face one is ~1. Stand it up on a single corner.[0m
+[0;32mI (64387) CORNER: IDLE  tilt=40.12 deg (th1 +40.09, th2 -1.45)  engage 0/40 (window 1.20 deg)  pose=FACE (0.18 0.15 0.97)[0m
+[0;33mW (64388) CORNER:   not on a corner: each of those three should be ~0.58. On an edge one of them is ~0, on a face one is ~1. Stand it up on a single corner.[0m
+[0;32mI (64892) CORNER: IDLE  tilt=40.48 deg (th1 +40.44, th2 -1.78)  engage 0/40 (window 1.20 deg)  pose=FACE (0.17 0.15 0.97)[0m
+[0;33mW (64893) CORNER:   not on a corner: each of those three should be ~0.58. On an edge one of them is ~0, on a face one is ~1. Stand it up on a single corner.[0m
+[0;32mI (65397) CORNER: IDLE  tilt=40.88 deg (th1 +40.83, th2 -2.02)  engage 0/40 (window 1.20 deg)  pose=FACE (0.16 0.15 0.98)[0m
+[0;33mW (65398) CORNER:   not on a corner: each of those three should be ~0.58. On an edge one of them is ~0, on a face one is ~1. Stand it up on a single corner.[0m
+[0;32mI (65471) ORIENTATION_TASK: gyro bias -0.0018 -0.0019 0.0004 rad/s (0.024 deg/s on z) | gate: gyro 0.0754/0.12 accel 0.970/1.00 still 179/100[0m
+[0;32mI (65902) CORNER: IDLE  tilt=41.34 deg (th1 +41.29, th2 -2.02)  engage 0/40 (window 1.20 deg)  pose=FACE (0.16 0.14 0.98)[0m
+[0;33mW (65903) CORNER:   not on a corner: each of those three should be ~0.58. On an edge one of them is ~0, on a face one is ~1. Stand it up on a single corner.[0m
+[0;32mI (66407) CORNER: IDLE  tilt=41.66 deg (th1 +41.59, th2 -2.51)  engage 0/40 (window 1.20 deg)  pose=FACE (0.15 0.14 0.98)[0m
+[0;33mW (66408) CORNER:   not on a corner: each of those three should be ~0.58. On an edge one of them is ~0, on a face one is ~1. Stand it up on a single corner.[0m
+[0;32mI (66912) CORNER: IDLE  tilt=41.95 deg (th1 +41.88, th2 -2.52)  engage 0/40 (window 1.20 deg)  pose=FACE (0.14 0.14 0.98)[0m
+[0;33mW (66913) CORNER:   not on a corner: each of those three should be ~0.58. On an edge one of them is ~0, on a face one is ~1. Stand it up on a single corner.[0m
+[0;32mI (67417) CORNER: IDLE  tilt=42.30 deg (th1 +42.21, th2 -2.72)  engage 0/40 (window 1.20 deg)  pose=FACE (0.14 0.14 0.98)[0m
+[0;33mW (67418) CORNER:   not on a corner: each of those three should be ~0.58. On an edge one of them is ~0, on a face one is ~1. Stand it up on a single corner.[0m
+[0;32mI (67922) CORNER: IDLE  tilt=42.77 deg (th1 +42.68, th2 -2.81)  engage 0/40 (window 1.20 deg)  pose=FACE (0.13 0.13 0.98)[0m
+[0;33mW (67923) CORNER:   not on a corner: each of those three should be ~0.58. On an edge one of them is ~0, on a face one is ~1. Stand it up on a single corner.[0m
+[0;32mI (68427) CORNER: IDLE  tilt=43.30 deg (th1 +43.20, th2 -2.83)  engage 0/40 (window 1.20 deg)  pose=FACE (0.12 0.13 0.98)[0m
+[0;33mW (68428) CORNER:   not on a corner: each of those three should be ~0.58. On an edge one of them is ~0, on a face one is ~1. Stand it up on a single corner.[0m
+[0;32mI (68932) CORNER: IDLE  tilt=43.58 deg (th1 +43.49, th2 -2.91)  engage 0/40 (window 1.20 deg)  pose=FACE (0.12 0.13 0.98)[0m
+[0;33mW (68933) CORNER:   not on a corner: each of those three should be ~0.58. On an edge one of them is ~0, on a face one is ~1. Stand it up on a single corner.[0m
+[0;32mI (69437) CORNER: IDLE  tilt=44.08 deg (th1 +43.98, th2 -2.98)  engage 0/40 (window 1.20 deg)  pose=FACE (0.11 0.12 0.99)[0m
+[0;33mW (69438) CORNER:   not on a corner: each of those three should be ~0.58. On an edge one of them is ~0, on a face one is ~1. Stand it up on a single corner.[0m
+[0;32mI (69942) CORNER: IDLE  tilt=44.47 deg (th1 +44.35, th2 -3.28)  engage 0/40 (window 1.20 deg)  pose=FACE (0.10 0.12 0.99)[0m
+[0;33mW (69943) CORNER:   not on a corner: each of those three should be ~0.58. On an edge one of them is ~0, on a face one is ~1. Stand it up on a single corner.[0m
+[0;32mI (70447) CORNER: IDLE  tilt=44.96 deg (th1 +44.82, th2 -3.57)  engage 0/40 (window 1.20 deg)  pose=FACE (0.09 0.12 0.99)[0m
+[0;33mW (70448) CORNER:   not on a corner: each of those three should be ~0.58. On an edge one of them is ~0, on a face one is ~1. Stand it up on a single corner.[0m
+[0;32mI (70952) CORNER: IDLE  tilt=45.43 deg (th1 +45.29, th2 -3.52)  engage 0/40 (window 1.20 deg)  pose=FACE (0.09 0.11 0.99)[0m
+[0;33mW (70953) CORNER:   not on a corner: each of those three should be ~0.58. On an edge one of them is ~0, on a face one is ~1. Stand it up on a single corner.[0m
+[0;32mI (71457) CORNER: IDLE  tilt=45.78 deg (th1 +45.67, th2 -3.10)  engage 0/40 (window 1.20 deg)  pose=FACE (0.09 0.10 0.99)[0m
+[0;33mW (71458) CORNER:   not on a corner: each of those three should be ~0.58. On an edge one of them is ~0, on a face one is ~1. Stand it up on a single corner.[0m
+[0;32mI (71962) CORNER: IDLE  tilt=18.18 deg (th1 +17.53, th2 -4.82)  engage 0/40 (window 1.20 deg)  pose=between (0.39 0.43 0.81)[0m
+[0;33mW (71963) CORNER:   not on a corner: each of those three should be ~0.58. On an edge one of them is ~0, on a face one is ~1. Stand it up on a single corner.[0m
+[0;32mI (72462) CORNER: IDLE  tilt=17.29 deg (th1 +17.03, th2 -2.99)  engage 0/40 (window 1.20 deg)  pose=between (0.42 0.42 0.81)[0m
+[0;33mW (72463) CORNER:   not on a corner: each of those three should be ~0.58. On an edge one of them is ~0, on a face one is ~1. Stand it up on a single corner.[0m
+[0;32mI (72967) CORNER: IDLE  tilt=44.32 deg (th1 +43.66, th2 +7.59)  engage 0/40 (window 1.20 deg)  pose=EDGE (0.22 0.00 0.97)[0m
+[0;33mW (72968) CORNER:   not on a corner: each of those three should be ~0.58. On an edge one of them is ~0, on a face one is ~1. Stand it up on a single corner.[0m
+[0;32mI (73472) CORNER: IDLE  tilt=46.42 deg (th1 +46.42, th2 -0.36)  engage 0/40 (window 1.20 deg)  pose=FACE (0.11 0.06 0.99)[0m
+[0;33mW (73473) CORNER:   not on a corner: each of those three should be ~0.58. On an edge one of them is ~0, on a face one is ~1. Stand it up on a single corner.[0m
+[0;32mI (73977) CORNER: IDLE  tilt=46.70 deg (th1 +46.69, th2 -0.83)  engage 0/40 (window 1.20 deg)  pose=FACE (0.10 0.06 0.99)[0m
+[0;33mW (73978) CORNER:   not on a corner: each of those three should be ~0.58. On an edge one of them is ~0, on a face one is ~1. Stand it up on a single corner.[0m
+[0;32mI (74482) CORNER: IDLE  tilt=46.93 deg (th1 +46.93, th2 -0.46)  engage 0/40 (window 1.20 deg)  pose=FACE (0.10 0.06 0.99)[0m
+[0;33mW (74483) CORNER:   not on a corner: each of those three should be ~0.58. On an edge one of them is ~0, on a face one is ~1. Stand it up on a single corner.[0m
+[0;32mI (74987) CORNER: IDLE  tilt=47.27 deg (th1 +47.26, th2 -0.83)  engage 0/40 (window 1.20 deg)  pose=FACE (0.09 0.06 0.99)[0m
+[0;33mW (74988) CORNER:   not on a corner: each of those three should be ~0.58. On an edge one of them is ~0, on a face one is ~1. Stand it up on a single corner.[0m
+[0;32mI (75476) ORIENTATION_TASK: gyro bias -0.0026 -0.0017 0.0008 rad/s (0.044 deg/s on z) | gate: gyro 0.0814/0.12 accel 0.987/1.00 still 12/100[0m
+[0;32mI (75492) CORNER: IDLE  tilt=47.73 deg (th1 +47.72, th2 -0.94)  engage 0/40 (window 1.20 deg)  pose=FACE (0.09 0.05 0.99)[0m
+[0;33mW (75493) CORNER:   not on a corner: each of those three should be ~0.58. On an edge one of them is ~0, on a face one is ~1. Stand it up on a single corner.[0m
+[0;32mI (75997) CORNER: IDLE  tilt=48.04 deg (th1 +48.02, th2 -1.36)  engage 0/40 (window 1.20 deg)  pose=FACE (0.08 0.05 1.00)[0m
+[0;33mW (75998) CORNER:   not on a corner: each of those three should be ~0.58. On an edge one of them is ~0, on a face one is ~1. Stand it up on a single corner.[0m
+[0;32mI (76502) CORNER: IDLE  tilt=48.26 deg (th1 +48.24, th2 -1.32)  engage 0/40 (window 1.20 deg)  pose=FACE (0.08 0.05 1.00)[0m
+[0;33mW (76503) CORNER:   not on a corner: each of those three should be ~0.58. On an edge one of them is ~0, on a face one is ~1. Stand it up on a single corner.[0m
+[0;32mI (77007) CORNER: IDLE  tilt=48.64 deg (th1 +48.62, th2 -1.48)  engage 0/40 (window 1.20 deg)  pose=FACE (0.07 0.05 1.00)[0m
+[0;33mW (77008) CORNER:   not on a corner: each of those three should be ~0.58. On an edge one of them is ~0, on a face one is ~1. Stand it up on a single corner.[0m
+[0;32mI (77512) CORNER: IDLE  tilt=49.05 deg (th1 +49.03, th2 -1.43)  engage 0/40 (window 1.20 deg)  pose=FACE (0.06 0.04 1.00)[0m
+[0;33mW (77513) CORNER:   not on a corner: each of those three should be ~0.58. On an edge one of them is ~0, on a face one is ~1. Stand it up on a single corner.[0m
+[0;32mI (78017) CORNER: IDLE  tilt=49.27 deg (th1 +49.25, th2 -1.68)  engage 0/40 (window 1.20 deg)  pose=FACE (0.06 0.04 1.00)[0m
+[0;33mW (78018) CORNER:   not on a corner: each of those three should be ~0.58. On an edge one of them is ~0, on a face one is ~1. Stand it up on a single corner.[0m
+[0;32mI (78522) CORNER: IDLE  tilt=49.44 deg (th1 +49.41, th2 -1.73)  engage 0/40 (window 1.20 deg)  pose=FACE (0.06 0.04 1.00)[0m
+[0;33mW (78523) CORNER:   not on a corner: each of those three should be ~0.58. On an edge one of them is ~0, on a face one is ~1. Stand it up on a single corner.[0m
+[0;32mI (79027) CORNER: IDLE  tilt=49.52 deg (th1 +49.50, th2 -1.60)  engage 0/40 (window 1.20 deg)  pose=FACE (0.06 0.04 1.00)[0m
+[0;33mW (79028) CORNER:   not on a corner: each of those three should be ~0.58. On an edge one of them is ~0, on a face one is ~1. Stand it up on a single corner.[0m
+[0;32mI (79532) CORNER: IDLE  tilt=49.46 deg (th1 +49.43, th2 -1.81)  engage 0/40 (window 1.20 deg)  pose=FACE (0.06 0.04 1.00)[0m
+[0;33mW (79533) CORNER:   not on a corner: each of those three should be ~0.58. On an edge one of them is ~0, on a face one is ~1. Stand it up on a single corner.[0m
+[0;32mI (80037) CORNER: IDLE  tilt=49.51 deg (th1 +49.48, th2 -1.68)  engage 0/40 (window 1.20 deg)  pose=FACE (0.06 0.04 1.00)[0m
+[0;33mW (80038) CORNER:   not on a corner: each of those three should be ~0.58. On an edge one of them is ~0, on a face one is ~1. Stand it up on a single corner.[0m
+[0;32mI (80542) CORNER: IDLE  tilt=49.55 deg (th1 +49.52, th2 -1.67)  engage 0/40 (window 1.20 deg)  pose=FACE (0.06 0.04 1.00)[0m
+[0;33mW (80543) CORNER:   not on a corner: each of those three should be ~0.58. On an edge one of them is ~0, on a face one is ~1. Stand it up on a single corner.[0m
+[0;32mI (81047) CORNER: IDLE  tilt=49.56 deg (th1 +49.54, th2 -1.62)  engage 0/40 (window 1.20 deg)  pose=FACE (0.06 0.04 1.00)[0m
+[0;33mW (81048) CORNER:   not on a corner: each of those three should be ~0.58. On an edge one of them is ~0, on a face one is ~1. Stand it up on a single corner.[0m
+[0;32mI (81552) CORNER: IDLE  tilt=49.58 deg (th1 +49.55, th2 -1.64)  engage 0/40 (window 1.20 deg)  pose=FACE (0.06 0.04 1.00)[0m
+[0;33mW (81553) CORNER:   not on a corner: each of those three should be ~0.58. On an edge one of them is ~0, on a face one is ~1. Stand it up on a single corner.[0m
+[0;32mI (82057) CORNER: IDLE  tilt=49.44 deg (th1 +49.41, th2 -1.62)  engage 0/40 (window 1.20 deg)  pose=FACE (0.06 0.04 1.00)[0m
+[0;33mW (82058) CORNER:   not on a corner: each of those three should be ~0.58. On an edge one of them is ~0, on a face one is ~1. Stand it up on a single corner.[0m
+[0;32mI (82562) CORNER: IDLE  tilt=49.26 deg (th1 +49.23, th2 -1.60)  engage 0/40 (window 1.20 deg)  pose=FACE (0.06 0.04 1.00)[0m
+[0;33mW (82563) CORNER:   not on a corner: each of those three should be ~0.58. On an edge one of them is ~0, on a face one is ~1. Stand it up on a single corner.[0m
+[0;32mI (83067) CORNER: IDLE  tilt=49.24 deg (th1 +49.21, th2 -1.64)  engage 0/40 (window 1.20 deg)  pose=FACE (0.06 0.04 1.00)[0m
+[0;33mW (83068) CORNER:   not on a corner: each of those three should be ~0.58. On an edge one of them is ~0, on a face one is ~1. Stand it up on a single corner.[0m
+[0;32mI (83572) CORNER: IDLE  tilt=49.33 deg (th1 +49.30, th2 -1.68)  engage 0/40 (window 1.20 deg)  pose=FACE (0.06 0.04 1.00)[0m
+[0;33mW (83573) CORNER:   not on a corner: each of those three should be ~0.58. On an edge one of them is ~0, on a face one is ~1. Stand it up on a single corner.[0m
+[0;32mI (84077) CORNER: IDLE  tilt=49.11 deg (th1 +49.09, th2 -1.56)  engage 0/40 (window 1.20 deg)  pose=FACE (0.06 0.04 1.00)[0m
+[0;33mW (84078) CORNER:   not on a corner: each of those three should be ~0.58. On an edge one of them is ~0, on a face one is ~1. Stand it up on a single corner.[0m
+[0;32mI (84582) CORNER: IDLE  tilt=48.94 deg (th1 +48.83, th2 -3.38)  engage 0/40 (window 1.20 deg)  pose=FACE (0.05 0.07 1.00)[0m
+[0;33mW (84583) CORNER:   not on a corner: each of those three should be ~0.58. On an edge one of them is ~0, on a face one is ~1. Stand it up on a single corner.[0m
+[0;32mI (85087) CORNER: IDLE  tilt=49.47 deg (th1 +49.47, th2 -0.67)  engage 0/40 (window 1.20 deg)  pose=FACE (0.07 0.03 1.00)[0m
+[0;33mW (85088) CORNER:   not on a corner: each of those three should be ~0.58. On an edge one of them is ~0, on a face one is ~1. Stand it up on a single corner.[0m
+[0;32mI (85481) ORIENTATION_TASK: gyro bias -0.0038 -0.0016 0.0024 rad/s (0.136 deg/s on z) | gate: gyro 2.5540/0.12 accel 0.867/1.00 still 0/100[0m
+[0;32mI (85592) CORNER: IDLE  tilt=7.86 deg (th1 +7.34, th2 -2.81)  engage 0/40 (window 1.20 deg)  pose=CORNER (0.51 0.50 0.69)[0m
+[0;33mW (85593) CORNER:   on a corner but 7.9 deg from the balance point - hold it closer to upright, or hold still for 1 s to re-measure the point here.[0m
+[0;32mI (86097) CORNER: IDLE  tilt=3.10 deg (th1 +2.17, th2 -2.22)  engage 0/40 (window 1.20 deg)  pose=CORNER (0.56 0.54 0.63)[0m
+[0;33mW (86098) CORNER:   on a corner but 3.1 deg from the balance point - hold it closer to upright, or hold still for 1 s to re-measure the point here.[0m
+[0;33mW (86447) CORNER: Engaging at the stored balance point; held +0.68 -0.01 deg from it.[0m
+[0;33mW (86447) MOTOR: Motors ARMED.[0m
+[0;33mW (86448) CORNER: ACTIVE - closed loop engaged on all three wheels.[0m
+QCSV,81.004,2,0.00727,0.00116,-0.0513,-0.0298,0.00,-1.16,0.00,-10.90,-32.88,43.89,0.00735,-0.00001,0.00000
+QCSV,81.054,2,0.00451,-0.00087,-0.0288,-0.0301,-2.24,-1.78,4.80,-32.00,-53.94,85.86,0.00457,-0.00001,0.00007
+QCSV,81.104,2,0.00359,-0.00197,-0.0171,-0.0116,-6.30,-5.21,11.94,-21.77,-58.55,80.28,0.00400,0.00000,0.00024
+QCSV,81.154,2,0.00186,-0.00241,-0.0405,-0.0078,-8.67,-9.08,18.32,-92.56,0.02,92.49,0.00271,0.00001,0.00048
+QCSV,81.204,2,0.00265,-0.00195,0.0006,-0.0019,-9.96,-9.95,22.04,-1.42,-77.99,79.21,0.00293,0.00000,0.00072
+QCSV,81.254,2,0.00045,-0.00197,-0.0113,0.0319,-16.24,-12.49,29.82,-30.96,4.64,26.22,0.00108,0.00002,0.00103
+QCSV,81.304,2,0.00139,-0.00352,0.0216,-0.0158,-20.96,-12.14,35.22,-31.04,-129.67,160.51,0.00264,0.00009,0.00137
+QCSV,81.354,2,0.00052,-0.00373,0.0101,0.0027,-25.83,-16.66,44.65,-56.46,-88.59,144.84,0.00207,0.00015,0.00181
+QCSV,81.404,2,0.00096,-0.00299,0.0047,0.0447,-31.18,-23.88,55.93,-20.57,-49.49,69.98,0.00134,0.00018,0.00234
+QCSV,81.454,2,0.00202,-0.00197,0.0127,0.0439,-31.49,-30.26,60.46,17.02,-82.72,65.82,0.00233,0.00014,0.00286
+QCSV,81.504,2,0.00415,-0.00112,0.0785,0.0213,-29.65,-36.12,62.77,153.62,-258.29,104.96,0.00472,0.00003,0.00331
+QCSV,81.554,2,0.00314,0.00135,0.0026,0.0471,-22.05,-42.71,62.30,65.06,-74.83,10.00,0.00577,-0.00022,0.00364
+QCSV,81.604,2,0.00582,0.00299,0.0205,0.0319,-10.75,-49.04,60.85,153.05,-162.68,9.53,0.00865,-0.00057,0.00387
+QCSV,81.654,2,0.00817,0.00332,0.0324,0.0111,3.48,-60.80,59.10,217.04,-260.42,43.20,0.01019,-0.00112,0.00399
+QCSV,81.704,2,0.00582,0.00668,-0.0336,0.0460,18.25,-68.32,52.60,158.88,-61.64,-97.48,0.01143,-0.00178,0.00397
+QCSV,81.754,2,0.00645,0.00503,-0.0271,0.0191,29.13,-72.22,48.62,158.16,-133.41,-25.27,0.00978,-0.00245,0.00385
+QCSV,81.804,2,0.00689,0.01079,-0.0435,0.1118,43.64,-82.11,43.40,308.03,12.72,-314.00,0.01495,-0.00326,0.00366
+QCSV,81.854,2,0.00726,0.01185,-0.0492,0.0291,62.42,-86.92,27.29,265.67,-67.76,-198.17,0.01540,-0.00416,0.00316
+QCSV,81.904,2,0.00541,0.01422,-0.0970,0.0518,78.82,-91.71,9.59,234.74,81.21,-314.00,0.01678,-0.00514,0.00248
+QCSV,81.954,2,0.00711,0.01309,0.0814,-0.0622,92.37,-90.19,-7.69,314.00,-314.00,-94.76,0.01479,-0.00606,0.00156
+QCSV,82.004,2,0.00444,0.01528,-0.0255,0.0084,108.95,-92.80,-23.50,314.00,-69.25,-307.97,0.01612,-0.00701,0.00054
+QCSV,82.054,2,0.00069,0.02198,-0.0210,0.0413,122.24,-82.32,-41.89,314.00,81.46,-314.00,0.02254,-0.00781,-0.00071
+QCSV,82.104,2,0.00141,0.02497,-0.0859,0.0868,135.62,-80.76,-59.92,314.00,264.75,-314.00,0.02407,-0.00854,-0.00210
+QCSV,82.154,2,0.01012,0.03065,0.1206,0.0454,147.27,-80.07,-77.20,314.00,-220.63,-314.00,0.02724,-0.00926,-0.00357
+QCSV,82.204,2,0.01907,0.04911,0.1274,0.3510,156.87,-92.09,-94.66,314.00,97.72,-314.00,0.04519,-0.01010,-0.00498
+QCSV,82.254,2,0.01782,0.06511,0.0538,0.2715,167.48,-81.72,-110.19,314.00,312.04,-314.00,0.05920,-0.01076,-0.00649
+QCSV,82.304,2,0.02536,0.09077,0.2262,0.4775,177.89,-62.27,-123.52,314.00,314.00,-314.00,0.08401,-0.01114,-0.00814
+QCSV,82.354,2,0.04902,0.12600,0.4935,0.6979,186.67,-43.41,-136.18,314.00,75.85,-314.00,0.12226,-0.01130,-0.00988
+QCSV,82.404,2,0.08574,0.16554,0.7209,0.8872,193.76,-48.51,-148.75,314.00,-314.00,-314.00,0.17113,-0.01158,-0.01148
+[0;33mW (87872) MOTOR: Motors DISARMED (interlock engaged).[0m
+[1;31mE (87872) CORNER: FAULT: tilt past cutoff - wheels braked, reset to clear.[0m
+[1;31mE (89102) CORNER: FAULT - put the cube down flat and still for 2 s to clear (or reset the board).[0m
+[1;31mE (92107) CORNER: FAULT - put the cube down flat and still for 2 s to clear (or reset the board).[0m
+[0;33mW (93522) CORNER: Fault cleared (cube put down) - stand it on the corner to try again. No reset needed.[0m
+[0;32mI (93527) CORNER: IDLE  tilt=48.15 deg (th1 +48.09, th2 +2.47)  engage 0/40 (window 1.20 deg)  pose=FACE (0.12 0.01 0.99)[0m
+[0;33mW (93531) CORNER:   not on a corner: each of those three should be ~0.58. On an edge one of them is ~0, on a face one is ~1. Stand it up on a single corner.[0m
+[0;32mI (94032) CORNER: IDLE  tilt=48.38 deg (th1 +48.34, th2 +1.84)  engage 0/40 (window 1.20 deg)  pose=FACE (0.11 0.01 0.99)[0m
+[0;33mW (94033) CORNER:   not on a corner: each of those three should be ~0.58. On an edge one of them is ~0, on a face one is ~1. Stand it up on a single corner.[0m

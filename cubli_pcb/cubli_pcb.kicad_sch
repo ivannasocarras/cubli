@@ -1907,7 +1907,7 @@
 					)
 				)
 			)
-			(property "Footprint" "cubli_pcb:ICM20948_MusRock_Breakout"
+			(property "Footprint" "cubli_pcb:TerminalBlock_KF301_1x08_P5.08mm_IMU"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -7643,7 +7643,7 @@
 				)
 			)
 		)
-		(property "Footprint" "cubli_pcb:ICM20948_MusRock_Breakout"
+		(property "Footprint" "cubli_pcb:TerminalBlock_KF301_1x08_P5.08mm_IMU"
 			(at 36.83 76.2 0)
 			(hide yes)
 			(show_name no)
@@ -8842,7 +8842,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "470uF"
+		(property "Value" "470uF 50V"
 			(at 186.69 57.4039 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8853,7 +8853,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_THT:CP_Radial_D8.0mm_P3.50mm"
+		(property "Footprint" "cubli_pcb:CP_Elec_12.5x13.5_RVT1H471M1213"
 			(at 182.88 55.88 0)
 			(hide yes)
 			(show_name no)

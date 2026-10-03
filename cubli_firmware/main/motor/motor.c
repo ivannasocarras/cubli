@@ -1,4 +1,5 @@
 #include "motor.h"
+#include "pin.h"
 #include "esp_log.h"
 
 static const char *TAG = "MOTOR";
@@ -38,6 +39,39 @@ void motor_set_armed(bool armed)
     }
 
     ESP_LOGW(TAG, "Motors %s.", armed ? "ARMED" : "DISARMED (interlock engaged)");
+}
+
+void motor_pins_quiesce(void)
+{
+    // Every motor's control pins, from pin.h - not from the per-mode pin
+    // tables, because this has to cover axes the running mode never inits.
+    const gpio_num_t pwm[]   = { MOTOR_X_PWM_PIN,   MOTOR_Y_PWM_PIN,   MOTOR_Z_PWM_PIN };
+    const gpio_num_t dir[]   = { MOTOR_X_DIR_PIN,   MOTOR_Y_DIR_PIN,   MOTOR_Z_DIR_PIN };
+    const gpio_num_t start[] = { MOTOR_X_START_PIN, MOTOR_Y_START_PIN, MOTOR_Z_START_PIN };
+
+    uint64_t mask = 0;
+    for (int i = 0; i < 3; i++)
+    {
+        mask |= (1ULL << pwm[i]) | (1ULL << dir[i]) | (1ULL << start[i]);
+    }
+
+    gpio_config_t io = {
+        .pin_bit_mask = mask,
+        .mode         = GPIO_MODE_OUTPUT,
+        .pull_up_en   = GPIO_PULLUP_DISABLE,
+        .pull_down_en = GPIO_PULLDOWN_DISABLE,
+        .intr_type    = GPIO_INTR_DISABLE,
+    };
+    gpio_config(&io);
+
+    for (int i = 0; i < 3; i++)
+    {
+        gpio_set_level(pwm[i], 1);    // inverted PWM: high = stopped
+        gpio_set_level(start[i], 0);  // START low = hard brake
+        gpio_set_level(dir[i], 0);    // irrelevant while braked, but defined
+    }
+
+    ESP_LOGW(TAG, "Motor pins quiesced (PWM stopped, brakes on) before bring-up.");
 }
 
 // LEDC timer is shared by every motor instance (same frequency/

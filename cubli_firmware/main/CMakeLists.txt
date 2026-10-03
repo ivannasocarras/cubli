@@ -7,6 +7,8 @@ idf_component_register(
             "imu/imu_unit_conversion.c"
             "imu/orientation_task.c"
             "imu/rock_test.c"
+            "imu/corner_tilt.c"
+            "imu/corner_rock_test.c"
             # IMU ORIENTATION
                 "imu/orientation/imu_accelerometer.c"
                 "imu/orientation/imu_gyro.c"
@@ -26,12 +28,17 @@ idf_component_register(
             "motor/encoder_probe.c"
             "motor/swing_step.c"
             "motor/brake_kick.c"
+            "motor/wheel_axis_test.c"
+            "motor/wheel_axis_edge.c"
         # CONTROLS - deciding what the wheels should do
             "controls/balance_control.c"
+            "controls/corner_balance_control.c"
+            "controls/corner_balance_task.c"
             "controls/balance_task.c"
             "controls/balance_storage.c"
             "controls/cube_mode.c"
             "controls/pil_harness.c"
+            "controls/pil_protocol.c"
             "controls/reaction_wheel_task.c"
         # MAIN FILE
             "main.c"

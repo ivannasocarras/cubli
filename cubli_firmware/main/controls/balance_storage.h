@@ -1,6 +1,7 @@
 #pragma once
 
 #include "esp_err.h"
+#include "imu_types.h"
 
 // ------- Balance point persistence (NVS) -------
 // The cube balances on an edge, so "upright" is a nonzero Euler reading
@@ -19,3 +20,11 @@ esp_err_t balance_offset_save(float offset_rad);
 // Returns an error (e.g. ESP_ERR_NVS_NOT_FOUND) if nothing has been saved
 // yet - callers should fall back to running the capture routine.
 esp_err_t balance_offset_load(float *offset_rad);
+
+// ------- Corner balance reference -------
+// For balancing on a VERTEX the balance point is not an angle but a
+// direction: world up in the sensor frame, measured while the cube is held
+// balanced on its corner (see imu/corner_tilt.h). Stored under its own key so
+// it can never be confused with the edge's scalar pitch offset.
+esp_err_t balance_corner_ref_save(vec3f_t up_ref);
+esp_err_t balance_corner_ref_load(vec3f_t *up_ref);

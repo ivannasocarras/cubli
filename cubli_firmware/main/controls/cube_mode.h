@@ -16,7 +16,8 @@
 typedef enum
 {
     CUBE_MODE_IDLE = 0,     // motors disarmed; nothing can spin
-    CUBE_MODE_BALANCE,      // self-balancing (single-axis LQR)
+    CUBE_MODE_BALANCE,      // self-balancing on an EDGE (single-axis LQR)
+    CUBE_MODE_CORNER,       // self-balancing on a VERTEX (3 wheels, 2 axes)
 } cube_mode_t;
 
 // Thread-safe: written by the WebSocket handler task, read by the control

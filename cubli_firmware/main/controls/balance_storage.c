@@ -78,3 +78,64 @@ esp_err_t balance_offset_load(float *offset_rad)
     nvs_close(handle);
     return ret;
 }
+
+#define BALANCE_NVS_KEY_CORNER  "corner_up"
+
+esp_err_t balance_corner_ref_save(vec3f_t up_ref)
+{
+    nvs_handle_t handle;
+    esp_err_t ret = nvs_open(BALANCE_NVS_NAMESPACE, NVS_READWRITE, &handle);
+    if (ret != ESP_OK)
+    {
+        ESP_LOGE(TAG, "Failed to open NVS namespace: %s", esp_err_to_name(ret));
+        return ret;
+    }
+
+    ret = nvs_set_blob(handle, BALANCE_NVS_KEY_CORNER, &up_ref, sizeof(up_ref));
+    if (ret == ESP_OK)
+    {
+        ret = nvs_commit(handle);
+    }
+
+    if (ret != ESP_OK)
+    {
+        ESP_LOGE(TAG, "Failed to save corner reference: %s", esp_err_to_name(ret));
+    }
+    else
+    {
+        ESP_LOGI(TAG, "Corner reference saved to flash (%.4f, %.4f, %.4f).",
+                 up_ref.x, up_ref.y, up_ref.z);
+    }
+
+    nvs_close(handle);
+    return ret;
+}
+
+esp_err_t balance_corner_ref_load(vec3f_t *up_ref)
+{
+    nvs_handle_t handle;
+    esp_err_t ret = nvs_open(BALANCE_NVS_NAMESPACE, NVS_READONLY, &handle);
+    if (ret != ESP_OK)
+    {
+        return ret;
+    }
+
+    size_t size = sizeof(*up_ref);
+    ret = nvs_get_blob(handle, BALANCE_NVS_KEY_CORNER, up_ref, &size);
+
+    if (ret == ESP_OK && size != sizeof(*up_ref))
+    {
+        ESP_LOGE(TAG, "Stored corner reference size mismatch (got %u, expected %u).",
+                 (unsigned)size, (unsigned)sizeof(*up_ref));
+        ret = ESP_ERR_INVALID_SIZE;
+    }
+
+    if (ret == ESP_OK)
+    {
+        ESP_LOGI(TAG, "Corner reference loaded from flash (%.4f, %.4f, %.4f).",
+                 up_ref->x, up_ref->y, up_ref->z);
+    }
+
+    nvs_close(handle);
+    return ret;
+}

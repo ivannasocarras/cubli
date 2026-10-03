@@ -1,4 +1,4 @@
-﻿#include <math.h>
+#include <math.h>
 
 #include "esp_log.h"
 #include "esp_err.h"
@@ -8,6 +8,7 @@
 #include "freertos/task.h"
 
 #include "pin.h"
+#include "motor.h"
 #include "battery_monitor.h"
 #include "ble_manager.h"
 #include "wifi_manager.h"
@@ -17,12 +18,15 @@
 #include "imu/imu_calibration_storage.h"
 #include "imu/orientation_task.h"
 #include "imu/rock_test.h"
+#include "imu/corner_rock_test.h"
+#include "wheel_axis_test.h"
 #include "reaction_wheel_task.h"
 #include "motor_characterization.h"
 #include "encoder_probe.h"
 #include "swing_step.h"
 #include "brake_kick.h"
 #include "balance_task.h"
+#include "corner_balance_task.h"
 #include "pil_harness.h"
 
 static const char *TAG = "CUBLI_MAIN";
@@ -54,10 +58,24 @@ static const char *TAG = "CUBLI_MAIN";
                                      // log the kick -> can this cube jump?
                                      //    (see motor/brake_kick.h; CUBE ON
                                      //     THE FLOOR, area clear)
+#define CUBLI_MODE_CORNER_ROCK   8   // capture the CORNER balance reference,
+                                     // then stream 2-axis tilt + gyro CSV
+                                     // -> validates 3D tilt sensing
+                                     //    (see imu/corner_rock_test.h; no motors)
+#define CUBLI_MODE_WHEEL_AXIS    9   // kick wheels with the cube standing on
+                                     // an EDGE; the one that tips it lies
+                                     // along the edge -> each wheel's spin
+                                     // axis in the IMU frame. Cube FALLS.
+#define CUBLI_MODE_CORNER_BALANCE 10 // VERTEX balancing: 3-wheel, 2-axis LQR
+                                     // (see controls/corner_balance_task.h).
+                                     // Needs the corner reference captured by
+                                     // _CORNER_ROCK and the wheel axes from
+                                     // _WHEEL_AXIS first.
+                                     //    (see motor/wheel_axis_test.h)
 
 // Change this one line to pick a mode, then rebuild + flash.
 // Bring-up order is CHARACTERIZE -> (fit + regenerate gains) -> BALANCE.
-#define CUBLI_MODE               CUBLI_MODE_BALANCE
+#define CUBLI_MODE               CUBLI_MODE_CORNER_BALANCE
 
 static void init_nvs(void)
 {
@@ -118,6 +136,14 @@ static void get_gyro_calibration(spi_device_handle_t imu, imu_gyro_calibration_t
 
 void app_main(void)
 {
+    // FIRST, before anything else. Until these pins are driven, the PWM lines
+    // are undriven - and the logic is inverted, so undriven reads as FULL
+    // SPEED, with START floating as "brake released". Everything below takes
+    // seconds (the gyro calibration alone needs the cube held still), and the
+    // wheels would be free to spin at full throttle for all of it. See
+    // motor_pins_quiesce().
+    motor_pins_quiesce();
+
     init_nvs();
     init_imu_spi_bus();
 
@@ -161,8 +187,17 @@ void app_main(void)
 #elif CUBLI_MODE == CUBLI_MODE_BRAKE_KICK
     ESP_LOGW(TAG, "Mode: BRAKE_KICK - cube on the FLOOR, clear the area.");
     ESP_ERROR_CHECK(brake_kick_task_start());
+#elif CUBLI_MODE == CUBLI_MODE_CORNER_ROCK
+    ESP_LOGW(TAG, "Mode: CORNER_ROCK - capture the corner reference, then rock the cube on that corner.");
+    ESP_ERROR_CHECK(corner_rock_test_task_start());
+#elif CUBLI_MODE == CUBLI_MODE_WHEEL_AXIS
+    ESP_LOGW(TAG, "Mode: WHEEL_AXIS - stand the cube on an edge; kicks will knock it over.");
+    ESP_ERROR_CHECK(wheel_axis_test_task_start());
+#elif CUBLI_MODE == CUBLI_MODE_CORNER_BALANCE
+    ESP_LOGW(TAG, "Mode: CORNER_BALANCE - vertex balancing on three wheels.");
+    ESP_ERROR_CHECK(corner_balance_task_start());
 #else
-#error "CUBLI_MODE must be one of CUBLI_MODE_BANG_BANG / _CHARACTERIZE / _BALANCE / _PIL / _ENCODER_PROBE / _SWING_STEP / _ROCK_TEST / _BRAKE_KICK"
+#error "CUBLI_MODE must be one of CUBLI_MODE_BANG_BANG / _CHARACTERIZE / _BALANCE / _PIL / _ENCODER_PROBE / _SWING_STEP / _ROCK_TEST / _BRAKE_KICK / _CORNER_ROCK / _WHEEL_AXIS / _CORNER_BALANCE"
 #endif
 
     // Battery monitoring is best-effort like the transports: an ADC
@@ -177,6 +212,30 @@ void app_main(void)
                  esp_err_to_name(battery_ret));
     }
 
+#if CUBLI_MODE == CUBLI_MODE_CHARACTERIZE || CUBLI_MODE == CUBLI_MODE_WHEEL_AXIS || \
+    CUBLI_MODE == CUBLI_MODE_PIL || CUBLI_MODE == CUBLI_MODE_CORNER_BALANCE
+    // CORNER_BALANCE: radios off while the vertex controller is being developed.
+    // Nothing needs them - the task auto-arms, so no app command is required to
+    // start, and stopping is tilting the cube past the cutoff. What they cost is
+    // real: three wheels accelerating together is the worst case for the 3.3 V
+    // rail (a single wheel plus WiFi start-up already browned it out on
+    // 2026-09-21), their log lines interleave with the run data, and the radio
+    // tasks compete for CPU with a 200 Hz control loop. Battery monitoring stays
+    // on - it is a safety trip, and with WiFi off its ADC is unconstrained.
+    // Turn them back on when the cube balances and the app needs telemetry.
+    //
+    // PIL: the harness owns the console. BLE and WiFi bring-up dumps dozens of
+    // log lines, and they land INTERLEAVED with the synchronous request/reply
+    // exchange - which is exactly what broke the first corner PIL run
+    // (2026-09-28): MATLAB stopped scanning after 10 noise lines and reported
+    // "no reply" while the board was answering every query correctly.
+    //
+    // No radios in the motor test modes either. The sweep is already spinning a wheel
+    // by the time WiFi would start, and the radio's startup current spike on
+    // top of a running motor browned out the 3.3 V rail (2026-09-21): reset,
+    // sweep restarts, loop. The sweep only needs the serial console anyway.
+    ESP_LOGW(TAG, "BLE and WiFi left off in this mode (rail headroom, clean console).");
+#else
     // BLE is brought up last and is best-effort: a radio/stack
     // failure here is logged, not ESP_ERROR_CHECK'd, so it can never
     // take down orientation or motor control. The board balances
@@ -206,6 +265,7 @@ void app_main(void)
             ESP_LOGE(TAG, "WebSocket server failed (%s) - continuing without WiFi telemetry.", esp_err_to_name(ws_ret));
         }
     }
+#endif
 
     // Nothing else in the pipeline logs anything periodically - both
     // orientation_task and reaction_wheel_task update their state
@@ -214,10 +274,12 @@ void app_main(void)
     // or to see what the IMU is actually reporting.
     while (1)
     {
-#if CUBLI_MODE == CUBLI_MODE_PIL
+#if CUBLI_MODE == CUBLI_MODE_PIL || CUBLI_MODE == CUBLI_MODE_CORNER_ROCK || \
+    CUBLI_MODE == CUBLI_MODE_WHEEL_AXIS || CUBLI_MODE == CUBLI_MODE_CORNER_BALANCE
         // Stay off the console: the harness owns it, and a periodic log line
         // in the middle of a request/reply exchange is just noise the host has
-        // to filter out.
+        // to filter out. CORNER_ROCK prints its own prompts, which a line per
+        // second of orientation buries.
         vTaskDelay(pdMS_TO_TICKS(1000));
 #else
         imu_telemetry_t telemetry;

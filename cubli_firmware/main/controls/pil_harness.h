@@ -3,12 +3,17 @@
 #include "esp_err.h"
 
 // ------- Processor-in-the-loop harness -------
-// Runs the REAL control law (balance_control.c) against a cube simulated in
-// MATLAB, over the console serial port. MATLAB integrates the plant, sends the
-// state, and this replies with what the wheel should do:
+// Runs the REAL control laws against a cube simulated in MATLAB, over the
+// console serial port. MATLAB integrates the plant, sends the state, and this
+// replies with what the wheels should do. Both builds are supported:
 //
-//   host -> board :  PILQ,<theta>,<theta_dot>,<omega>\n
-//   board -> host :  PILR,<omega_cmd>,<effort_pct>,<dir_cw>,<stopped>\n
+//   EDGE   (balance_control.c, one wheel)        pil_edge_balance.m
+//   CORNER (corner_balance_control.c, three)     pil_corner_balance.m
+//
+// The exact line formats, and a gain-echo request that compares the firmware's
+// corner gain matrix against MATLAB's element by element, are documented in
+// controls/pil_protocol.h - which holds the request/reply logic as a pure
+// function and is host-tested by tools/test_pil_protocol.c.
 //
 // Because the exchange is a synchronous handshake, nothing has to run in real
 // time - MATLAB blocks for each reply and then advances its own clock by Ts.

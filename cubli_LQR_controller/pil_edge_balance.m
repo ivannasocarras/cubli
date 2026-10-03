@@ -29,9 +29,20 @@ end
 if nargin < 2 || isempty(theta0_deg), theta0_deg = 5; end
 
 %% -------- Plant parameters (must match edge_balance_model.m) --------
-m=1.146; l=0.100; I1=0.0200; I2=0.000189; g=9.81;
-T = 0.30; w_max = 800; fs = 200; Ts = 1/fs;
-J = I1+I2; k = I2/J; a21 = m*g*l/J;
+% MEASURED values (2026-08). These were PLACEHOLDERS until 2026-09-28 - the
+% script still carried m=1.146, T=0.30, w_max=800 while the firmware had long
+% since been rebuilt around the measured plant, so local_gain() below computed
+% a gain for a cube that does not exist and this script would have reported a
+% MISMATCH that was its own fault.
+m = 0.945; l = 0.1075; I2 = 8.593e-05; g = 9.81;
+a21 = 68.4;                 % fitted from 5 release-and-fall runs
+J   = m*g*l/a21;            % so the pair stays consistent
+I1  = J - I2;
+k   = I2/J;
+T = 0.572; fs = 200; Ts = 1/fs;
+% Must match balance_control.h, not the design value: the firmware clamps and
+% deadbands the command, so the reference has to do the same.
+w_max = 317.0; deadband = 8.0;
 
 plant = @(x,u) [ x(2);
                  a21*sin(x(1)) - (k/T)*(u - x(3));
@@ -49,7 +60,7 @@ flush(s);
 % Sync: ping until the board answers, so a mid-boot log burst can't be
 % mistaken for a reply.
 writeline(s, "PILPING");
-if ~wait_for(s, "PILREADY", 20)
+if ~wait_for(s, "PILREADY", 200)
     error(['No PILREADY from the board. Check that it is flashed with ' ...
            'CUBLI_MODE_PIL and that no serial monitor holds the port.']);
 end
@@ -64,7 +75,7 @@ tic;
 for i = 1:nsteps
     writeline(s, sprintf("PILQ,%.6f,%.6f,%.4f", x(1), x(2), x(3)));
 
-    reply = read_tagged(s, "PILR,", 10);
+    reply = read_tagged(s, "PILR,", 200);
     if isempty(reply)
         error('No PILR reply at step %d (t=%.3f s).', i, t(i));
     end
@@ -89,6 +100,7 @@ x = [theta0_deg*pi/180; 0; 0];
 ref_x = zeros(nsteps,3); ref_u = zeros(nsteps,1);
 for i = 1:nsteps
     u = max(min(-Kd*x, w_max), -w_max);
+    if abs(u) < deadband, u = 0; end     % the firmware's deadband, replicated
     ref_x(i,:) = x.'; ref_u(i) = u;
     for q = 1:sub
         k1=plant(x,u); k2=plant(x+h/2*k1,u); k3=plant(x+h/2*k2,u); k4=plant(x+h*k3,u);
@@ -101,7 +113,11 @@ d_theta = max(abs(pil_x(:,1)-ref_x(:,1)))*180/pi;
 d_u     = max(abs(pil_u-ref_u));
 fprintf('\nmax |theta| divergence : %.4f deg\n', d_theta);
 fprintf('max |cmd|   divergence : %.2f rad/s\n', d_u);
-if d_theta < 0.05 && d_u < 1.0
+% The command tolerance cannot be tight: the state crosses the wire as text and
+% the tilt gain is ~16000, so half a microradian is ~0.008 rad/s; and at the
+% deadband edge one side stops the wheel while the other commands 8 rad/s. The
+% trajectory is the meaningful comparison.
+if d_theta < 0.05 && d_u < deadband + 0.5
     fprintf('PASS - firmware control law matches the model.\n');
 else
     fprintf(2,['MISMATCH - the firmware is not computing what the model does.\n' ...
@@ -120,6 +136,10 @@ end
 
 %% -------- helpers --------
 function ok = wait_for(s, tag, tries)
+    % Opening the port resets the board, and the ROM/bootloader banner prints
+    % ~30 lines before the app can silence logging, so this has to out-wait the
+    % whole thing. Re-ping periodically in case the board came up before MATLAB
+    % was listening and its one startup PILREADY went unheard.
     ok = false;
     for i = 1:tries
         try
@@ -128,6 +148,7 @@ function ok = wait_for(s, tag, tries)
             writeline(s, "PILPING"); continue;
         end
         if startsWith(strtrim(ln), tag), ok = true; return; end
+        if mod(i, 10) == 0, writeline(s, "PILPING"); end
     end
 end
 
@@ -143,7 +164,12 @@ function body = read_tagged(s, tag, tries)
             body = char(extractAfter(ln, tag));
             return;
         end
-        % anything else is console noise - keep looking
+        % anything else is console noise - keep looking. Be patient: a task
+        % logging mid-exchange can put a dozen lines between the query and the
+        % reply (BLE/WiFi bring-up did exactly that, 2026-09-28), so giving up
+        % after a handful of lines reports a failure the board never had. The
+        % firmware now silences logs in PIL mode; this is the second line of
+        % defence.
     end
 end
 
@@ -152,4 +178,6 @@ function Kd = local_gain(a21,k,T,Ts)
     B = [0; -k/T; 1/T];
     sysd = c2d(ss(A,B,eye(3),zeros(3,1)), Ts, 'zoh');
     Kd = dlqr(sysd.A, sysd.B, diag([500 10 0.02]), 0.1);
+    % Q/R as in edge_balance_model.m; against the measured plant this gives
+    % K ~ [-15996.6, -1934.2, -2.05], which is what balance_control.c carries.
 end

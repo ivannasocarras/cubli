@@ -1,0 +1,447 @@
+[0;32mI (5584) IMU_CAL: Gyroscope calibration complete.[0m
+[0;32mI (5584) IMU_CAL: Gyro bias counts: X=73.080 Y=-30.030 Z=-35.180[0m
+[0;33mW (5584) CUBLI_MAIN: Mode: CORNER_ROCK - capture the corner reference, then rock the cube on that corner.[0m
+[0;32mI (5594) BLE_INIT: BT controller compile version [2edb0b0][0m
+[0;32mI (5597) BLE_INIT: Using main XTAL as clock source[0m
+[0;32mI (5602) BLE_INIT: Feature Config, ADV:1, BLE_50:1, DTM:1, SCAN:1, CCA:0, SMP:1, CONNECT:1[0m
+[0;32mI (5611) BLE_INIT: Bluetooth MAC: 3c:dc:75:6b:b2:92[0m
+[0;32mI (5616) phy_init: phy_version 701,f4f1da3a,Mar  3 2025,15:50:10[0m
+[0;32mI (5663) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (5664) NimBLE: Failed to restore IRKs from store; status=8[0m
+
+[0;32mI (5665) BLE_MANAGER: NimBLE synced, advertising as "cubli".[0m
+[0;32mI (5669) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (5673) NimBLE: disc_mode=2[0m
+[0;32mI (5676) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=0 adv_itvl_max=0[0m
+[0;32mI (5685) NimBLE: [0m
+
+[0;32mI (5690) pp: pp rom version: e7ae62f[0m
+[0;32mI (5691) net80211: net80211 rom version: e7ae62f[0m
+[0;32mI (5696) wifi:wifi driver task: 3fcc3c28, prio:23, stack:6656, core=0[0m
+[0;32mI (5711) wifi:wifi firmware version: 14da9b7[0m
+[0;32mI (5712) wifi:wifi certification version: v7.0[0m
+[0;32mI (5712) wifi:config NVS flash: enabled[0m
+[0;32mI (5712) wifi:config nano formatting: disabled[0m
+[0;32mI (5717) wifi:Init data frame dynamic rx buffer num: 32[0m
+[0;32mI (5722) wifi:Init static rx mgmt buffer num: 5[0m
+[0;32mI (5726) wifi:Init management short buffer num: 32[0m
+[0;32mI (5730) wifi:Init dynamic tx buffer num: 32[0m
+[0;32mI (5734) wifi:Init static tx FG buffer num: 2[0m
+[0;32mI (5739) wifi:Init static rx buffer size: 1600[0m
+[0;32mI (5743) wifi:Init static rx buffer num: 10[0m
+[0;32mI (5747) wifi:Init dynamic rx buffer num: 32[0m
+[0;32mI (5752) wifi_init: rx ba win: 6[0m
+[0;32mI (5753) wifi_init: accept mbox: 6[0m
+[0;32mI (5757) wifi_init: tcpip mbox: 32[0m
+[0;32mI (5760) wifi_init: udp mbox: 6[0m
+[0;32mI (5763) wifi_init: tcp mbox: 6[0m
+[0;32mI (5765) wifi_init: tcp tx win: 5760[0m
+[0;32mI (5769) wifi_init: tcp rx win: 5760[0m
+[0;32mI (5772) wifi_init: tcp mss: 1440[0m
+[0;32mI (5775) wifi_init: WiFi IRAM OP enabled[0m
+[0;32mI (5779) wifi_init: WiFi RX IRAM OP enabled[0m
+[0;32mI (5785) wifi:mode : sta (3c:dc:75:6b:b2:90)[0m
+[0;32mI (5787) wifi:enable tsf[0m
+[0;32mI (5793) mdns_mem: mDNS task will be created from internal RAM[0m
+[0;32mI (5799) WS_TELEMETRY: WebSocket telemetry available at /ws (port 80).[0m
+[0;32mI (5801) CUBLI_MAIN: Orientation (deg): roll=9.5 pitch=7.8 yaw=1.2 | vbat=15.27 V[0m
+[0;32mI (6808) CUBLI_MAIN: Orientation (deg): roll=47.2 pitch=32.5 yaw=17.2 | vbat=15.35 V[0m
+[0;32mI (7809) CUBLI_MAIN: Orientation (deg): roll=47.8 pitch=33.0 yaw=21.8 | vbat=15.39 V[0m
+[0;32mI (8809) CUBLI_MAIN: Orientation (deg): roll=46.4 pitch=33.0 yaw=24.9 | vbat=15.41 V[0m
+[0;32mI (9809) CUBLI_MAIN: Orientation (deg): roll=46.3 pitch=32.5 yaw=28.8 | vbat=15.43 V[0m
+[0;32mI (10609) wifi:Coexist: Wi-Fi connect fail, apply reconnect coex policy[0m
+
+[0;33mW (10611) WIFI_MANAGER: Disconnected from "7206" - retrying.[0m
+[0;32mI (10809) CUBLI_MAIN: Orientation (deg): roll=45.4 pitch=33.1 yaw=32.3 | vbat=15.43 V[0m
+[0;32mI (11587) ORIENTATION_TASK: Orientation acquired - beta 0.500 -> 0.010 (trusting the gyro).[0m
+[0;32mI (11809) CUBLI_MAIN: Orientation (deg): roll=45.3 pitch=33.9 yaw=35.9 | vbat=15.43 V[0m
+[0;32mI (12809) CUBLI_MAIN: Orientation (deg): roll=45.4 pitch=33.5 yaw=39.9 | vbat=15.44 V[0m
+[0;33mW (13592) CORNER_ROCK: CAPTURE: stand the cube on its CORNER, hold it balanced and still for ~1 s.[0m
+[0;32mI (13613) CORNER_ROCK: CAPTURE  up=(-0.549 +0.598 +0.584)  rate=0.822  span=0.00 deg  still 0/50[0m
+[0;32mI (13810) CUBLI_MAIN: Orientation (deg): roll=45.6 pitch=33.3 yaw=43.7 | vbat=15.43 V[0m
+[0;32mI (14133) CORNER_ROCK: CAPTURE  up=(-0.548 +0.598 +0.585)  rate=0.094  span=0.00 deg  still 0/50[0m
+[0;32mI (14633) CORNER_ROCK: CAPTURE  up=(-0.549 +0.595 +0.587)  rate=0.078  span=0.00 deg  still 0/50[0m
+[0;32mI (14811) CUBLI_MAIN: Orientation (deg): roll=45.4 pitch=33.3 yaw=47.6 | vbat=15.43 V[0m
+[0;32mI (15153) CORNER_ROCK: CAPTURE  up=(-0.547 +0.599 +0.584)  rate=0.079  span=0.00 deg  still 0/50[0m
+[0;32mI (15431) wifi:Coexist: Wi-Fi connect fail, apply reconnect coex policy[0m
+
+[0;33mW (15433) WIFI_MANAGER: Disconnected from "7206" - retrying.[0m
+[0;32mI (15585) ORIENTATION_TASK: gyro bias 0.0000 0.0000 0.0000 rad/s (0.000 deg/s on z) | gate: gyro 0.1373/0.12 accel 1.038/1.00 still 0/100[0m
+[0;32mI (15673) CORNER_ROCK: CAPTURE  up=(-0.548 +0.597 +0.586)  rate=0.099  span=0.00 deg  still 0/50[0m
+[0;32mI (15811) CUBLI_MAIN: Orientation (deg): roll=45.4 pitch=33.3 yaw=51.5 | vbat=15.43 V[0m
+[0;32mI (16193) CORNER_ROCK: CAPTURE  up=(-0.549 +0.593 +0.589)  rate=0.086  span=0.00 deg  still 0/50[0m
+[0;32mI (16693) CORNER_ROCK: CAPTURE  up=(-0.552 +0.590 +0.590)  rate=0.083  span=0.00 deg  still 0/50[0m
+[0;32mI (16811) CUBLI_MAIN: Orientation (deg): roll=44.9 pitch=33.6 yaw=55.0 | vbat=15.43 V[0m
+[0;32mI (17213) CORNER_ROCK: CAPTURE  up=(-0.551 +0.593 +0.587)  rate=0.089  span=0.00 deg  still 0/50[0m
+[0;32mI (17733) CORNER_ROCK: CAPTURE  up=(-0.554 +0.589 +0.589)  rate=0.090  span=0.00 deg  still 0/50[0m
+[0;32mI (17811) CUBLI_MAIN: Orientation (deg): roll=44.9 pitch=33.7 yaw=58.8 | vbat=15.44 V[0m
+[0;32mI (18253) CORNER_ROCK: CAPTURE  up=(-0.546 +0.599 +0.586)  rate=0.066  span=0.00 deg  still 0/50[0m
+[0;32mI (18773) CORNER_ROCK: CAPTURE  up=(-0.548 +0.595 +0.588)  rate=0.098  span=0.03 deg  still 0/50[0m
+[0;32mI (18812) CUBLI_MAIN: Orientation (deg): roll=45.3 pitch=33.3 yaw=62.6 | vbat=15.44 V[0m
+[0;32mI (19293) CORNER_ROCK: CAPTURE  up=(-0.555 +0.587 +0.590)  rate=0.088  span=0.00 deg  still 0/50[0m
+[0;32mI (19813) CORNER_ROCK: CAPTURE  up=(-0.553 +0.589 +0.589)  rate=0.067  span=0.00 deg  still 0/50[0m
+[0;32mI (19814) CUBLI_MAIN: Orientation (deg): roll=45.0 pitch=33.6 yaw=66.2 | vbat=15.43 V[0m
+[0;32mI (20252) wifi:Coexist: Wi-Fi connect fail, apply reconnect coex policy[0m
+
+[0;33mW (20254) WIFI_MANAGER: Disconnected from "7206" - retrying.[0m
+[0;32mI (20333) CORNER_ROCK: CAPTURE  up=(-0.552 +0.590 +0.590)  rate=0.089  span=0.00 deg  still 0/50[0m
+[0;32mI (20818) CUBLI_MAIN: Orientation (deg): roll=44.9 pitch=33.8 yaw=69.9 | vbat=15.43 V[0m
+[0;32mI (20853) CORNER_ROCK: CAPTURE  up=(-0.556 +0.587 +0.589)  rate=0.084  span=0.00 deg  still 0/50[0m
+[0;32mI (21353) CORNER_ROCK: CAPTURE  up=(-0.555 +0.589 +0.587)  rate=0.061  span=0.00 deg  still 0/50[0m
+[0;32mI (21818) CUBLI_MAIN: Orientation (deg): roll=45.1 pitch=33.7 yaw=73.7 | vbat=15.43 V[0m
+[0;32mI (21853) CORNER_ROCK: CAPTURE  up=(-0.555 +0.589 +0.587)  rate=0.096  span=0.00 deg  still 0/50[0m
+[0;32mI (22373) CORNER_ROCK: CAPTURE  up=(-0.554 +0.589 +0.589)  rate=0.086  span=0.00 deg  still 0/50[0m
+[0;32mI (22819) CUBLI_MAIN: Orientation (deg): roll=45.2 pitch=33.4 yaw=77.3 | vbat=15.43 V[0m
+[0;32mI (22873) CORNER_ROCK: CAPTURE  up=(-0.550 +0.593 +0.588)  rate=0.072  span=0.00 deg  still 0/50[0m
+[0;32mI (23373) CORNER_ROCK: CAPTURE  up=(-0.551 +0.591 +0.589)  rate=0.094  span=0.00 deg  still 0/50[0m
+[0;32mI (23819) CUBLI_MAIN: Orientation (deg): roll=44.9 pitch=33.5 yaw=80.7 | vbat=15.43 V[0m
+[0;32mI (23873) CORNER_ROCK: CAPTURE  up=(-0.552 +0.589 +0.590)  rate=0.071  span=0.00 deg  still 0/50[0m
+[0;32mI (24393) CORNER_ROCK: CAPTURE  up=(-0.556 +0.586 +0.590)  rate=0.097  span=0.00 deg  still 0/50[0m
+[0;32mI (24819) CUBLI_MAIN: Orientation (deg): roll=44.7 pitch=33.7 yaw=84.4 | vbat=15.43 V[0m
+[0;32mI (24913) CORNER_ROCK: CAPTURE  up=(-0.555 +0.586 +0.591)  rate=0.085  span=0.00 deg  still 0/50[0m
+[0;32mI (25074) wifi:Coexist: Wi-Fi connect fail, apply reconnect coex policy[0m
+
+[0;33mW (25075) WIFI_MANAGER: Disconnected from "7206" - retrying.[0m
+[0;32mI (25413) CORNER_ROCK: CAPTURE  up=(-0.555 +0.586 +0.591)  rate=0.083  span=0.00 deg  still 0/50[0m
+[0;32mI (25585) ORIENTATION_TASK: gyro bias 0.0000 0.0000 0.0000 rad/s (0.000 deg/s on z) | gate: gyro 0.1196/0.12 accel 1.037/1.00 still 1/100[0m
+[0;32mI (25819) CUBLI_MAIN: Orientation (deg): roll=45.0 pitch=33.4 yaw=88.1 | vbat=15.43 V[0m
+[0;32mI (25913) CORNER_ROCK: CAPTURE  up=(-0.552 +0.590 +0.589)  rate=0.085  span=0.00 deg  still 0/50[0m
+[0;32mI (26433) CORNER_ROCK: CAPTURE  up=(-0.552 +0.591 +0.589)  rate=0.067  span=0.00 deg  still 0/50[0m
+[0;32mI (26819) CUBLI_MAIN: Orientation (deg): roll=45.0 pitch=33.4 yaw=91.8 | vbat=15.43 V[0m
+[0;32mI (26953) CORNER_ROCK: CAPTURE  up=(-0.551 +0.590 +0.590)  rate=0.082  span=0.00 deg  still 0/50[0m
+[0;32mI (27473) CORNER_ROCK: CAPTURE  up=(-0.554 +0.584 +0.593)  rate=0.098  span=0.00 deg  still 0/50[0m
+[0;32mI (27819) CUBLI_MAIN: Orientation (deg): roll=44.8 pitch=33.6 yaw=95.7 | vbat=15.43 V[0m
+[0;32mI (27993) CORNER_ROCK: CAPTURE  up=(-0.554 +0.585 +0.592)  rate=0.073  span=0.00 deg  still 0/50[0m
+[0;32mI (28513) CORNER_ROCK: CAPTURE  up=(-0.551 +0.591 +0.589)  rate=0.081  span=0.00 deg  still 0/50[0m
+[0;32mI (28819) CUBLI_MAIN: Orientation (deg): roll=45.2 pitch=33.5 yaw=99.5 | vbat=15.44 V[0m
+[0;32mI (29033) CORNER_ROCK: CAPTURE  up=(-0.553 +0.590 +0.588)  rate=0.080  span=0.00 deg  still 0/50[0m
+[0;32mI (29553) CORNER_ROCK: CAPTURE  up=(-0.554 +0.590 +0.588)  rate=0.086  span=0.00 deg  still 0/50[0m
+[0;32mI (29819) CUBLI_MAIN: Orientation (deg): roll=44.8 pitch=33.7 yaw=103.2 | vbat=15.44 V[0m
+[0;32mI (29895) wifi:Coexist: Wi-Fi connect fail, apply reconnect coex policy[0m
+
+[0;33mW (29897) WIFI_MANAGER: Disconnected from "7206" - retrying.[0m
+[0;32mI (30073) CORNER_ROCK: CAPTURE  up=(-0.553 +0.588 +0.589)  rate=0.071  span=0.00 deg  still 0/50[0m
+[0;32mI (30593) CORNER_ROCK: CAPTURE  up=(-0.553 +0.590 +0.589)  rate=0.098  span=0.00 deg  still 0/50[0m
+[0;32mI (30819) CUBLI_MAIN: Orientation (deg): roll=45.0 pitch=33.5 yaw=107.2 | vbat=15.43 V[0m
+[0;32mI (31113) CORNER_ROCK: CAPTURE  up=(-0.551 +0.589 +0.590)  rate=0.064  span=0.00 deg  still 0/50[0m
+[0;32mI (31633) CORNER_ROCK: CAPTURE  up=(-0.552 +0.590 +0.589)  rate=0.077  span=0.00 deg  still 0/50[0m
+[0;32mI (31819) CUBLI_MAIN: Orientation (deg): roll=45.1 pitch=33.6 yaw=111.0 | vbat=15.43 V[0m
+[0;32mI (32153) CORNER_ROCK: CAPTURE  up=(-0.557 +0.585 +0.589)  rate=0.079  span=0.00 deg  still 0/50[0m
+[0;32mI (32673) CORNER_ROCK: CAPTURE  up=(-0.555 +0.588 +0.589)  rate=0.097  span=0.00 deg  still 0/50[0m
+[0;32mI (32820) CUBLI_MAIN: Orientation (deg): roll=44.9 pitch=33.7 yaw=114.8 | vbat=15.43 V[0m
+[0;32mI (33193) CORNER_ROCK: CAPTURE  up=(-0.555 +0.586 +0.591)  rate=0.080  span=0.00 deg  still 0/50[0m
+[0;32mI (33713) CORNER_ROCK: CAPTURE  up=(-0.550 +0.590 +0.591)  rate=0.076  span=0.00 deg  still 0/50[0m
+[0;32mI (33820) CUBLI_MAIN: Orientation (deg): roll=44.8 pitch=33.5 yaw=118.7 | vbat=15.43 V[0m
+[0;32mI (34233) CORNER_ROCK: CAPTURE  up=(-0.552 +0.586 +0.593)  rate=0.078  span=0.00 deg  still 0/50[0m
+[0;32mI (34716) wifi:Coexist: Wi-Fi connect fail, apply reconnect coex policy[0m
+
+[0;33mW (34718) WIFI_MANAGER: Disconnected from "7206" - retrying.[0m
+[0;32mI (34753) CORNER_ROCK: CAPTURE  up=(-0.550 +0.591 +0.590)  rate=0.080  span=0.00 deg  still 0/50[0m
+[0;32mI (34821) CUBLI_MAIN: Orientation (deg): roll=45.1 pitch=33.3 yaw=122.6 | vbat=15.43 V[0m
+[0;32mI (35253) CORNER_ROCK: CAPTURE  up=(-0.555 +0.585 +0.591)  rate=0.074  span=0.00 deg  still 0/50[0m
+[0;32mI (35590) ORIENTATION_TASK: gyro bias 0.0000 0.0000 0.0000 rad/s (0.000 deg/s on z) | gate: gyro 0.1192/0.12 accel 1.025/1.00 still 4/100[0m
+[0;32mI (35753) CORNER_ROCK: CAPTURE  up=(-0.553 +0.588 +0.590)  rate=0.075  span=0.00 deg  still 0/50[0m
+[0;32mI (35822) CUBLI_MAIN: Orientation (deg): roll=44.9 pitch=33.6 yaw=126.3 | vbat=15.43 V[0m
+[0;32mI (36273) CORNER_ROCK: CAPTURE  up=(-0.528 +0.623 +0.576)  rate=0.158  span=0.00 deg  still 0/50[0m
+[0;32mI (36773) CORNER_ROCK: CAPTURE  up=(-0.553 +0.577 +0.602)  rate=0.315  span=0.00 deg  still 0/50[0m
+[0;32mI (36822) CUBLI_MAIN: Orientation (deg): roll=43.8 pitch=33.0 yaw=126.6 | vbat=15.43 V[0m
+[0;32mI (37273) CORNER_ROCK: CAPTURE  up=(-0.520 +0.580 +0.627)  rate=0.213  span=0.00 deg  still 0/50[0m
+[0;32mI (37793) CORNER_ROCK: CAPTURE  up=(-0.495 +0.531 +0.688)  rate=0.288  span=0.00 deg  still 0/50[0m
+[0;32mI (37822) CUBLI_MAIN: Orientation (deg): roll=37.8 pitch=29.7 yaw=131.3 | vbat=15.43 V[0m
+[0;32mI (38313) CORNER_ROCK: CAPTURE  up=(-0.478 +0.576 +0.663)  rate=0.220  span=0.00 deg  still 0/50[0m
+[0;32mI (38823) CUBLI_MAIN: Orientation (deg): roll=46.5 pitch=31.5 yaw=126.4 | vbat=15.43 V[0m
+[0;32mI (38833) CORNER_ROCK: CAPTURE  up=(-0.523 +0.619 +0.586)  rate=0.214  span=0.00 deg  still 0/50[0m
+[0;32mI (39353) CORNER_ROCK: CAPTURE  up=(-0.605 +0.585 +0.540)  rate=0.247  span=0.00 deg  still 0/50[0m
+[0;32mI (39538) wifi:Coexist: Wi-Fi connect fail, apply reconnect coex policy[0m
+
+[0;33mW (39539) WIFI_MANAGER: Disconnected from "7206" - retrying.[0m
+[0;32mI (39824) CUBLI_MAIN: Orientation (deg): roll=47.5 pitch=41.9 yaw=132.7 | vbat=15.44 V[0m
+[0;32mI (39873) CORNER_ROCK: CAPTURE  up=(-0.669 +0.545 +0.505)  rate=0.133  span=0.03 deg  still 0/50[0m
+[0;32mI (40393) CORNER_ROCK: CAPTURE  up=(-0.646 +0.538 +0.541)  rate=0.160  span=0.00 deg  still 0/50[0m
+[0;32mI (40825) CUBLI_MAIN: Orientation (deg): roll=44.9 pitch=36.4 yaw=132.9 | vbat=15.43 V[0m
+[0;32mI (40913) CORNER_ROCK: CAPTURE  up=(-0.579 +0.582 +0.571)  rate=0.222  span=0.00 deg  still 0/50[0m
+[0;32mI (41433) CORNER_ROCK: CAPTURE  up=(-0.489 +0.641 +0.592)  rate=0.254  span=0.00 deg  still 0/50[0m
+[0;32mI (41826) CUBLI_MAIN: Orientation (deg): roll=45.8 pitch=23.5 yaw=134.4 | vbat=15.43 V[0m
+[0;32mI (41953) CORNER_ROCK: CAPTURE  up=(-0.363 +0.661 +0.657) NOT ON A CORNER  rate=0.322  span=0.00 deg  still 0/50[0m
+[0;32mI (42473) CORNER_ROCK: CAPTURE  up=(-0.310 +0.661 +0.684) NOT ON A CORNER  rate=0.152  span=0.03 deg  still 0/50[0m
+[0;32mI (42826) CUBLI_MAIN: Orientation (deg): roll=40.6 pitch=23.9 yaw=135.2 | vbat=15.43 V[0m
+[0;32mI (42993) CORNER_ROCK: CAPTURE  up=(-0.460 +0.560 +0.689)  rate=0.429  span=0.00 deg  still 0/50[0m
+[0;32mI (43513) CORNER_ROCK: CAPTURE  up=(-0.583 +0.551 +0.597)  rate=0.182  span=0.00 deg  still 0/50[0m
+[0;32mI (43827) CUBLI_MAIN: Orientation (deg): roll=48.3 pitch=35.6 yaw=142.2 | vbat=15.43 V[0m
+[0;32mI (44033) CORNER_ROCK: CAPTURE  up=(-0.571 +0.649 +0.503)  rate=0.286  span=0.00 deg  still 0/50[0m
+[0;32mI (44359) wifi:Coexist: Wi-Fi connect fail, apply reconnect coex policy[0m
+
+[0;33mW (44361) WIFI_MANAGER: Disconnected from "7206" - retrying.[0m
+[0;32mI (44553) CORNER_ROCK: CAPTURE  up=(-0.517 +0.743 +0.426)  rate=0.214  span=0.00 deg  still 0/50[0m
+[0;32mI (44827) CUBLI_MAIN: Orientation (deg): roll=62.3 pitch=30.2 yaw=153.7 | vbat=15.42 V[0m
+[0;32mI (45073) CORNER_ROCK: CAPTURE  up=(-0.502 +0.753 +0.426) NOT ON A CORNER  rate=0.215  span=0.00 deg  still 0/50[0m
+[0;32mI (45573) CORNER_ROCK: CAPTURE  up=(-0.538 +0.660 +0.524)  rate=0.316  span=0.00 deg  still 0/50[0m
+[0;32mI (45595) ORIENTATION_TASK: gyro bias 0.0000 0.0000 0.0000 rad/s (0.000 deg/s on z) | gate: gyro 0.4285/0.12 accel 1.002/1.00 still 0/100[0m
+[0;32mI (45827) CUBLI_MAIN: Orientation (deg): roll=48.6 pitch=34.9 yaw=147.2 | vbat=15.43 V[0m
+[0;32mI (46093) CORNER_ROCK: CAPTURE  up=(-0.584 +0.555 +0.592)  rate=0.287  span=0.00 deg  still 0/50[0m
+[0;32mI (46613) CORNER_ROCK: CAPTURE  up=(-0.561 +0.542 +0.626)  rate=0.801  span=0.00 deg  still 0/50[0m
+[0;32mI (46828) CUBLI_MAIN: Orientation (deg): roll=43.7 pitch=33.2 yaw=169.3 | vbat=15.43 V[0m
+[0;32mI (47113) CORNER_ROCK: CAPTURE  up=(-0.502 +0.637 +0.585)  rate=0.861  span=0.00 deg  still 0/50[0m
+[0;32mI (47633) CORNER_ROCK: CAPTURE  up=(-0.483 +0.652 +0.584)  rate=0.232  span=0.00 deg  still 0/50[0m
+[0;32mI (47828) CUBLI_MAIN: Orientation (deg): roll=45.4 pitch=30.1 yaw=-170.3 | vbat=15.43 V[0m
+[0;32mI (48133) CORNER_ROCK: CAPTURE  up=(-0.545 +0.530 +0.650)  rate=0.432  span=0.00 deg  still 0/50[0m
+[0;32mI (48633) CORNER_ROCK: CAPTURE  up=(-0.622 +0.495 +0.607)  rate=1.419  span=0.00 deg  still 0/50[0m
+[0;32mI (48829) CUBLI_MAIN: Orientation (deg): roll=41.6 pitch=37.9 yaw=-125.6 | vbat=15.43 V[0m
+[0;32mI (49153) CORNER_ROCK: CAPTURE  up=(-0.575 +0.561 +0.595)  rate=0.718  span=0.00 deg  still 0/50[0m
+[0;32mI (49180) wifi:Coexist: Wi-Fi connect fail, apply reconnect coex policy[0m
+
+[0;33mW (49182) WIFI_MANAGER: Disconnected from "7206" - retrying.[0m
+[0;32mI (49653) CORNER_ROCK: CAPTURE  up=(-0.551 +0.600 +0.581)  rate=0.671  span=0.00 deg  still 0/50[0m
+[0;32mI (49830) CUBLI_MAIN: Orientation (deg): roll=45.7 pitch=33.7 yaw=-159.6 | vbat=15.44 V[0m
+[0;32mI (50153) CORNER_ROCK: CAPTURE  up=(-0.541 +0.586 +0.603)  rate=0.904  span=0.00 deg  still 0/50[0m
+[0;32mI (50673) CORNER_ROCK: CAPTURE  up=(-0.537 +0.562 +0.629)  rate=0.542  span=0.00 deg  still 0/50[0m
+[0;32mI (50830) CUBLI_MAIN: Orientation (deg): roll=41.1 pitch=31.9 yaw=157.5 | vbat=15.43 V[0m
+[0;32mI (51193) CORNER_ROCK: CAPTURE  up=(-0.549 +0.549 +0.630)  rate=0.548  span=0.00 deg  still 0/50[0m
+[0;32mI (51713) CORNER_ROCK: CAPTURE  up=(-0.575 +0.576 +0.581)  rate=1.419  span=0.00 deg  still 0/50[0m
+[0;32mI (51830) CUBLI_MAIN: Orientation (deg): roll=45.4 pitch=35.0 yaw=-153.8 | vbat=15.43 V[0m
+[0;32mI (52213) CORNER_ROCK: CAPTURE  up=(-0.545 +0.614 +0.571)  rate=1.024  span=0.00 deg  still 0/50[0m
+[0;32mI (52733) CORNER_ROCK: CAPTURE  up=(-0.546 +0.594 +0.591)  rate=0.628  span=0.00 deg  still 0/50[0m
+[0;32mI (52830) CUBLI_MAIN: Orientation (deg): roll=44.7 pitch=33.4 yaw=-104.0 | vbat=15.43 V[0m
+[0;32mI (53253) CORNER_ROCK: CAPTURE  up=(-0.574 +0.576 +0.583)  rate=0.887  span=0.00 deg  still 0/50[0m
+[0;32mI (53753) CORNER_ROCK: CAPTURE  up=(-0.576 +0.510 +0.639)  rate=0.334  span=0.00 deg  still 0/50[0m
+[0;32mI (53831) CUBLI_MAIN: Orientation (deg): roll=39.7 pitch=35.0 yaw=-139.3 | vbat=15.43 V[0m
+[0;32mI (54001) wifi:Coexist: Wi-Fi connect fail, apply reconnect coex policy[0m
+
+[0;33mW (54003) WIFI_MANAGER: Disconnected from "7206" - retrying.[0m
+[0;32mI (54253) CORNER_ROCK: CAPTURE  up=(-0.542 +0.611 +0.577)  rate=0.306  span=0.00 deg  still 0/50[0m
+[0;32mI (54773) CORNER_ROCK: CAPTURE  up=(-0.509 +0.642 +0.573)  rate=0.176  span=0.00 deg  still 0/50[0m
+[0;32mI (54832) CUBLI_MAIN: Orientation (deg): roll=48.1 pitch=30.9 yaw=-128.3 | vbat=15.43 V[0m
+[0;32mI (55293) CORNER_ROCK: CAPTURE  up=(-0.578 +0.569 +0.584)  rate=0.292  span=0.00 deg  still 0/50[0m
+[0;32mI (55599) ORIENTATION_TASK: gyro bias 0.0000 0.0000 0.0000 rad/s (0.000 deg/s on z) | gate: gyro 0.3366/0.12 accel 1.032/1.00 still 0/100[0m
+[0;32mI (55813) CORNER_ROCK: CAPTURE  up=(-0.602 +0.596 +0.531)  rate=0.145  span=0.00 deg  still 0/50[0m
+[0;32mI (55832) CUBLI_MAIN: Orientation (deg): roll=48.5 pitch=36.9 yaw=-122.2 | vbat=15.43 V[0m
+[0;32mI (56333) CORNER_ROCK: CAPTURE  up=(-0.531 +0.618 +0.580)  rate=0.271  span=0.00 deg  still 0/50[0m
+[0;32mI (56832) CUBLI_MAIN: Orientation (deg): roll=50.0 pitch=29.9 yaw=-116.8 | vbat=15.44 V[0m
+[0;32mI (56833) CORNER_ROCK: CAPTURE  up=(-0.498 +0.664 +0.558)  rate=0.147  span=0.00 deg  still 0/50[0m
+[0;32mI (57353) CORNER_ROCK: CAPTURE  up=(-0.488 +0.684 +0.542)  rate=0.153  span=0.00 deg  still 0/50[0m
+[0;32mI (57832) CUBLI_MAIN: Orientation (deg): roll=51.0 pitch=31.3 yaw=-112.6 | vbat=15.43 V[0m
+[0;32mI (57873) CORNER_ROCK: CAPTURE  up=(-0.519 +0.666 +0.536)  rate=0.128  span=0.00 deg  still 0/50[0m
+[0;32mI (58373) CORNER_ROCK: CAPTURE  up=(-0.530 +0.651 +0.544)  rate=0.232  span=0.00 deg  still 0/50[0m
+[0;32mI (58822) wifi:Coexist: Wi-Fi connect fail, apply reconnect coex policy[0m
+
+[0;33mW (58824) WIFI_MANAGER: Disconnected from "7206" - retrying.[0m
+[0;32mI (58833) CUBLI_MAIN: Orientation (deg): roll=47.9 pitch=33.3 yaw=-112.0 | vbat=15.43 V[0m
+[0;32mI (58893) CORNER_ROCK: CAPTURE  up=(-0.545 +0.624 +0.560)  rate=0.189  span=0.00 deg  still 0/50[0m
+[0;32mI (59393) CORNER_ROCK: CAPTURE  up=(-0.566 +0.548 +0.616)  rate=0.324  span=0.00 deg  still 0/50[0m
+[0;32mI (59835) CUBLI_MAIN: Orientation (deg): roll=47.9 pitch=34.2 yaw=-105.4 | vbat=15.43 V[0m
+[0;32mI (59913) CORNER_ROCK: CAPTURE  up=(-0.547 +0.623 +0.559)  rate=0.277  span=0.00 deg  still 0/50[0m
+[0;32mI (60433) CORNER_ROCK: CAPTURE  up=(-0.494 +0.573 +0.653)  rate=0.236  span=0.00 deg  still 0/50[0m
+[0;32mI (60835) CUBLI_MAIN: Orientation (deg): roll=46.2 pitch=31.9 yaw=-104.2 | vbat=15.43 V[0m
+[0;32mI (60953) CORNER_ROCK: CAPTURE  up=(-0.561 +0.617 +0.552)  rate=0.480  span=0.00 deg  still 0/50[0m
+[0;32mI (61453) CORNER_ROCK: CAPTURE  up=(-0.544 +0.633 +0.551)  rate=0.241  span=0.00 deg  still 0/50[0m
+[0;32mI (61835) CUBLI_MAIN: Orientation (deg): roll=47.7 pitch=32.7 yaw=-101.2 | vbat=15.43 V[0m
+[0;32mI (61953) CORNER_ROCK: CAPTURE  up=(-0.528 +0.613 +0.587)  rate=0.280  span=0.00 deg  still 0/50[0m
+[0;32mI (62473) CORNER_ROCK: CAPTURE  up=(-0.458 +0.588 +0.666)  rate=0.285  span=0.00 deg  still 0/50[0m
+[0;32mI (62835) CUBLI_MAIN: Orientation (deg): roll=38.1 pitch=22.4 yaw=-103.6 | vbat=15.46 V[0m
+[0;32mI (62973) CORNER_ROCK: CAPTURE  up=(-0.354 +0.557 +0.751) NOT ON A CORNER  rate=0.390  span=0.00 deg  still 0/50[0m
+[0;32mI (63493) CORNER_ROCK: CAPTURE  up=(-0.499 +0.584 +0.640)  rate=0.397  span=0.00 deg  still 0/50[0m
+[0;32mI (63644) wifi:Coexist: Wi-Fi connect fail, apply reconnect coex policy[0m
+
+[0;33mW (63646) WIFI_MANAGER: Disconnected from "7206" - retrying.[0m
+[0;32mI (63835) CUBLI_MAIN: Orientation (deg): roll=46.5 pitch=30.4 yaw=-98.5 | vbat=15.45 V[0m
+[0;32mI (64013) CORNER_ROCK: CAPTURE  up=(-0.515 +0.627 +0.584)  rate=0.233  span=0.00 deg  still 0/50[0m
+[0;32mI (64533) CORNER_ROCK: CAPTURE  up=(-0.565 +0.592 +0.575)  rate=0.299  span=0.00 deg  still 0/50[0m
+[0;32mI (64835) CUBLI_MAIN: Orientation (deg): roll=42.8 pitch=36.1 yaw=-102.0 | vbat=15.44 V[0m
+[0;32mI (65053) CORNER_ROCK: CAPTURE  up=(-0.564 +0.577 +0.590)  rate=0.221  span=0.00 deg  still 0/50[0m
+[0;32mI (65553) CORNER_ROCK: CAPTURE  up=(-0.506 +0.650 +0.567)  rate=0.150  span=0.00 deg  still 0/50[0m
+[0;32mI (65604) ORIENTATION_TASK: gyro bias 0.0000 0.0000 0.0000 rad/s (0.000 deg/s on z) | gate: gyro 0.2674/0.12 accel 1.034/1.00 still 0/100[0m
+[0;32mI (65835) CUBLI_MAIN: Orientation (deg): roll=46.0 pitch=35.0 yaw=-96.5 | vbat=15.43 V[0m
+[0;32mI (66073) CORNER_ROCK: CAPTURE  up=(-0.610 +0.549 +0.571)  rate=0.249  span=0.00 deg  still 0/50[0m
+[0;32mI (66593) CORNER_ROCK: CAPTURE  up=(-0.522 +0.620 +0.585)  rate=0.332  span=0.00 deg  still 0/50[0m
+[0;32mI (66835) CUBLI_MAIN: Orientation (deg): roll=47.6 pitch=30.3 yaw=-92.7 | vbat=15.44 V[0m
+[0;32mI (67093) CORNER_ROCK: CAPTURE  up=(-0.512 +0.628 +0.586)  rate=0.097  span=0.00 deg  still 0/50[0m
+[0;32mI (67613) CORNER_ROCK: CAPTURE  up=(-0.522 +0.594 +0.612)  rate=0.194  span=0.00 deg  still 0/50[0m
+[0;32mI (67835) CUBLI_MAIN: Orientation (deg): roll=44.8 pitch=26.6 yaw=-91.6 | vbat=15.46 V[0m
+[0;32mI (68113) CORNER_ROCK: CAPTURE  up=(-0.339 +0.754 +0.563) NOT ON A CORNER  rate=0.666  span=0.03 deg  still 0/50[0m
+[0;32mI (68465) wifi:Coexist: Wi-Fi connect fail, apply reconnect coex policy[0m
+
+[0;33mW (68467) WIFI_MANAGER: Disconnected from "7206" - retrying.[0m
+[0;32mI (68613) CORNER_ROCK: CAPTURE  up=(-0.549 +0.616 +0.566)  rate=0.465  span=0.00 deg  still 0/50[0m
+[0;32mI (68836) CUBLI_MAIN: Orientation (deg): roll=45.2 pitch=36.2 yaw=-87.9 | vbat=15.44 V[0m
+[0;32mI (69133) CORNER_ROCK: CAPTURE  up=(-0.541 +0.618 +0.571)  rate=0.371  span=0.00 deg  still 0/50[0m
+[0;32mI (69653) CORNER_ROCK: CAPTURE  up=(-0.580 +0.582 +0.570)  rate=0.387  span=0.00 deg  still 0/50[0m
+[0;32mI (69837) CUBLI_MAIN: Orientation (deg): roll=42.9 pitch=37.7 yaw=-87.1 | vbat=15.44 V[0m
+[0;32mI (70173) CORNER_ROCK: CAPTURE  up=(-0.610 +0.537 +0.583)  rate=0.164  span=0.00 deg  still 0/50[0m
+[0;32mI (70693) CORNER_ROCK: CAPTURE  up=(-0.520 +0.641 +0.564)  rate=0.157  span=0.00 deg  still 0/50[0m
+[0;32mI (70838) CUBLI_MAIN: Orientation (deg): roll=48.8 pitch=30.7 yaw=-79.7 | vbat=15.43 V[0m
+[0;32mI (71213) CORNER_ROCK: CAPTURE  up=(-0.471 +0.656 +0.590)  rate=0.262  span=0.00 deg  still 0/50[0m
+[0;32mI (71733) CORNER_ROCK: CAPTURE  up=(-0.424 +0.629 +0.651)  rate=0.190  span=0.00 deg  still 0/50[0m
+[0;32mI (71838) CUBLI_MAIN: Orientation (deg): roll=44.4 pitch=24.0 yaw=-79.8 | vbat=15.42 V[0m
+[0;32mI (72253) CORNER_ROCK: CAPTURE  up=(-0.362 +0.681 +0.636) NOT ON A CORNER  rate=0.145  span=0.00 deg  still 0/50[0m
+[0;32mI (72753) CORNER_ROCK: CAPTURE  up=(-0.397 +0.654 +0.644) NOT ON A CORNER  rate=0.123  span=0.00 deg  still 0/50[0m
+[0;32mI (72838) CUBLI_MAIN: Orientation (deg): roll=45.2 pitch=23.7 yaw=-75.5 | vbat=15.43 V[0m
+[0;32mI (73273) CORNER_ROCK: CAPTURE  up=(-0.412 +0.644 +0.645)  rate=0.115  span=0.00 deg  still 0/50[0m
+[0;32mI (73287) wifi:Coexist: Wi-Fi connect fail, apply reconnect coex policy[0m
+
+[0;33mW (73288) WIFI_MANAGER: Disconnected from "7206" - retrying.[0m
+[0;32mI (73773) CORNER_ROCK: CAPTURE  up=(-0.568 +0.536 +0.625)  rate=0.529  span=0.00 deg  still 0/50[0m
+[0;32mI (73839) CUBLI_MAIN: Orientation (deg): roll=39.7 pitch=36.4 yaw=-76.1 | vbat=15.43 V[0m
+[0;32mI (74293) CORNER_ROCK: CAPTURE  up=(-0.631 +0.497 +0.596)  rate=0.152  span=0.00 deg  still 0/50[0m
+[0;32mI (74813) CORNER_ROCK: CAPTURE  up=(-0.632 +0.529 +0.567)  rate=0.144  span=0.00 deg  still 0/50[0m
+[0;32mI (74839) CUBLI_MAIN: Orientation (deg): roll=42.9 pitch=39.3 yaw=-71.6 | vbat=15.43 V[0m
+[0;32mI (75313) CORNER_ROCK: CAPTURE  up=(-0.643 +0.518 +0.564)  rate=0.102  span=0.00 deg  still 0/50[0m
+[0;32mI (75606) ORIENTATION_TASK: gyro bias 0.0000 0.0000 0.0000 rad/s (0.000 deg/s on z) | gate: gyro 0.2634/0.12 accel 1.023/1.00 still 0/100[0m
+[0;32mI (75833) CORNER_ROCK: CAPTURE  up=(-0.591 +0.590 +0.551)  rate=0.176  span=0.00 deg  still 0/50[0m
+[0;32mI (75841) CUBLI_MAIN: Orientation (deg): roll=47.0 pitch=36.2 yaw=-65.5 | vbat=15.43 V[0m
+[0;32mI (76353) CORNER_ROCK: CAPTURE  up=(-0.585 +0.606 +0.540)  rate=0.155  span=0.00 deg  still 0/50[0m
+[0;32mI (76842) CUBLI_MAIN: Orientation (deg): roll=51.4 pitch=33.3 yaw=-57.7 | vbat=15.43 V[0m
+[0;32mI (76853) CORNER_ROCK: CAPTURE  up=(-0.549 +0.654 +0.521)  rate=0.098  span=0.03 deg  still 0/50[0m
+[0;32mI (77373) CORNER_ROCK: CAPTURE  up=(-0.545 +0.657 +0.521)  rate=0.107  span=0.00 deg  still 0/50[0m
+[0;32mI (77842) CUBLI_MAIN: Orientation (deg): roll=50.1 pitch=34.6 yaw=-54.5 | vbat=15.46 V[0m
+[0;32mI (77893) CORNER_ROCK: CAPTURE  up=(-0.570 +0.629 +0.529)  rate=0.110  span=0.00 deg  still 0/50[0m
+[0;32mI (78108) wifi:Coexist: Wi-Fi connect fail, apply reconnect coex policy[0m
+
+[0;33mW (78110) WIFI_MANAGER: Disconnected from "7206" - retrying.[0m
+[0;32mI (78393) CORNER_ROCK: CAPTURE  up=(-0.594 +0.600 +0.536)  rate=0.131  span=0.00 deg  still 0/50[0m
+[0;32mI (78842) CUBLI_MAIN: Orientation (deg): roll=46.4 pitch=38.2 yaw=-52.9 | vbat=15.45 V[0m
+[0;32mI (78913) CORNER_ROCK: CAPTURE  up=(-0.619 +0.568 +0.542)  rate=0.077  span=0.00 deg  still 0/50[0m
+[0;32mI (79433) CORNER_ROCK: CAPTURE  up=(-0.605 +0.583 +0.543)  rate=0.115  span=0.00 deg  still 0/50[0m
+[0;32mI (79842) CUBLI_MAIN: Orientation (deg): roll=48.7 pitch=35.7 yaw=-48.0 | vbat=15.43 V[0m
+[0;32mI (79953) CORNER_ROCK: CAPTURE  up=(-0.577 +0.616 +0.536)  rate=0.100  span=0.00 deg  still 0/50[0m
+[0;32mI (80473) CORNER_ROCK: CAPTURE  up=(-0.548 +0.650 +0.527)  rate=0.121  span=0.00 deg  still 0/50[0m
+[0;32mI (80842) CUBLI_MAIN: Orientation (deg): roll=51.8 pitch=32.1 yaw=-43.0 | vbat=15.43 V[0m
+[0;32mI (80993) CORNER_ROCK: CAPTURE  up=(-0.529 +0.668 +0.524)  rate=0.071  span=0.00 deg  still 0/50[0m
+[0;32mI (81513) CORNER_ROCK: CAPTURE  up=(-0.501 +0.694 +0.517)  rate=0.136  span=0.02 deg  still 0/50[0m
+[0;32mI (81842) CUBLI_MAIN: Orientation (deg): roll=52.6 pitch=31.0 yaw=-38.0 | vbat=15.43 V[0m
+[0;32mI (82033) CORNER_ROCK: CAPTURE  up=(-0.532 +0.663 +0.526)  rate=0.142  span=0.00 deg  still 0/50[0m
+[0;32mI (82553) CORNER_ROCK: CAPTURE  up=(-0.542 +0.653 +0.530)  rate=0.094  span=0.00 deg  still 0/50[0m
+[0;32mI (82843) CUBLI_MAIN: Orientation (deg): roll=50.6 pitch=33.3 yaw=-35.7 | vbat=15.45 V[0m
+[0;32mI (82929) wifi:Coexist: Wi-Fi connect fail, apply reconnect coex policy[0m
+
+[0;33mW (82931) WIFI_MANAGER: Disconnected from "7206" - retrying.[0m
+[0;32mI (83073) CORNER_ROCK: CAPTURE  up=(-0.562 +0.633 +0.533)  rate=0.124  span=0.00 deg  still 0/50[0m
+[0;32mI (83593) CORNER_ROCK: CAPTURE  up=(-0.606 +0.582 +0.542)  rate=0.146  span=0.00 deg  still 0/50[0m
+[0;32mI (83843) CUBLI_MAIN: Orientation (deg): roll=46.0 pitch=38.3 yaw=-34.0 | vbat=15.44 V[0m
+[0;32mI (84113) CORNER_ROCK: CAPTURE  up=(-0.628 +0.555 +0.545)  rate=0.099  span=0.00 deg  still 0/50[0m
+[0;32mI (84633) CORNER_ROCK: CAPTURE  up=(-0.631 +0.551 +0.546)  rate=0.083  span=0.00 deg  still 0/50[0m
+[0;32mI (84843) CUBLI_MAIN: Orientation (deg): roll=45.5 pitch=38.8 yaw=-30.2 | vbat=15.43 V[0m
+[0;32mI (85153) CORNER_ROCK: CAPTURE  up=(-0.610 +0.579 +0.541)  rate=0.110  span=0.00 deg  still 0/50[0m
+[0;32mI (85607) ORIENTATION_TASK: gyro bias 0.0000 0.0000 0.0000 rad/s (0.000 deg/s on z) | gate: gyro 0.2208/0.12 accel 1.025/1.00 still 0/100[0m
+[0;32mI (85653) CORNER_ROCK: CAPTURE  up=(-0.564 +0.634 +0.528)  rate=0.171  span=0.00 deg  still 0/50[0m
+[0;32mI (85843) CUBLI_MAIN: Orientation (deg): roll=51.4 pitch=32.8 yaw=-22.7 | vbat=15.43 V[0m
+[0;32mI (86173) CORNER_ROCK: CAPTURE  up=(-0.526 +0.658 +0.538)  rate=0.157  span=0.00 deg  still 0/50[0m
+[0;32mI (86673) CORNER_ROCK: CAPTURE  up=(-0.515 +0.627 +0.585)  rate=0.165  span=0.00 deg  still 0/50[0m
+[0;32mI (86843) CUBLI_MAIN: Orientation (deg): roll=45.5 pitch=30.7 yaw=-19.6 | vbat=15.43 V[0m
+[0;32mI (87173) CORNER_ROCK: CAPTURE  up=(-0.482 +0.600 +0.638)  rate=0.196  span=0.00 deg  still 0/50[0m
+[0;32mI (87693) CORNER_ROCK: CAPTURE  up=(-0.467 +0.579 +0.668)  rate=0.101  span=0.00 deg  still 0/50[0m
+[0;32mI (87750) wifi:Coexist: Wi-Fi connect fail, apply reconnect coex policy[0m
+
+[0;33mW (87752) WIFI_MANAGER: Disconnected from "7206" - retrying.[0m
+[0;32mI (87843) CUBLI_MAIN: Orientation (deg): roll=41.1 pitch=28.0 yaw=-18.7 | vbat=15.43 V[0m
+[0;32mI (88193) CORNER_ROCK: CAPTURE  up=(-0.487 +0.599 +0.636)  rate=0.149  span=0.00 deg  still 0/50[0m
+[0;32mI (88693) CORNER_ROCK: CAPTURE  up=(-0.582 +0.575 +0.575)  rate=0.253  span=0.00 deg  still 0/50[0m
+[0;32mI (88843) CUBLI_MAIN: Orientation (deg): roll=45.8 pitch=36.2 yaw=-11.6 | vbat=15.44 V[0m
+[0;32mI (89213) CORNER_ROCK: CAPTURE  up=(-0.526 +0.651 +0.548)  rate=0.288  span=0.02 deg  still 0/50[0m
+[0;32mI (89733) CORNER_ROCK: CAPTURE  up=(-0.539 +0.638 +0.550)  rate=0.197  span=0.00 deg  still 0/50[0m
+[0;32mI (89843) CUBLI_MAIN: Orientation (deg): roll=48.1 pitch=33.7 yaw=-6.3 | vbat=15.44 V[0m
+[0;32mI (90253) CORNER_ROCK: CAPTURE  up=(-0.599 +0.555 +0.577)  rate=0.180  span=0.00 deg  still 0/50[0m
+[0;32mI (90773) CORNER_ROCK: CAPTURE  up=(-0.575 +0.539 +0.615)  rate=0.114  span=0.00 deg  still 0/50[0m
+[0;32mI (90843) CUBLI_MAIN: Orientation (deg): roll=41.0 pitch=34.8 yaw=-8.7 | vbat=15.43 V[0m
+[0;32mI (91293) CORNER_ROCK: CAPTURE  up=(-0.519 +0.589 +0.620)  rate=0.203  span=0.00 deg  still 0/50[0m
+[0;32mI (91793) CORNER_ROCK: CAPTURE  up=(-0.501 +0.658 +0.561)  rate=0.193  span=0.03 deg  still 0/50[0m
+[0;32mI (91843) CUBLI_MAIN: Orientation (deg): roll=49.8 pitch=30.1 yaw=1.6 | vbat=15.43 V[0m
+[0;32mI (92293) CORNER_ROCK: CAPTURE  up=(-0.563 +0.616 +0.551)  rate=0.245  span=0.00 deg  still 0/50[0m
+[0;32mI (92571) wifi:Coexist: Wi-Fi connect fail, apply reconnect coex policy[0m
+
+[0;33mW (92572) WIFI_MANAGER: Disconnected from "7206" - retrying.[0m
+[0;32mI (92813) CORNER_ROCK: CAPTURE  up=(-0.595 +0.566 +0.571)  rate=0.145  span=0.02 deg  still 0/50[0m
+[0;32mI (92843) CUBLI_MAIN: Orientation (deg): roll=44.7 pitch=36.2 yaw=2.0 | vbat=15.43 V[0m
+[0;32mI (93313) CORNER_ROCK: CAPTURE  up=(-0.562 +0.592 +0.577)  rate=0.131  span=0.00 deg  still 0/50[0m
+[0;32mI (93833) CORNER_ROCK: CAPTURE  up=(-0.487 +0.675 +0.554)  rate=0.271  span=0.00 deg  still 0/50[0m
+[0;32mI (93843) CUBLI_MAIN: Orientation (deg): roll=50.7 pitch=29.0 yaw=8.8 | vbat=15.43 V[0m
+[0;32mI (94333) CORNER_ROCK: CAPTURE  up=(-0.443 +0.714 +0.542)  rate=0.154  span=0.00 deg  still 0/50[0m
+[0;32mI (94833) CORNER_ROCK: CAPTURE  up=(-0.581 +0.579 +0.572)  rate=0.364  span=0.00 deg  still 0/50[0m
+[0;32mI (94844) CUBLI_MAIN: Orientation (deg): roll=45.2 pitch=35.7 yaw=9.5 | vbat=15.42 V[0m
+[0;32mI (95353) CORNER_ROCK: CAPTURE  up=(-0.639 +0.489 +0.594)  rate=0.206  span=0.00 deg  still 0/50[0m
+[0;32mI (95609) ORIENTATION_TASK: gyro bias 0.0000 0.0000 0.0000 rad/s (0.000 deg/s on z) | gate: gyro 0.2640/0.12 accel 1.023/1.00 still 0/100[0m
+[0;32mI (95844) CUBLI_MAIN: Orientation (deg): roll=37.7 pitch=37.9 yaw=7.4 | vbat=15.42 V[0m
+[0;32mI (95853) CORNER_ROCK: CAPTURE  up=(-0.614 +0.482 +0.625)  rate=0.103  span=0.00 deg  still 0/50[0m
+[0;32mI (96353) CORNER_ROCK: CAPTURE  up=(-0.566 +0.528 +0.633)  rate=0.192  span=0.00 deg  still 0/50[0m
+[0;32mI (96844) CUBLI_MAIN: Orientation (deg): roll=44.6 pitch=40.2 yaw=16.4 | vbat=15.42 V[0m
+[0;32mI (96873) CORNER_ROCK: CAPTURE  up=(-0.649 +0.539 +0.537)  rate=0.239  span=0.00 deg  still 0/50[0m
+[0;32mI (97392) wifi:Coexist: Wi-Fi connect fail, apply reconnect coex policy[0m
+
+[0;33mW (97393) WIFI_MANAGER: Disconnected from "7206" - retrying.[0m
+[0;32mI (97396) CORNER_ROCK: CAPTURE  up=(-0.633 +0.589 +0.502)  rate=0.207  span=0.00 deg  still 0/50[0m
+[0;32mI (97844) CUBLI_MAIN: Orientation (deg): roll=53.2 pitch=33.1 yaw=23.8 | vbat=15.42 V[0m
+[0;32mI (97913) CORNER_ROCK: CAPTURE  up=(-0.529 +0.688 +0.497)  rate=0.330  span=0.00 deg  still 0/50[0m
+[0;32mI (98413) CORNER_ROCK: CAPTURE  up=(-0.535 +0.692 +0.485)  rate=0.386  span=0.00 deg  still 0/50[0m
+[0;32mI (98845) CUBLI_MAIN: Orientation (deg): roll=48.4 pitch=41.7 yaw=27.8 | vbat=15.43 V[0m
+[0;32mI (98913) CORNER_ROCK: CAPTURE  up=(-0.681 +0.540 +0.494)  rate=0.378  span=0.00 deg  still 0/50[0m
+[0;32mI (99433) CORNER_ROCK: CAPTURE  up=(-0.856 +0.187 +0.481) NOT ON A CORNER  rate=1.278  span=0.00 deg  still 0/50[0m
+[0;32mI (99846) CUBLI_MAIN: Orientation (deg): roll=35.1 pitch=37.1 yaw=13.8 | vbat=15.43 V[0m
+[0;32mI (99953) CORNER_ROCK: CAPTURE  up=(-0.576 +0.497 +0.649)  rate=0.781  span=0.03 deg  still 0/50[0m
+[0;32mI (100473) CORNER_ROCK: CAPTURE  up=(-0.496 +0.622 +0.606)  rate=0.137  span=0.00 deg  still 0/50[0m
+[0;32mI (100847) CUBLI_MAIN: Orientation (deg): roll=46.8 pitch=29.7 yaw=13.2 | vbat=15.44 V[0m
+[0;32mI (100993) CORNER_ROCK: CAPTURE  up=(-0.503 +0.632 +0.590)  rate=0.246  span=0.00 deg  still 0/50[0m
+[0;32mI (101513) CORNER_ROCK: CAPTURE  up=(-0.512 +0.662 +0.547)  rate=0.200  span=0.00 deg  still 0/50[0m
+[0;32mI (101847) CUBLI_MAIN: Orientation (deg): roll=45.6 pitch=29.7 yaw=20.8 | vbat=15.43 V[0m
+[0;32mI (102033) CORNER_ROCK: CAPTURE  up=(-0.519 +0.628 +0.580)  rate=0.352  span=0.00 deg  still 0/50[0m
+[0;32mI (102213) wifi:Coexist: Wi-Fi connect fail, apply reconnect coex policy[0m
+
+[0;33mW (102215) WIFI_MANAGER: Disconnected from "7206" - retrying.[0m
+[0;32mI (102553) CORNER_ROCK: CAPTURE  up=(-0.791 +0.561 +0.243) NOT ON A CORNER  rate=1.247  span=0.00 deg  still 0/50[0m
+[0;32mI (102848) CUBLI_MAIN: Orientation (deg): roll=64.5 pitch=50.1 yaw=59.8 | vbat=15.43 V[0m
+[0;32mI (103073) CORNER_ROCK: CAPTURE  up=(-0.672 +0.622 +0.402)  rate=0.705  span=0.00 deg  still 0/50[0m
+[0;32mI (103593) CORNER_ROCK: CAPTURE  up=(-0.585 +0.612 +0.532)  rate=0.208  span=0.00 deg  still 0/50[0m
+[0;32mI (103848) CUBLI_MAIN: Orientation (deg): roll=47.3 pitch=35.1 yaw=43.0 | vbat=15.43 V[0m
+[0;32mI (104093) CORNER_ROCK: CAPTURE  up=(-0.565 +0.594 +0.573)  rate=0.286  span=0.00 deg  still 0/50[0m
+[0;32mI (104593) CORNER_ROCK: CAPTURE  up=(-0.518 +0.567 +0.641)  rate=0.365  span=0.00 deg  still 0/50[0m
+[0;32mI (104849) CUBLI_MAIN: Orientation (deg): roll=39.0 pitch=30.7 yaw=37.4 | vbat=15.44 V[0m
+[0;32mI (105113) CORNER_ROCK: CAPTURE  up=(-0.509 +0.539 +0.671)  rate=0.322  span=0.00 deg  still 0/50[0m
+[0;32mI (105612) ORIENTATION_TASK: gyro bias 0.0000 0.0000 0.0000 rad/s (0.000 deg/s on z) | gate: gyro 0.5057/0.12 accel 1.013/1.00 still 0/100[0m
+[0;32mI (105613) CORNER_ROCK: CAPTURE  up=(-0.543 +0.563 +0.623)  rate=0.381  span=0.00 deg  still 0/50[0m
+[0;32mI (105849) CUBLI_MAIN: Orientation (deg): roll=46.3 pitch=36.5 yaw=54.9 | vbat=15.43 V[0m
+[0;32mI (106133) CORNER_ROCK: CAPTURE  up=(-0.582 +0.623 +0.523)  rate=0.418  span=0.00 deg  still 0/50[0m
+[0;32mI (106653) CORNER_ROCK: CAPTURE  up=(-0.573 +0.602 +0.556)  rate=0.150  span=0.00 deg  still 0/50[0m
+[0;32mI (106849) CUBLI_MAIN: Orientation (deg): roll=47.6 pitch=35.3 yaw=64.9 | vbat=15.45 V[0m
+[0;32mI (107034) wifi:Coexist: Wi-Fi connect fail, apply reconnect coex policy[0m
+
+[0;33mW (107036) WIFI_MANAGER: Disconnected from "7206" - retrying.[0m
+[0;32mI (107153) CORNER_ROCK: CAPTURE  up=(-0.558 +0.606 +0.567)  rate=0.449  span=0.00 deg  still 0/50[0m
+[0;32mI (107673) CORNER_ROCK: CAPTURE  up=(-0.519 +0.637 +0.570)  rate=0.970  span=0.00 deg  still 0/50[0m
+[0;32mI (107850) CUBLI_MAIN: Orientation (deg): roll=49.0 pitch=33.2 yaw=67.0 | vbat=15.45 V[0m
+[0;32mI (108173) CORNER_ROCK: CAPTURE  up=(-0.600 +0.614 +0.513)  rate=0.509  span=0.00 deg  still 0/50[0m
+[0;32mI (108673) CORNER_ROCK: CAPTURE  up=(-0.558 +0.657 +0.507)  rate=0.873  span=0.00 deg  still 0/50[0m
+[0;32mI (108850) CUBLI_MAIN: Orientation (deg): roll=52.6 pitch=39.4 yaw=57.7 | vbat=15.44 V[0m
+[0;32mI (109193) CORNER_ROCK: CAPTURE  up=(-0.640 +0.628 +0.444)  rate=0.951  span=0.00 deg  still 0/50[0m
+[0;32mI (109693) CORNER_ROCK: CAPTURE  up=(-0.581 +0.627 +0.519)  rate=0.883  span=0.00 deg  still 0/50[0m
+[0;32mI (109850) CUBLI_MAIN: Orientation (deg): roll=49.3 pitch=38.1 yaw=54.7 | vbat=15.43 V[0m
+[0;32mI (110193) CORNER_ROCK: CAPTURE  up=(-0.613 +0.517 +0.597)  rate=0.432  span=0.00 deg  still 0/50[0m
+[0;32mI (110713) CORNER_ROCK: CAPTURE  up=(-0.582 +0.594 +0.556)  rate=0.603  span=0.00 deg  still 0/50[0m
+[0;32mI (110850) CUBLI_MAIN: Orientation (deg): roll=52.3 pitch=34.5 yaw=57.4 | vbat=15.43 V[0m
+[0;32mI (111213) CORNER_ROCK: CAPTURE  up=(-0.557 +0.640 +0.530)  rate=0.374  span=0.00 deg  still 0/50[0m
+[0;32mI (111713) CORNER_ROCK: CAPTURE  up=(-0.513 +0.680 +0.524)  rate=0.415  span=0.00 deg  still 0/50[0m
+[0;32mI (111852) CUBLI_MAIN: Orientation (deg): roll=49.5 pitch=32.9 yaw=54.0 | vbat=15.43 V[0m
+[0;32mI (111856) wifi:Coexist: Wi-Fi connect fail, apply reconnect coex policy[0m
+
+[0;33mW (111857) WIFI_MANAGER: Disconnected from "7206" - retrying.[0m
+[0;32mI (112233) CORNER_ROCK: CAPTURE  up=(-0.540 +0.632 +0.556)  rate=0.132  span=0.00 deg  still 0/50[0m
+[0;32mI (112733) CORNER_ROCK: CAPTURE  up=(-0.664 +0.526 +0.532)  rate=0.712  span=0.00 deg  still 0/50[0m
+[0;32mI (112852) CUBLI_MAIN: Orientation (deg): roll=44.3 pitch=38.2 yaw=46.6 | vbat=15.43 V[0m
+[0;32mI (113253) CORNER_ROCK: CAPTURE  up=(-0.589 +0.573 +0.569)  rate=0.734  span=0.00 deg  still 0/50[0m
+[0;32mI (113753) CORNER_ROCK: CAPTURE  up=(-0.595 +0.553 +0.583)  rate=0.312  span=0.00 deg  still 0/50[0m
+[0;32mI (113852) CUBLI_MAIN: Orientation (deg): roll=41.9 pitch=35.2 yaw=48.8 | vbat=15.43 V[0m
+[0;32mI (114253) CORNER_ROCK: CAPTURE  up=(-0.563 +0.554 +0.613)  rate=0.213  span=0.00 deg  still 0/50[0m
+[0;32mI (114773) CORNER_ROCK: CAPTURE  up=(-0.606 +0.578 +0.547)  rate=0.377  span=0.00 deg  still 0/50[0m
+[0;32mI (114852) CUBLI_MAIN: Orientation (deg): roll=45.3 pitch=36.2 yaw=56.7 | vbat=15.43 V[0m
+[0;32mI (115293) CORNER_ROCK: CAPTURE  up=(-0.530 +0.594 +0.605)  rate=0.233  span=0.00 deg  still 0/50[0m
+[0;32mI (115614) ORIENTATION_TASK: gyro bias 0.0000 0.0000 0.0000 rad/s (0.000 deg/s on z) | gate: gyro 0.5345/0.12 accel 1.032/1.00 still 0/100[0m
+[0;32mI (115813) CORNER_ROCK: CAPTURE  up=(-0.513 +0.609 +0.605)  rate=0.337  span=0.00 deg  still 0/50[0m
+[0;32mI (115853) CUBLI_MAIN: Orientation (deg): roll=44.7 pitch=30.8 yaw=61.4 | vbat=15.43 V[0m
+[0;32mI (116333) CORNER_ROCK: CAPTURE  up=(-0.491 +0.724 +0.484)  rate=1.221  span=0.00 deg  still 0/50[0m
+[0;32mI (116680) wifi:Coexist: Wi-Fi connect fail, apply reconnect coex policy[0m
+
+[0;33mW (116682) WIFI_MANAGER: Disconnected from "7206" - retrying.[0m
+[0;32mI (116833) CORNER_ROCK: CAPTURE  up=(-0.200 +0.967 +0.154) NOT ON A CORNER  rate=0.925  span=0.00 deg  still 0/50[0m
+[0;32mI (116854) CUBLI_MAIN: Orientation (deg): roll=81.5 pitch=11.0 yaw=86.9 | vbat=15.43 V[0m
+[0;32mI (117353) CORNER_ROCK: CAPTURE  up=(+0.054 +0.994 +0.090) NOT ON A CORNER  rate=0.309  span=0.00 deg  still 0/50[0m
+[0;32mI (117853) CORNER_ROCK: CAPTURE  up=(+0.076 +0.990 +0.119) NOT ON A CORNER  rate=0.089  span=0.00 deg  still 0/50[0m
+[0;32mI (117855) CUBLI_MAIN: Orientation (deg): roll=83.1 pitch=-4.4 yaw=88.4 | vbat=15.43 V[0m
+[0;32mI (118353) CORNER_ROCK: CAPTURE  up=(+0.087 +0.987 +0.137) NOT ON A CORNER  rate=0.082  span=0.00 deg  still 0/50[0m

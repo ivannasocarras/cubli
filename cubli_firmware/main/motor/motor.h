@@ -46,6 +46,29 @@ typedef struct
 void    motor_set_armed(bool armed);
 bool    motor_is_armed(void);
 
+// ------- Quiesce every motor pin, before anything else -------
+// CALL THIS FIRST IN app_main, ahead of any other bring-up.
+//
+// motor_init() leaves the pins safe, but it does not run until the mode's task
+// starts - which is after the IMU comes up and after the gyro calibration, and
+// that calibration takes SECONDS of holding the cube still. Until then every
+// PWM, DIR and START pin sits in its reset state: undriven.
+//
+// That is not benign. The PWM logic is INVERTED, so an undriven (low) line
+// reads as FULL SPEED, and an undriven START can read as "brake released". The
+// result is all three wheels free to spin at full throttle for the whole of
+// boot - observed on the bench 2026-10-03.
+//
+// It also corrupts what follows: the gyro bias is measured during exactly that
+// window, so spinning wheels teach the filter the wrong "zero rotation", and
+// every tilt estimate afterwards inherits it.
+//
+// This drives all nine pins to their safe levels with plain GPIO - PWM high
+// (inverted: high = stopped), START low (hard brake) - so the wheels are dead
+// from the first instruction. motor_init() later reconfigures PWM as LEDC with
+// duty 255, which is the same level, so there is no glitch at the handover.
+void    motor_pins_quiesce(void);
+
 void    motor_init(motor_t *motor, const motor_pins_t *pins);
 void    motor_set_speed(motor_t *motor, int duty_cycle); // 0 (Full Speed) to 255 (Stop) due to inversion
 void    motor_set_direction(motor_t *motor, bool clockwise);

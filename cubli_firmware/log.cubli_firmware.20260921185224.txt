@@ -1,0 +1,696 @@
+[0;32mI (5586) IMU_CAL: Gyroscope calibration complete.[0m
+[0;32mI (5586) IMU_CAL: Gyro bias counts: X=118.930 Y=8.530 Z=3.260[0m
+[0;33mW (5586) CUBLI_MAIN: Mode: CHARACTERIZE - the cube MUST be clamped down.[0m
+[0;33mW (5593) MOTOR: Motors ARMED.[0m
+[0;32mI (5594) MOTOR_CHAR: Starting sweep: 3 axes x 2 directions x 11 levels, ~198 s total.[0m
+[0;32mI (5601) MOTOR_CHAR: Keep clear of the wheels.[0m
+MCSV,axis,dir_cw,effort_pct,phase,t_s,counts,omega_rad_s
+[0;32mI (5612) BLE_INIT: BT controller compile version [2edb0b0][0m
+[0;32mI (5616) BLE_INIT: Using main XTAL as clock source[0m
+[0;32mI (5620) BLE_INIT: Feature Config, ADV:1, BLE_50:1, DTM:1, SCAN:1, CCA:0, SMP:1, CONNECT:1[0m
+[0;32mI (5629) BLE_INIT: Bluetooth MAC: 3c:dc:75:6b:b2:92[0m
+[0;32mI (5634) phy_init: phy_version 701,f4f1da3a,Mar  3 2025,15:50:10[0m
+[0;32mI (5681) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (5682) NimBLE: Failed to restore IRKs from store; status=8[0m
+
+[0;32mI (5683) BLE_MANAGER: NimBLE synced, advertising as "cubli".[0m
+[0;32mI (5687) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (5691) NimBLE: disc_mode=2[0m
+[0;32mI (5694) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=0 adv_itvl_max=0[0m
+[0;32mI (5703) NimBLE: [0m
+
+[0;32mI (5708) pp: pp rom version: e7ae62f[0m
+[0;32mI (5709) net80211: net80211 rom version: e7ae62f[0m
+[0;32mI (5714) wifi:wifi driver task: 3fcc3cc8, prio:23, stack:6656, core=0[0m
+[0;32mI (5729) wifi:wifi firmware version: 14da9b7[0m
+[0;32mI (5730) wifi:wifi certification version: v7.0[0m
+[0;32mI (5730) wifi:config NVS flash: enabled[0m
+[0;32mI (5730) wifi:config nano formatting: disabled[0m
+[0;32mI (5735) wifi:Init data frame dynamic rx buffer num: 32[0m
+[0;32mI (5740) wifi:Init static rx mgmt buffer num: 5[0m
+[0;32mI (5744) wifi:Init management short buffer num: 32[0m
+[0;32mI (5748) wifi:Init dynamic tx buffer num: 32[0m
+[0;32mI (5752) wifi:Init static tx FG buffer num: 2[0m
+[0;32mI (5756) wifi:Init static rx buffer size: 1600[0m
+[0;32mI (5761) wifi:Init static rx buffer num: 10[0m
+[0;32mI (5764) wifi:Init dynamic rx buffer num: 32[0m
+[0;32mI (5770) wifi_init: rx ba win: 6[0m
+[0;32mI (5771) wifi_init: accept mbox: 6[0m
+[0;32mI (5774) wifi_init: tcpip mbox: 32[0m
+[0;32mI (5778) wifi_init: udp mbox: 6[0m
+[0;32mI (5780) wifi_init: tcp mbox: 6[0m
+[0;32mI (5783) wifi_init: tcp tx win: 5760[0m
+[0;32mI (5787) wifi_init: tcp rx win: 5760[0m
+[0;32mI (5790) wifi_init: tcp mss: 1440[0m
+[0;32mI (5793) wifi_init: WiFi IRAM OP enabled[0m
+[0;32mI (5797) wifi_init: WiFi RX IRAM OP enabled[0m
+[0;32mI (5803) wifi:mode : sta (3c:dc:75:6b:b2:90)[0m
+[0;32mI (5805) wifi:enable tsf[0m
+E BOD: Brownout detector was triggered
+
+
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x3 (RTC_SW_SYS_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x403768d9
+--- 0x403768d9: rtc_brownout_isr_handler at C:/Users/ivann/esp/esp-idf/components/esp_hw_support/power_supply/brownout.c:82SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x158c
+load:0x403c8700,len:0xd24
+--- 0x403c8700: _stext at ??:?load:0x403cb700,len:0x2f34
+entry 0x403c8924
+--- 0x403c8924: call_start_cpu0 at C:/Users/ivann/esp/esp-idf/components/bootloader/subproject/main/bootloader_start.c:25[0;32mI (24) boot: ESP-IDF v5.5.1-dirty 2nd stage bootloader[0m
+[0;32mI (24) boot: compile time Jul 23 2026 20:48:44[0m
+[0;32mI (24) boot: Multicore bootloader[0m
+[0;32mI (25) boot: chip revision: v0.2[0m
+[0;32mI (27) boot: efuse block revision: v1.3[0m
+[0;32mI (31) boot.esp32s3: Boot SPI Speed : 80MHz[0m
+[0;32mI (35) boot.esp32s3: SPI Mode       : DIO[0m
+[0;32mI (39) boot.esp32s3: SPI Flash Size : 8MB[0m
+[0;32mI (42) boot: Enabling RNG early entropy source...[0m
+[0;32mI (47) boot: Partition Table:[0m
+[0;32mI (50) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (56) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (62) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (69) boot:  2 factory          factory app      00 00 00010000 00177000[0m
+[0;32mI (75) boot: End of partition table[0m
+[0;32mI (79) esp_image: segment 0: paddr=00010020 vaddr=3c0d0020 size=282a4h (164516) map[0m
+[0;32mI (115) esp_image: segment 1: paddr=000382cc vaddr=3fca1100 size=0514ch ( 20812) load[0m
+[0;32mI (120) esp_image: segment 2: paddr=0003d420 vaddr=40374000 size=02bf8h ( 11256) load[0m
+[0;32mI (123) esp_image: segment 3: paddr=00040020 vaddr=42000020 size=c4410h (803856) map[0m
+[0;32mI (268) esp_image: segment 4: paddr=00104438 vaddr=40376bf8 size=1a424h (107556) load[0m
+[0;32mI (292) esp_image: segment 5: paddr=0011e864 vaddr=50000000 size=00020h (    32) load[0m
+[0;32mI (303) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (303) boot: Disabling RNG early entropy source...[0m
+[0;32mI (313) cpu_start: Multicore app[0m
+[0;32mI (323) cpu_start: Pro cpu start user code[0m
+[0;32mI (323) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (323) app_init: Application information:[0m
+[0;32mI (323) app_init: Project name:     cubli_firmware[0m
+[0;32mI (327) app_init: App version:      edge-balance-v1-dirty[0m
+[0;32mI (332) app_init: Compile time:     Sep 21 2026 18:51:36[0m
+[0;32mI (337) app_init: ELF file SHA256:  2039bc5f9...[0m
+[0;32mI (342) app_init: ESP-IDF:          v5.5.1-dirty[0m
+[0;32mI (346) efuse_init: Min chip rev:     v0.0[0m
+[0;32mI (350) efuse_init: Max chip rev:     v0.99 [0m
+[0;32mI (354) efuse_init: Chip rev:         v0.2[0m
+[0;32mI (358) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (364) heap_init: At 3FCAC130 len 0003D5E0 (245 KiB): RAM[0m
+[0;32mI (369) heap_init: At 3FCE9710 len 00005724 (21 KiB): RAM[0m
+[0;32mI (374) heap_init: At 3FCF0000 len 00008000 (32 KiB): DRAM[0m
+[0;32mI (380) heap_init: At 600FE000 len 00001FE8 (7 KiB): RTCRAM[0m
+[0;32mI (386) spi_flash: detected chip: boya[0m
+[0;32mI (388) spi_flash: flash io: dio[0m
+[0;33mW (391) spi_flash: Detected size(16384k) larger than the size in the binary image header(8192k). Using the size in the binary image header.[0m
+[0;32mI (404) sleep_gpio: Configure to isolate all GPIO pins in sleep state[0m
+[0;32mI (410) sleep_gpio: Enable automatic switching of GPIO sleep configuration[0m
+[0;32mI (417) coexist: coex firmware version: b0bcc39[0m
+[0;32mI (421) coexist: coexist rom version e7ae62f[0m
+[0;32mI (425) main_task: Started on CPU0[0m
+[0;32mI (428) main_task: Calling app_main()[0m
+[0;32mI (561) ICM20948: ICM20948 found (WHO_AM_I=0xEA)[0m
+[0;32mI (562) IMU_CAL_STORAGE: Accel calibration loaded from flash.[0m
+[0;32mI (563) CUBLI_MAIN: Using saved accel calibration: scale=(0.999841, 0.996303, 0.992010) bias=(-40.484, 286.517, 365.705)[0m
+[0;32mI (570) IMU_CAL: Gyroscope calibration starting.[0m
+[0;32mI (575) IMU_CAL: Keep the IMU completely still.[0m
+[0;32mI (5579) IMU_CAL: Gyroscope calibration complete.[0m
+[0;32mI (5579) IMU_CAL: Gyro bias counts: X=30.620 Y=5.700 Z=1.200[0m
+[0;33mW (5579) CUBLI_MAIN: Mode: CHARACTERIZE - the cube MUST be clamped down.[0m
+[0;33mW (5586) MOTOR: Motors ARMED.[0m
+[0;32mI (5587) MOTOR_CHAR: Starting sweep: 3 axes x 2 directions x 11 levels, ~198 s total.[0m
+[0;32mI (5594) MOTOR_CHAR: Keep clear of the wheels.[0m
+MCSV,axis,dir_cw,effort_pct,phase,t_s,counts,omega_rad_s
+[0;32mI (5605) BLE_INIT: BT controller compile version [2edb0b0][0m
+[0;32mI (5608) BLE_INIT: Using main XTAL as clock source[0m
+[0;32mI (5613) BLE_INIT: Feature Config, ADV:1, BLE_50:1, DTM:1, SCAN:1, CCA:0, SMP:1, CONNECT:1[0m
+[0;32mI (5622) BLE_INIT: Bluetooth MAC: 3c:dc:75:6b:b2:92[0m
+[0;32mI (5627) phy_init: phy_version 701,f4f1da3a,Mar  3 2025,15:50:10[0m
+[0;32mI (5675) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (5677) NimBLE: Failed to restore IRKs from store; status=8[0m
+
+[0;32mI (5677) BLE_MANAGER: NimBLE synced, advertising as "cubli".[0m
+[0;32mI (5682) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (5686) NimBLE: disc_mode=2[0m
+[0;32mI (5688) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=0 adv_itvl_max=0[0m
+[0;32mI (5697) NimBLE: [0m
+
+[0;32mI (5703) pp: pp rom version: e7ae62f[0m
+[0;32mI (5703) net80211: net80211 rom version: e7ae62f[0m
+[0;32mI (5708) wifi:wifi driver task: 3fcc3cc8, prio:23, stack:6656, core=0[0m
+[0;32mI (5724) wifi:wifi firmware version: 14da9b7[0m
+[0;32mI (5724) wifi:wifi certification version: v7.0[0m
+[0;32mI (5725) wifi:config NVS flash: enabled[0m
+[0;32mI (5725) wifi:config nano formatting: disabled[0m
+[0;32mI (5729) wifi:Init data frame dynamic rx buffer num: 32[0m
+[0;32mI (5734) wifi:Init static rx mgmt buffer num: 5[0m
+[0;32mI (5738) wifi:Init management short buffer num: 32[0m
+[0;32mI (5743) wifi:Init dynamic tx buffer num: 32[0m
+[0;32mI (5747) wifi:Init static tx FG buffer num: 2[0m
+[0;32mI (5751) wifi:Init static rx buffer size: 1600[0m
+[0;32mI (5755) wifi:Init static rx buffer num: 10[0m
+[0;32mI (5759) wifi:Init dynamic rx buffer num: 32[0m
+[0;32mI (5764) wifi_init: rx ba win: 6[0m
+[0;32mI (5766) wifi_init: accept mbox: 6[0m
+[0;32mI (5769) wifi_init: tcpip mbox: 32[0m
+[0;32mI (5772) wifi_init: udp mbox: 6[0m
+[0;32mI (5775) wifi_init: tcp mbox: 6[0m
+[0;32mI (5778) wifi_init: tcp tx win: 5760[0m
+[0;32mI (5781) wifi_init: tcp rx win: 5760[0m
+[0;32mI (5784) wifi_init: tcp mss: 1440[0m
+[0;32mI (5787) wifi_init: WiFi IRAM OP enabled[0m
+[0;32mI (5791) wifi_init: WiFi RX IRAM OP enabled[0m
+[0;32mI (5798) wifi:mode : sta (3c:dc:75:6b:b2:90)[0m
+[0;32mI (5799) wifi:enable tsf[0m
+E BOD: Brownout detector was triggered
+
+
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x3 (RTC_SW_SYS_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x403768d9
+--- 0x403768d9: rtc_brownout_isr_handler at C:/Users/ivann/esp/esp-idf/components/esp_hw_support/power_supply/brownout.c:82SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x158c
+load:0x403c8700,len:0xd24
+--- 0x403c8700: _stext at ??:?load:0x403cb700,len:0x2f34
+entry 0x403c8924
+--- 0x403c8924: call_start_cpu0 at C:/Users/ivann/esp/esp-idf/components/bootloader/subproject/main/bootloader_start.c:25[0;32mI (24) boot: ESP-IDF v5.5.1-dirty 2nd stage bootloader[0m
+[0;32mI (24) boot: compile time Jul 23 2026 20:48:44[0m
+[0;32mI (24) boot: Multicore bootloader[0m
+[0;32mI (25) boot: chip revision: v0.2[0m
+[0;32mI (27) boot: efuse block revision: v1.3[0m
+[0;32mI (31) boot.esp32s3: Boot SPI Speed : 80MHz[0m
+[0;32mI (35) boot.esp32s3: SPI Mode       : DIO[0m
+[0;32mI (39) boot.esp32s3: SPI Flash Size : 8MB[0m
+[0;32mI (42) boot: Enabling RNG early entropy source...[0m
+[0;32mI (47) boot: Partition Table:[0m
+[0;32mI (50) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (56) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (62) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (69) boot:  2 factory          factory app      00 00 00010000 00177000[0m
+[0;32mI (75) boot: End of partition table[0m
+[0;32mI (79) esp_image: segment 0: paddr=00010020 vaddr=3c0d0020 size=282a4h (164516) map[0m
+[0;32mI (115) esp_image: segment 1: paddr=000382cc vaddr=3fca1100 size=0514ch ( 20812) load[0m
+[0;32mI (120) esp_image: segment 2: paddr=0003d420 vaddr=40374000 size=02bf8h ( 11256) load[0m
+[0;32mI (123) esp_image: segment 3: paddr=00040020 vaddr=42000020 size=c4410h (803856) map[0m
+[0;32mI (268) esp_image: segment 4: paddr=00104438 vaddr=40376bf8 size=1a424h (107556) load[0m
+[0;32mI (292) esp_image: segment 5: paddr=0011e864 vaddr=50000000 size=00020h (    32) load[0m
+[0;32mI (303) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (303) boot: Disabling RNG early entropy source...[0m
+[0;32mI (313) cpu_start: Multicore app[0m
+[0;32mI (323) cpu_start: Pro cpu start user code[0m
+[0;32mI (323) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (323) app_init: Application information:[0m
+[0;32mI (323) app_init: Project name:     cubli_firmware[0m
+[0;32mI (327) app_init: App version:      edge-balance-v1-dirty[0m
+[0;32mI (332) app_init: Compile time:     Sep 21 2026 18:51:36[0m
+[0;32mI (337) app_init: ELF file SHA256:  2039bc5f9...[0m
+[0;32mI (342) app_init: ESP-IDF:          v5.5.1-dirty[0m
+[0;32mI (346) efuse_init: Min chip rev:     v0.0[0m
+[0;32mI (350) efuse_init: Max chip rev:     v0.99 [0m
+[0;32mI (354) efuse_init: Chip rev:         v0.2[0m
+[0;32mI (358) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (364) heap_init: At 3FCAC130 len 0003D5E0 (245 KiB): RAM[0m
+[0;32mI (369) heap_init: At 3FCE9710 len 00005724 (21 KiB): RAM[0m
+[0;32mI (374) heap_init: At 3FCF0000 len 00008000 (32 KiB): DRAM[0m
+[0;32mI (380) heap_init: At 600FE000 len 00001FE8 (7 KiB): RTCRAM[0m
+[0;32mI (386) spi_flash: detected chip: boya[0m
+[0;32mI (388) spi_flash: flash io: dio[0m
+[0;33mW (391) spi_flash: Detected size(16384k) larger than the size in the binary image header(8192k). Using the size in the binary image header.[0m
+[0;32mI (404) sleep_gpio: Configure to isolate all GPIO pins in sleep state[0m
+[0;32mI (410) sleep_gpio: Enable automatic switching of GPIO sleep configuration[0m
+[0;32mI (417) coexist: coex firmware version: b0bcc39[0m
+[0;32mI (421) coexist: coexist rom version e7ae62f[0m
+[0;32mI (425) main_task: Started on CPU0[0m
+[0;32mI (428) main_task: Calling app_main()[0m
+[0;32mI (561) ICM20948: ICM20948 found (WHO_AM_I=0xEA)[0m
+[0;32mI (562) IMU_CAL_STORAGE: Accel calibration loaded from flash.[0m
+[0;32mI (563) CUBLI_MAIN: Using saved accel calibration: scale=(0.999841, 0.996303, 0.992010) bias=(-40.484, 286.517, 365.705)[0m
+[0;32mI (570) IMU_CAL: Gyroscope calibration starting.[0m
+[0;32mI (575) IMU_CAL: Keep the IMU completely still.[0m
+[0;32mI (5579) IMU_CAL: Gyroscope calibration complete.[0m
+[0;32mI (5579) IMU_CAL: Gyro bias counts: X=27.540 Y=5.740 Z=-3.180[0m
+[0;33mW (5579) CUBLI_MAIN: Mode: CHARACTERIZE - the cube MUST be clamped down.[0m
+[0;33mW (5586) MOTOR: Motors ARMED.[0m
+[0;32mI (5587) MOTOR_CHAR: Starting sweep: 3 axes x 2 directions x 11 levels, ~198 s total.[0m
+[0;32mI (5594) MOTOR_CHAR: Keep clear of the wheels.[0m
+MCSV,axis,dir_cw,effort_pct,phase,t_s,counts,omega_rad_s
+[0;32mI (5605) BLE_INIT: BT controller compile version [2edb0b0][0m
+[0;32mI (5609) BLE_INIT: Using main XTAL as clock source[0m
+[0;32mI (5613) BLE_INIT: Feature Config, ADV:1, BLE_50:1, DTM:1, SCAN:1, CCA:0, SMP:1, CONNECT:1[0m
+[0;32mI (5622) BLE_INIT: Bluetooth MAC: 3c:dc:75:6b:b2:92[0m
+[0;32mI (5627) phy_init: phy_version 701,f4f1da3a,Mar  3 2025,15:50:10[0m
+[0;32mI (5674) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (5675) NimBLE: Failed to restore IRKs from store; status=8[0m
+
+[0;32mI (5676) BLE_MANAGER: NimBLE synced, advertising as "cubli".[0m
+[0;32mI (5680) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (5684) NimBLE: disc_mode=2[0m
+[0;32mI (5687) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=0 adv_itvl_max=0[0m
+[0;32mI (5696) NimBLE: [0m
+
+[0;32mI (5701) pp: pp rom version: e7ae62f[0m
+[0;32mI (5702) net80211: net80211 rom version: e7ae62f[0m
+[0;32mI (5707) wifi:wifi driver task: 3fcc3cc8, prio:23, stack:6656, core=0[0m
+[0;32mI (5722) wifi:wifi firmware version: 14da9b7[0m
+[0;32mI (5723) wifi:wifi certification version: v7.0[0m
+[0;32mI (5723) wifi:config NVS flash: enabled[0m
+[0;32mI (5723) wifi:config nano formatting: disabled[0m
+[0;32mI (5728) wifi:Init data frame dynamic rx buffer num: 32[0m
+[0;32mI (5733) wifi:Init static rx mgmt buffer num: 5[0m
+[0;32mI (5737) wifi:Init management short buffer num: 32[0m
+[0;32mI (5741) wifi:Init dynamic tx buffer num: 32[0m
+[0;32mI (5745) wifi:Init static tx FG buffer num: 2[0m
+[0;32mI (5749) wifi:Init static rx buffer size: 1600[0m
+[0;32mI (5754) wifi:Init static rx buffer num: 10[0m
+[0;32mI (5757) wifi:Init dynamic rx buffer num: 32[0m
+[0;32mI (5763) wifi_init: rx ba win: 6[0m
+[0;32mI (5764) wifi_init: accept mbox: 6[0m
+[0;32mI (5768) wifi_init: tcpip mbox: 32[0m
+[0;32mI (5771) wifi_init: udp mbox: 6[0m
+[0;32mI (5773) wifi_init: tcp mbox: 6[0m
+[0;32mI (5776) wifi_init: tcp tx win: 5760[0m
+[0;32mI (5780) wifi_init: tcp rx win: 5760[0m
+[0;32mI (5783) wifi_init: tcp mss: 1440[0m
+[0;32mI (5786) wifi_init: WiFi IRAM OP enabled[0m
+[0;32mI (5790) wifi_init: WiFi RX IRAM OP enabled[0m
+[0;32mI (5796) wifi:mode : sta (3c:dc:75:6b:b2:90)[0m
+[0;32mI (5798) wifi:enable tsf[0m
+E BOD: Brownout detector was triggered
+
+
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x3 (RTC_SW_SYS_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x403768d9
+--- 0x403768d9: rtc_brownout_isr_handler at C:/Users/ivann/esp/esp-idf/components/esp_hw_support/power_supply/brownout.c:82SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x158c
+load:0x403c8700,len:0xd24
+--- 0x403c8700: _stext at ??:?load:0x403cb700,len:0x2f34
+entry 0x403c8924
+--- 0x403c8924: call_start_cpu0 at C:/Users/ivann/esp/esp-idf/components/bootloader/subproject/main/bootloader_start.c:25[0;32mI (24) boot: ESP-IDF v5.5.1-dirty 2nd stage bootloader[0m
+[0;32mI (24) boot: compile time Jul 23 2026 20:48:44[0m
+[0;32mI (24) boot: Multicore bootloader[0m
+[0;32mI (25) boot: chip revision: v0.2[0m
+[0;32mI (27) boot: efuse block revision: v1.3[0m
+[0;32mI (31) boot.esp32s3: Boot SPI Speed : 80MHz[0m
+[0;32mI (35) boot.esp32s3: SPI Mode       : DIO[0m
+[0;32mI (39) boot.esp32s3: SPI Flash Size : 8MB[0m
+[0;32mI (42) boot: Enabling RNG early entropy source...[0m
+[0;32mI (47) boot: Partition Table:[0m
+[0;32mI (50) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (56) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (62) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (69) boot:  2 factory          factory app      00 00 00010000 00177000[0m
+[0;32mI (75) boot: End of partition table[0m
+[0;32mI (79) esp_image: segment 0: paddr=00010020 vaddr=3c0d0020 size=282a4h (164516) map[0m
+[0;32mI (115) esp_image: segment 1: paddr=000382cc vaddr=3fca1100 size=0514ch ( 20812) load[0m
+[0;32mI (120) esp_image: segment 2: paddr=0003d420 vaddr=40374000 size=02bf8h ( 11256) load[0m
+[0;32mI (123) esp_image: segment 3: paddr=00040020 vaddr=42000020 size=c4410h (803856) map[0m
+[0;32mI (268) esp_image: segment 4: paddr=00104438 vaddr=40376bf8 size=1a424h (107556) load[0m
+[0;32mI (292) esp_image: segment 5: paddr=0011e864 vaddr=50000000 size=00020h (    32) load[0m
+[0;32mI (303) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (303) boot: Disabling RNG early entropy source...[0m
+[0;32mI (313) cpu_start: Multicore app[0m
+[0;32mI (323) cpu_start: Pro cpu start user code[0m
+[0;32mI (323) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (323) app_init: Application information:[0m
+[0;32mI (323) app_init: Project name:     cubli_firmware[0m
+[0;32mI (327) app_init: App version:      edge-balance-v1-dirty[0m
+[0;32mI (332) app_init: Compile time:     Sep 21 2026 18:51:36[0m
+[0;32mI (337) app_init: ELF file SHA256:  2039bc5f9...[0m
+[0;32mI (342) app_init: ESP-IDF:          v5.5.1-dirty[0m
+[0;32mI (346) efuse_init: Min chip rev:     v0.0[0m
+[0;32mI (350) efuse_init: Max chip rev:     v0.99 [0m
+[0;32mI (354) efuse_init: Chip rev:         v0.2[0m
+[0;32mI (358) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (364) heap_init: At 3FCAC130 len 0003D5E0 (245 KiB): RAM[0m
+[0;32mI (369) heap_init: At 3FCE9710 len 00005724 (21 KiB): RAM[0m
+[0;32mI (374) heap_init: At 3FCF0000 len 00008000 (32 KiB): DRAM[0m
+[0;32mI (380) heap_init: At 600FE000 len 00001FE8 (7 KiB): RTCRAM[0m
+[0;32mI (386) spi_flash: detected chip: boya[0m
+[0;32mI (388) spi_flash: flash io: dio[0m
+[0;33mW (391) spi_flash: Detected size(16384k) larger than the size in the binary image header(8192k). Using the size in the binary image header.[0m
+[0;32mI (404) sleep_gpio: Configure to isolate all GPIO pins in sleep state[0m
+[0;32mI (410) sleep_gpio: Enable automatic switching of GPIO sleep configuration[0m
+[0;32mI (417) coexist: coex firmware version: b0bcc39[0m
+[0;32mI (421) coexist: coexist rom version e7ae62f[0m
+[0;32mI (425) main_task: Started on CPU0[0m
+[0;32mI (428) main_task: Calling app_main()[0m
+[0;32mI (561) ICM20948: ICM20948 found (WHO_AM_I=0xEA)[0m
+[0;32mI (562) IMU_CAL_STORAGE: Accel calibration loaded from flash.[0m
+[0;32mI (563) CUBLI_MAIN: Using saved accel calibration: scale=(0.999841, 0.996303, 0.992010) bias=(-40.484, 286.517, 365.705)[0m
+[0;32mI (570) IMU_CAL: Gyroscope calibration starting.[0m
+[0;32mI (575) IMU_CAL: Keep the IMU completely still.[0m
+[0;32mI (5579) IMU_CAL: Gyroscope calibration complete.[0m
+[0;32mI (5579) IMU_CAL: Gyro bias counts: X=31.950 Y=5.760 Z=-6.950[0m
+[0;33mW (5579) CUBLI_MAIN: Mode: CHARACTERIZE - the cube MUST be clamped down.[0m
+[0;33mW (5586) MOTOR: Motors ARMED.[0m
+[0;32mI (5587) MOTOR_CHAR: Starting sweep: 3 axes x 2 directions x 11 levels, ~198 s total.[0m
+[0;32mI (5594) MOTOR_CHAR: Keep clear of the wheels.[0m
+MCSV,axis,dir_cw,effort_pct,phase,t_s,counts,omega_rad_s
+[0;32mI (5605) BLE_INIT: BT controller compile version [2edb0b0][0m
+[0;32mI (5609) BLE_INIT: Using main XTAL as clock source[0m
+[0;32mI (5613) BLE_INIT: Feature Config, ADV:1, BLE_50:1, DTM:1, SCAN:1, CCA:0, SMP:1, CONNECT:1[0m
+[0;32mI (5622) BLE_INIT: Bluetooth MAC: 3c:dc:75:6b:b2:92[0m
+[0;32mI (5627) phy_init: phy_version 701,f4f1da3a,Mar  3 2025,15:50:10[0m
+[0;32mI (5674) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (5675) NimBLE: Failed to restore IRKs from store; status=8[0m
+
+[0;32mI (5676) BLE_MANAGER: NimBLE synced, advertising as "cubli".[0m
+[0;32mI (5680) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (5684) NimBLE: disc_mode=2[0m
+[0;32mI (5687) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=0 adv_itvl_max=0[0m
+[0;32mI (5696) NimBLE: [0m
+
+[0;32mI (5701) pp: pp rom version: e7ae62f[0m
+[0;32mI (5702) net80211: net80211 rom version: e7ae62f[0m
+[0;32mI (5707) wifi:wifi driver task: 3fcc3cc8, prio:23, stack:6656, core=0[0m
+[0;32mI (5723) wifi:wifi firmware version: 14da9b7[0m
+[0;32mI (5723) wifi:wifi certification version: v7.0[0m
+[0;32mI (5723) wifi:config NVS flash: enabled[0m
+[0;32mI (5724) wifi:config nano formatting: disabled[0m
+[0;32mI (5728) wifi:Init data frame dynamic rx buffer num: 32[0m
+[0;32mI (5733) wifi:Init static rx mgmt buffer num: 5[0m
+[0;32mI (5737) wifi:Init management short buffer num: 32[0m
+[0;32mI (5742) wifi:Init dynamic tx buffer num: 32[0m
+[0;32mI (5746) wifi:Init static tx FG buffer num: 2[0m
+[0;32mI (5750) wifi:Init static rx buffer size: 1600[0m
+[0;32mI (5754) wifi:Init static rx buffer num: 10[0m
+[0;32mI (5758) wifi:Init dynamic rx buffer num: 32[0m
+[0;32mI (5763) wifi_init: rx ba win: 6[0m
+[0;32mI (5765) wifi_init: accept mbox: 6[0m
+[0;32mI (5768) wifi_init: tcpip mbox: 32[0m
+[0;32mI (5771) wifi_init: udp mbox: 6[0m
+[0;32mI (5774) wifi_init: tcp mbox: 6[0m
+[0;32mI (5777) wifi_init: tcp tx win: 5760[0m
+[0;32mI (5780) wifi_init: tcp rx win: 5760[0m
+[0;32mI (5783) wifi_init: tcp mss: 1440[0m
+[0;32mI (5786) wifi_init: WiFi IRAM OP enabled[0m
+[0;32mI (5790) wifi_init: WiFi RX IRAM OP enabled[0m
+[0;32mI (5796) wifi:mode : sta (3c:dc:75:6b:b2:90)[0m
+[0;32mI (5798) wifi:enable tsf[0m
+E BOD: Brownout detector was triggered
+
+
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x3 (RTC_SW_SYS_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x403768d9
+--- 0x403768d9: rtc_brownout_isr_handler at C:/Users/ivann/esp/esp-idf/components/esp_hw_support/power_supply/brownout.c:82SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x158c
+load:0x403c8700,len:0xd24
+--- 0x403c8700: _stext at ??:?load:0x403cb700,len:0x2f34
+entry 0x403c8924
+--- 0x403c8924: call_start_cpu0 at C:/Users/ivann/esp/esp-idf/components/bootloader/subproject/main/bootloader_start.c:25[0;32mI (24) boot: ESP-IDF v5.5.1-dirty 2nd stage bootloader[0m
+[0;32mI (24) boot: compile time Jul 23 2026 20:48:44[0m
+[0;32mI (24) boot: Multicore bootloader[0m
+[0;32mI (25) boot: chip revision: v0.2[0m
+[0;32mI (27) boot: efuse block revision: v1.3[0m
+[0;32mI (31) boot.esp32s3: Boot SPI Speed : 80MHz[0m
+[0;32mI (35) boot.esp32s3: SPI Mode       : DIO[0m
+[0;32mI (39) boot.esp32s3: SPI Flash Size : 8MB[0m
+[0;32mI (42) boot: Enabling RNG early entropy source...[0m
+[0;32mI (47) boot: Partition Table:[0m
+[0;32mI (50) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (56) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (62) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (69) boot:  2 factory          factory app      00 00 00010000 00177000[0m
+[0;32mI (75) boot: End of partition table[0m
+[0;32mI (79) esp_image: segment 0: paddr=00010020 vaddr=3c0d0020 size=282a4h (164516) map[0m
+[0;32mI (115) esp_image: segment 1: paddr=000382cc vaddr=3fca1100 size=0514ch ( 20812) load[0m
+[0;32mI (120) esp_image: segment 2: paddr=0003d420 vaddr=40374000 size=02bf8h ( 11256) load[0m
+[0;32mI (123) esp_image: segment 3: paddr=00040020 vaddr=42000020 size=c4410h (803856) map[0m
+[0;32mI (268) esp_image: segment 4: paddr=00104438 vaddr=40376bf8 size=1a424h (107556) load[0m
+[0;32mI (292) esp_image: segment 5: paddr=0011e864 vaddr=50000000 size=00020h (    32) load[0m
+[0;32mI (303) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (303) boot: Disabling RNG early entropy source...[0m
+[0;32mI (313) cpu_start: Multicore app[0m
+[0;32mI (323) cpu_start: Pro cpu start user code[0m
+[0;32mI (323) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (323) app_init: Application information:[0m
+[0;32mI (323) app_init: Project name:     cubli_firmware[0m
+[0;32mI (327) app_init: App version:      edge-balance-v1-dirty[0m
+[0;32mI (332) app_init: Compile time:     Sep 21 2026 18:51:36[0m
+[0;32mI (337) app_init: ELF file SHA256:  2039bc5f9...[0m
+[0;32mI (342) app_init: ESP-IDF:          v5.5.1-dirty[0m
+[0;32mI (346) efuse_init: Min chip rev:     v0.0[0m
+[0;32mI (350) efuse_init: Max chip rev:     v0.99 [0m
+[0;32mI (354) efuse_init: Chip rev:         v0.2[0m
+[0;32mI (358) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (364) heap_init: At 3FCAC130 len 0003D5E0 (245 KiB): RAM[0m
+[0;32mI (369) heap_init: At 3FCE9710 len 00005724 (21 KiB): RAM[0m
+[0;32mI (374) heap_init: At 3FCF0000 len 00008000 (32 KiB): DRAM[0m
+[0;32mI (380) heap_init: At 600FE000 len 00001FE8 (7 KiB): RTCRAM[0m
+[0;32mI (386) spi_flash: detected chip: boya[0m
+[0;32mI (388) spi_flash: flash io: dio[0m
+[0;33mW (391) spi_flash: Detected size(16384k) larger than the size in the binary image header(8192k). Using the size in the binary image header.[0m
+[0;32mI (404) sleep_gpio: Configure to isolate all GPIO pins in sleep state[0m
+[0;32mI (410) sleep_gpio: Enable automatic switching of GPIO sleep configuration[0m
+[0;32mI (417) coexist: coex firmware version: b0bcc39[0m
+[0;32mI (421) coexist: coexist rom version e7ae62f[0m
+[0;32mI (425) main_task: Started on CPU0[0m
+[0;32mI (428) main_task: Calling app_main()[0m
+[0;32mI (561) ICM20948: ICM20948 found (WHO_AM_I=0xEA)[0m
+[0;32mI (562) IMU_CAL_STORAGE: Accel calibration loaded from flash.[0m
+[0;32mI (563) CUBLI_MAIN: Using saved accel calibration: scale=(0.999841, 0.996303, 0.992010) bias=(-40.484, 286.517, 365.705)[0m
+[0;32mI (570) IMU_CAL: Gyroscope calibration starting.[0m
+[0;32mI (575) IMU_CAL: Keep the IMU completely still.[0m
+[0;32mI (5579) IMU_CAL: Gyroscope calibration complete.[0m
+[0;32mI (5579) IMU_CAL: Gyro bias counts: X=30.980 Y=2.490 Z=-6.070[0m
+[0;33mW (5579) CUBLI_MAIN: Mode: CHARACTERIZE - the cube MUST be clamped down.[0m
+[0;33mW (5586) MOTOR: Motors ARMED.[0m
+[0;32mI (5587) MOTOR_CHAR: Starting sweep: 3 axes x 2 directions x 11 levels, ~198 s total.[0m
+[0;32mI (5594) MOTOR_CHAR: Keep clear of the wheels.[0m
+MCSV,axis,dir_cw,effort_pct,phase,t_s,counts,omega_rad_s
+[0;32mI (5605) BLE_INIT: BT controller compile version [2edb0b0][0m
+[0;32mI (5609) BLE_INIT: Using main XTAL as clock source[0m
+[0;32mI (5613) BLE_INIT: Feature Config, ADV:1, BLE_50:1, DTM:1, SCAN:1, CCA:0, SMP:1, CONNECT:1[0m
+[0;32mI (5622) BLE_INIT: Bluetooth MAC: 3c:dc:75:6b:b2:92[0m
+[0;32mI (5627) phy_init: phy_version 701,f4f1da3a,Mar  3 2025,15:50:10[0m
+[0;32mI (5674) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (5676) NimBLE: Failed to restore IRKs from store; status=8[0m
+
+[0;32mI (5676) BLE_MANAGER: NimBLE synced, advertising as "cubli".[0m
+[0;32mI (5681) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (5685) NimBLE: disc_mode=2[0m
+[0;32mI (5688) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=0 adv_itvl_max=0[0m
+[0;32mI (5697) NimBLE: [0m
+
+[0;32mI (5702) pp: pp rom version: e7ae62f[0m
+[0;32mI (5703) net80211: net80211 rom version: e7ae62f[0m
+[0;32mI (5708) wifi:wifi driver task: 3fcc3cc8, prio:23, stack:6656, core=0[0m
+[0;32mI (5723) wifi:wifi firmware version: 14da9b7[0m
+[0;32mI (5724) wifi:wifi certification version: v7.0[0m
+[0;32mI (5724) wifi:config NVS flash: enabled[0m
+[0;32mI (5724) wifi:config nano formatting: disabled[0m
+[0;32mI (5728) wifi:Init data frame dynamic rx buffer num: 32[0m
+[0;32mI (5733) wifi:Init static rx mgmt buffer num: 5[0m
+[0;32mI (5738) wifi:Init management short buffer num: 32[0m
+[0;32mI (5742) wifi:Init dynamic tx buffer num: 32[0m
+[0;32mI (5746) wifi:Init static tx FG buffer num: 2[0m
+[0;32mI (5750) wifi:Init static rx buffer size: 1600[0m
+[0;32mI (5754) wifi:Init static rx buffer num: 10[0m
+[0;32mI (5758) wifi:Init dynamic rx buffer num: 32[0m
+[0;32mI (5763) wifi_init: rx ba win: 6[0m
+[0;32mI (5765) wifi_init: accept mbox: 6[0m
+[0;32mI (5768) wifi_init: tcpip mbox: 32[0m
+[0;32mI (5771) wifi_init: udp mbox: 6[0m
+[0;32mI (5774) wifi_init: tcp mbox: 6[0m
+[0;32mI (5777) wifi_init: tcp tx win: 5760[0m
+[0;32mI (5780) wifi_init: tcp rx win: 5760[0m
+[0;32mI (5784) wifi_init: tcp mss: 1440[0m
+[0;32mI (5787) wifi_init: WiFi IRAM OP enabled[0m
+[0;32mI (5790) wifi_init: WiFi RX IRAM OP enabled[0m
+[0;32mI (5797) wifi:mode : sta (3c:dc:75:6b:b2:90)[0m
+[0;32mI (5798) wifi:enable tsf[0m
+E BOD: Brownout detector was triggered
+
+
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x3 (RTC_SW_SYS_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x403768d9
+--- 0x403768d9: rtc_brownout_isr_handler at C:/Users/ivann/esp/esp-idf/components/esp_hw_support/power_supply/brownout.c:82SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x158c
+load:0x403c8700,len:0xd24
+--- 0x403c8700: _stext at ??:?load:0x403cb700,len:0x2f34
+entry 0x403c8924
+--- 0x403c8924: call_start_cpu0 at C:/Users/ivann/esp/esp-idf/components/bootloader/subproject/main/bootloader_start.c:25[0;32mI (24) boot: ESP-IDF v5.5.1-dirty 2nd stage bootloader[0m
+[0;32mI (24) boot: compile time Jul 23 2026 20:48:44[0m
+[0;32mI (24) boot: Multicore bootloader[0m
+[0;32mI (25) boot: chip revision: v0.2[0m
+[0;32mI (27) boot: efuse block revision: v1.3[0m
+[0;32mI (31) boot.esp32s3: Boot SPI Speed : 80MHz[0m
+[0;32mI (35) boot.esp32s3: SPI Mode       : DIO[0m
+[0;32mI (39) boot.esp32s3: SPI Flash Size : 8MB[0m
+[0;32mI (42) boot: Enabling RNG early entropy source...[0m
+[0;32mI (47) boot: Partition Table:[0m
+[0;32mI (50) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (56) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (62) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (69) boot:  2 factory          factory app      00 00 00010000 00177000[0m
+[0;32mI (75) boot: End of partition table[0m
+[0;32mI (79) esp_image: segment 0: paddr=00010020 vaddr=3c0d0020 size=282a4h (164516) map[0m
+[0;32mI (115) esp_image: segment 1: paddr=000382cc vaddr=3fca1100 size=0514ch ( 20812) load[0m
+[0;32mI (120) esp_image: segment 2: paddr=0003d420 vaddr=40374000 size=02bf8h ( 11256) load[0m
+[0;32mI (123) esp_image: segment 3: paddr=00040020 vaddr=42000020 size=c4410h (803856) map[0m
+[0;32mI (268) esp_image: segment 4: paddr=00104438 vaddr=40376bf8 size=1a424h (107556) load[0m
+[0;32mI (292) esp_image: segment 5: paddr=0011e864 vaddr=50000000 size=00020h (    32) load[0m
+[0;32mI (303) boot: Loaded app from partition at offset 0x10000[0m
+I (303) boot: Disabling RNG early entropy source...
+[0;32mI (313) cpu_start: Multicore app[0m
+[0;32mI (323) cpu_start: Pro cpu start user code[0m
+[0;32mI (323) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (323) app_init: Application information:[0m
+[0;32mI (323) app_init: Project name:     cubli_firmware[0m
+[0;32mI (327) app_init: App version:      edge-balance-v1-dirty[0m
+[0;32mI (332) app_init: Compile time:     Sep 21 2026 18:51:36[0m
+[0;32mI (337) app_init: ELF file SHA256:  2039bc5f9...[0m
+[0;32mI (342) app_init: ESP-IDF:          v5.5.1-dirty[0m
+[0;32mI (346) efuse_init: Min chip rev:     v0.0[0m
+[0;32mI (350) efuse_init: Max chip rev:     v0.99 [0m
+[0;32mI (354) efuse_init: Chip rev:         v0.2[0m
+[0;32mI (358) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (364) heap_init: At 3FCAC130 len 0003D5E0 (245 KiB): RAM[0m
+[0;32mI (369) heap_init: At 3FCE9710 len 00005724 (21 KiB): RAM[0m
+[0;32mI (374) heap_init: At 3FCF0000 len 00008000 (32 KiB): DRAM[0m
+[0;32mI (380) heap_init: At 600FE000 len 00001FE8 (7 KiB): RTCRAM[0m
+[0;32mI (386) spi_flash: detected chip: boya[0m
+[0;32mI (388) spi_flash: flash io: dio[0m
+[0;33mW (391) spi_flash: Detected size(16384k) larger than the size in the binary image header(8192k). Using the size in the binary image header.[0m
+[0;32mI (404) sleep_gpio: Configure to isolate all GPIO pins in sleep state[0m
+[0;32mI (410) sleep_gpio: Enable automatic switching of GPIO sleep configuration[0m
+[0;32mI (417) coexist: coex firmware version: b0bcc39[0m
+[0;32mI (421) coexist: coexist rom version e7ae62f[0m
+[0;32mI (425) main_task: Started on CPU0[0m
+[0;32mI (428) main_task: Calling app_main()[0m
+[0;32mI (561) ICM20948: ICM20948 found (WHO_AM_I=0xEA)[0m
+[0;32mI (562) IMU_CAL_STORAGE: Accel calibration loaded from flash.[0m
+[0;32mI (563) CUBLI_MAIN: Using saved accel calibration: scale=(0.999841, 0.996303, 0.992010) bias=(-40.484, 286.517, 365.705)[0m
+[0;32mI (570) IMU_CAL: Gyroscope calibration starting.[0m
+[0;32mI (575) IMU_CAL: Keep the IMU completely still.[0m
+[0;32mI (5579) IMU_CAL: Gyroscope calibration complete.[0m
+[0;32mI (5579) IMU_CAL: Gyro bias counts: X=30.550 Y=3.070 Z=-1.060[0m
+[0;33mW (5579) CUBLI_MAIN: Mode: CHARACTERIZE - the cube MUST be clamped down.[0m
+[0;33mW (5586) MOTOR: Motors ARMED.[0m
+[0;32mI (5587) MOTOR_CHAR: Starting sweep: 3 axes x 2 directions x 11 levels, ~198 s total.[0m
+[0;32mI (5594) MOTOR_CHAR: Keep clear of the wheels.[0m
+MCSV,axis,dir_cw,effort_pct,phase,t_s,counts,omega_rad_s
+[0;32mI (5605) BLE_INIT: BT controller compile version [2edb0b0][0m
+[0;32mI (5609) BLE_INIT: Using main XTAL as clock source[0m
+[0;32mI (5613) BLE_INIT: Feature Config, ADV:1, BLE_50:1, DTM:1, SCAN:1, CCA:0, SMP:1, CONNECT:1[0m
+[0;32mI (5622) BLE_INIT: Bluetooth MAC: 3c:dc:75:6b:b2:92[0m
+[0;32mI (5627) phy_init: phy_version 701,f4f1da3a,Mar  3 2025,15:50:10[0m
+[0;32mI (5674) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (5675) NimBLE: Failed to restore IRKs from store; status=8[0m
+
+[0;32mI (5676) BLE_MANAGER: NimBLE synced, advertising as "cubli".[0m
+[0;32mI (5680) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (5684) NimBLE: disc_mode=2[0m
+[0;32mI (5687) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=0 adv_itvl_max=0[0m
+[0;32mI (5696) NimBLE: [0m
+
+[0;32mI (5701) pp: pp rom version: e7ae62f[0m
+[0;32mI (5702) net80211: net80211 rom version: e7ae62f[0m
+[0;32mI (5707) wifi:wifi driver task: 3fcc3cc8, prio:23, stack:6656, core=0[0m
+[0;32mI (5722) wifi:wifi firmware version: 14da9b7[0m
+[0;32mI (5723) wifi:wifi certification version: v7.0[0m
+[0;32mI (5723) wifi:config NVS flash: enabled[0m
+[0;32mI (5723) wifi:config nano formatting: disabled[0m
+[0;32mI (5728) wifi:Init data frame dynamic rx buffer num: 32[0m
+[0;32mI (5733) wifi:Init static rx mgmt buffer num: 5[0m
+[0;32mI (5737) wifi:Init management short buffer num: 32[0m
+[0;32mI (5741) wifi:Init dynamic tx buffer num: 32[0m
+[0;32mI (5745) wifi:Init static tx FG buffer num: 2[0m
+[0;32mI (5749) wifi:Init static rx buffer size: 1600[0m
+[0;32mI (5754) wifi:Init static rx buffer num: 10[0m
+[0;32mI (5757) wifi:Init dynamic rx buffer num: 32[0m
+[0;32mI (5763) wifi_init: rx ba win: 6[0m
+[0;32mI (5764) wifi_init: accept mbox: 6[0m
+[0;32mI (5767) wifi_init: tcpip mbox: 32[0m
+[0;32mI (5771) wifi_init: udp mbox: 6[0m
+[0;32mI (5773) wifi_init: tcp mbox: 6[0m
+[0;32mI (5776) wifi_init: tcp tx win: 5760[0m
+[0;32mI (5780) wifi_init: tcp rx win: 5760[0m
+[0;32mI (5783) wifi_init: tcp mss: 1440[0m
+[0;32mI (5786) wifi_init: WiFi IRAM OP enabled[0m
+[0;32mI (5790) wifi_init: WiFi RX IRAM OP enabled[0m
+[0;32mI (5796) wifi:mode : sta (3c:dc:75:6b:b2:90)[0m
+[0;32mI (5798) wifi:enable tsf[0m
+E BOD: Brownout detector was triggered
+
+
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x3 (RTC_SW_SYS_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x403768d9
+--- 0x403768d9: rtc_brownout_isr_handler at C:/Users/ivann/esp/esp-idf/components/esp_hw_support/power_supply/brownout.c:82SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x158c
+load:0x403c8700,len:0xd24
+--- 0x403c8700: _stext at ??:?load:0x403cb700,len:0x2f34
+entry 0x403c8924
+--- 0x403c8924: call_start_cpu0 at C:/Users/ivann/esp/esp-idf/components/bootloader/subproject/main/bootloader_start.c:25[0;32mI (24) boot: ESP-IDF v5.5.1-dirty 2nd stage bootloader[0m
+[0;32mI (24) boot: compile time Jul 23 2026 20:48:44[0m
+[0;32mI (24) boot: Multicore bootloader[0m
+[0;32mI (25) boot: chip revision: v0.2[0m
+[0;32mI (27) boot: efuse block revision: v1.3[0m
+[0;32mI (31) boot.esp32s3: Boot SPI Speed : 80MHz[0m
+[0;32mI (35) boot.esp32s3: SPI Mode       : DIO[0m
+[0;32mI (39) boot.esp32s3: SPI Flash Size : 8MB[0m
+[0;32mI (42) boot: Enabling RNG early entropy source...[0m
+[0;32mI (47) boot: Partition Table:[0m
+[0;32mI (50) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (56) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (62) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (69) boot:  2 factory          factory app      00 00 00010000 00177000[0m
+[0;32mI (75) boot: End of partition table[0m
+[0;32mI (79) esp_image: segment 0: paddr=00010020 vaddr=3c0d0020 size=282a4h (164516) map[0m
+[0;32mI (115) esp_image: segment 1: paddr=000382cc vaddr=3fca1100 size=0514ch ( 20812) load[0m
+[0;32mI (120) esp_image: segment 2: paddr=0003d420 vaddr=40374000 size=02bf8h ( 11256) load[0m
+[0;32mI (123) esp_image: segment 3: paddr=00040020 vaddr=42000020 size=c4410h (803856) map[0m
+[0;32mI (268) esp_image: segment 4: paddr=00104438 vaddr=40376bf8 size=1a424h (107556) load[0m
+[0;32mI (292) esp_image: segment 5: paddr=0011e864 vaddr=50000000 size=00020h (    32) load[0m
+[0;32mI (303) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (303) boot: Disabling RNG early entropy source...[0m
+[0;32mI (313) cpu_start: Multicore app[0m
+[0;32mI (323) cpu_start: Pro cpu start user code[0m
+[0;32mI (323) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (323) app_init: Application information:[0m
+[0;32mI (323) app_init: Project name:     cubli_firmware[0m
+[0;32mI (327) app_init: App version:      edge-balance-v1-dirty[0m
+[0;32mI (332) app_init: Compile time:     Sep 21 2026 18:51:36[0m
+[0;32mI (337) app_init: ELF file SHA256:  2039bc5f9...[0m
+[0;32mI (342) app_init: ESP-IDF:          v5.5.1-dirty[0m
+[0;32mI (346) efuse_init: Min chip rev:     v0.0[0m
+[0;32mI (350) efuse_init: Max chip rev:     v0.99 [0m
+[0;32mI (354) efuse_init: Chip rev:         v0.2[0m
+[0;32mI (358) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (364) heap_init: At 3FCAC130 len 0003D5E0 (245 KiB): RAM[0m
+[0;32mI (369) heap_init: At 3FCE9710 len 00005724 (21 KiB): RAM[0m
+[0;32mI (374) heap_init: At 3FCF0000 len 00008000 (32 KiB): DRAM[0m
+[0;32mI (380) heap_init: At 600FE000 len 00001FE8 (7 KiB): RTCRAM[0m
+[0;32mI (386) spi_flash: detected chip: boya[0m
+[0;32mI (388) spi_flash: flash io: dio[0m
+[0;33mW (391) spi_flash: Detected size(16384k) larger than the size in the binary image header(8192k). Using the size in the binary image header.[0m
+[0;32mI (404) sleep_gpio: Configure to isolate all GPIO pins in sleep state[0m
+[0;32mI (410) sleep_gpio: Enable automatic switching of GPIO sleep configuration[0m
+[0;32mI (417) coexist: coex firmware version: b0bcc39[0m
+[0;32mI (421) coexist: coexist rom version e7ae62f[0m
+[0;32mI (425) main_task: Started on CPU0[0m
+[0;32mI (428) main_task: Calling app_main()[0m
+[0;32mI (561) ICM20948: ICM20948 found (WHO_AM_I=0xEA)[0m
+[0;32mI (562) IMU_CAL_STORAGE: Accel calibration loaded from flash.[0m
+[0;32mI (563) CUBLI_MAIN: Using saved accel calibration: scale=(0.999841, 0.996303, 0.992010) bias=(-40.484, 286.517, 365.705)[0m
+[0;32mI (570) IMU_CAL: Gyroscope calibration starting.[0m
+[0;32mI (575) IMU_CAL: Keep the IMU completely still.[0m

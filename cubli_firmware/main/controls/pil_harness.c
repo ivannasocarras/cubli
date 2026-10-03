@@ -2,9 +2,13 @@
 Processor-in-the-loop harness: MATLAB simulates the cube, this runs the real
 control law on it. See pil_harness.h for the protocol.
 
-The point is that balance_control_step() here is the identical function the
-200 Hz balance task calls - not a copy - so a passing PIL run is evidence
+The point is that the control laws reached from here are the identical
+functions the 200 Hz tasks call - not copies - so a passing PIL run is evidence
 about the shipped code rather than about a test double.
+
+The request/reply logic lives in pil_protocol.c, which has no UART or RTOS
+dependency and is host-tested by tools/test_pil_protocol.c. This file is only
+the serial loop: make stdin block, read a line, hand it over, print the reply.
 */
 
 #include "pil_harness.h"
@@ -12,7 +16,7 @@ about the shipped code rather than about a test double.
 #include <stdio.h>
 #include <string.h>
 
-#include "balance_control.h"
+#include "pil_protocol.h"
 
 #include "driver/uart.h"
 #include "driver/uart_vfs.h"
@@ -25,6 +29,8 @@ static const char *TAG = "PIL";
 #define PIL_TASK_STACK_SIZE     4096
 #define PIL_TASK_PRIORITY       5
 #define PIL_LINE_MAX            128
+// A PILKC gain echo is 21 numbers plus the tag - the longest reply by far.
+#define PIL_REPLY_MAX           320
 #define PIL_UART_RX_BUF         512
 
 // stdin is non-blocking by default on ESP-IDF, so fgets() would spin instead
@@ -46,7 +52,9 @@ static esp_err_t pil_console_blocking(void)
 static void pil_harness_task_fn(void *arg)
 {
     char line[PIL_LINE_MAX];
-    bool dir_cw = true;     // latched direction, exactly as the real task keeps it
+    char reply[PIL_REPLY_MAX];
+    pil_state_t state;
+    pil_state_init(&state);
 
     if (pil_console_blocking() != ESP_OK)
     {
@@ -54,6 +62,11 @@ static void pil_harness_task_fn(void *arg)
         vTaskDelete(NULL);
         return;
     }
+
+    // Silence the log system: this is a synchronous text protocol on the same
+    // console, so any task that logs mid-exchange interleaves noise into the
+    // host's reads. Errors are still reported, as explicit PILERR lines.
+    esp_log_level_set("*", ESP_LOG_NONE);
 
     // Announce readiness so the host can sync before the first exchange.
     printf("PILREADY\n");
@@ -67,34 +80,11 @@ static void pil_harness_task_fn(void *arg)
             continue;
         }
 
-        // Ignore anything that isn't a query - keeps stray console noise or a
-        // half-line from a host reset from being parsed as state.
-        if (strncmp(line, "PILQ,", 5) != 0)
+        if (pil_handle_line(line, &state, reply, sizeof(reply)))
         {
-            if (strncmp(line, "PILPING", 7) == 0)
-            {
-                printf("PILREADY\n");
-                fflush(stdout);
-            }
-            continue;
-        }
-
-        float theta = 0.0f, theta_dot = 0.0f, omega = 0.0f;
-        if (sscanf(line + 5, "%f,%f,%f", &theta, &theta_dot, &omega) != 3)
-        {
-            printf("PILERR,parse\n");
+            printf("%s\n", reply);
             fflush(stdout);
-            continue;
         }
-
-        // The real control law, unmodified.
-        balance_command_t cmd = balance_control_step(theta, theta_dot, omega, dir_cw);
-        dir_cw = cmd.dir_cw;
-
-        printf("PILR,%.4f,%.3f,%d,%d\n",
-               (double)cmd.omega_cmd, (double)cmd.effort_pct,
-               cmd.dir_cw ? 1 : 0, cmd.stopped ? 1 : 0);
-        fflush(stdout);
     }
 }
 

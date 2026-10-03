@@ -1,0 +1,10 @@
+[0;32mI (120682) CORNER: IDLE  tilt=49.79 deg (th1 +49.69, th2 -3.09)  engage 0/40 (window 1.20 deg)  pose=FACE (0.04 0.05 1.00)[0m
+[0;33mW (120683) CORNER:   not on a corner: each of those three should be ~0.58. On an edge one of them is ~0, on a face one is ~1. Stand it up on a single corner.[0m
+[0;32mI (121187) CORNER: IDLE  tilt=49.86 deg (th1 +49.77, th2 -3.13)  engage 0/40 (window 1.20 deg)  pose=FACE (0.04 0.05 1.00)[0m
+[0;33mW (121188) CORNER:   not on a corner: each of those three should be ~0.58. On an edge one of them is ~0, on a face one is ~1. Stand it up on a single corner.[0m
+[0;32mI (121687) CORNER: IDLE  tilt=49.78 deg (th1 +49.69, th2 -3.08)  engage 0/40 (window 1.20 deg)  pose=FACE (0.04 0.05 1.00)[0m
+[0;33mW (121688) CORNER:   not on a corner: each of those three should be ~0.58. On an edge one of them is ~0, on a face one is ~1. Stand it up on a single corner.[0m
+[0;32mI (122192) CORNER: IDLE  tilt=49.73 deg (th1 +49.64, th2 -3.01)  engage 0/40 (window 1.20 deg)  pose=FACE (0.04 0.05 1.00)[0m
+[0;33mW (122193) CORNER:   not on a corner: each of those three should be ~0.58. On an edge one of them is ~0, on a face one is ~1. Stand it up on a single corner.[0m
+[0;32mI (122697) CORNER: IDLE  tilt=49.85 deg (th1 +49.76, th2 -3.01)  engage 0/40 (window 1.20 deg)  pose=FACE (0.04 0.05 1.00)[0m
+[0;33mW (122698) CORNER:   not on a corner: each of those three should be ~0.58. On an edge one of them is ~0, on a face one is ~1. Stand it up on a single corner.[0m
